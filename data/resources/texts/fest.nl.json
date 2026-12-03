@@ -671,10 +671,10 @@
     "lote": "765a8ee5-0396-41c7-809a-1546bfa5ee78",
     "data": {
       "intro": {
-        "title": "Veganuary: een maand koken zonder ei",
-        "description": "Begin Veganuary met vertrouwde maaltijden en ontdek stap voor stap wanneer aquafaba eieren kan vervangen in uw keuken.",
-        "h1": "Veganuary: een maand lang koken zonder ei",
-        "texto": "Begin Veganuary met gerechten die u al kent. Kies een plantaardig avondeten, een ontbijt en een gerecht dat u eens zonder ei wilt maken. Vraagt een recept om opgeklopt eiwit en is het geschikt voor aquafaba? Begin dan met {egg_white_g} g vloeibare VERY AQUAFABA per eiwit. Volg voor mayonaise een recept waarin aquafaba de olie en het vocht helpt te binden.\n\nMisschien maakt u al chili met bonen of spaghetti met tomatensaus. Zet een van die gerechten voor de eerste week op het menu. Probeer daarnaast één nieuw recept, zodat u kunt zien of u het vaker wilt maken."
+        "title": "Vegan januari: een maand koken zonder ei",
+        "description": "Begin uw vegan januari met vertrouwde maaltijden en ontdek stap voor stap wanneer aquafaba eieren kan vervangen in uw keuken.",
+        "h1": "Vegan januari: een maand lang koken zonder ei",
+        "texto": "Begin uw vegan januari met gerechten die u al kent. Kies een plantaardig avondeten, een ontbijt en een gerecht dat u eens zonder ei wilt maken. Vraagt een recept om opgeklopt eiwit en is het geschikt voor aquafaba? Begin dan met {egg_white_g} g vloeibare VERY AQUAFABA per eiwit. Volg voor mayonaise een recept waarin aquafaba de olie en het vocht helpt te binden.\n\nMisschien maakt u al chili met bonen of spaghetti met tomatensaus. Zet een van die gerechten voor de eerste week op het menu. Probeer daarnaast één nieuw recept, zodat u kunt zien of u het vaker wilt maken."
       },
       "content": {
         "secciones": [
@@ -688,7 +688,7 @@
           },
           {
             "h2": "Hoe bouwt u daar in de loop van de maand op voort?",
-            "texto": "Maak in week twee de maaltijd die u lekker vond nog eens en probeer één manier om zonder eieren te koken. Pas in week drie een techniek die u hebt geleerd toe in een ander recept. In de vierde week kiest u de maaltijden en ingrediënten die u echt wilt blijven gebruiken.\n\nVraagt een recept dat u wilt maken om aquafaba, zet de aquafaba dan op dezelfde lijst als de andere ingrediënten. Probeert u één recept, dan kunt u beginnen met het uitgelekte vocht van kikkererwten zonder zout of smaakmakers, als het recept dat toelaat. Wilt u regelmatig met aquafaba koken, dan is VERY AQUAFABA meteen klaar om af te meten en hoeft u niet bij elk recept na te gaan of het vocht dat u hebt uitgelekt erbij past. Met de <a href=\"/resources/where-to-buy/vegan-january-shopping-list/\">boodschappenlijst voor Veganuary</a> kiest u hoeveel u koopt."
+            "texto": "Maak in week twee de maaltijd die u lekker vond nog eens en probeer één manier om zonder eieren te koken. Pas in week drie een techniek die u hebt geleerd toe in een ander recept. In de vierde week kiest u de maaltijden en ingrediënten die u echt wilt blijven gebruiken.\n\nVraagt een recept dat u wilt maken om aquafaba, zet de aquafaba dan op dezelfde lijst als de andere ingrediënten. Probeert u één recept, dan kunt u beginnen met het uitgelekte vocht van kikkererwten zonder zout of smaakmakers, als het recept dat toelaat. Wilt u regelmatig met aquafaba koken, dan is VERY AQUAFABA meteen klaar om af te meten en hoeft u niet bij elk recept na te gaan of het vocht dat u hebt uitgelekt erbij past. Met de <a href=\"/resources/where-to-buy/vegan-january-shopping-list/\">boodschappenlijst voor een vegan januari</a> kiest u hoeveel u koopt."
           },
           {
             "h2": "Hoe kan één week eruitzien?",
@@ -756,10 +756,10 @@
     "lote": "765a8ee5-0396-41c7-809a-1546bfa5ee78",
     "data": {
       "intro": {
-        "title": "Boodschappenlijst voor Veganuary: hoeveel aquafaba?",
-        "description": "Maak een boodschappenlijst voor Veganuary met gerechten die u lekker vindt. Lees welke basisproducten u nodig hebt en wanneer u aquafaba koopt.",
-        "h1": "Uw boodschappenlijst voor Veganuary: hoeveel aquafaba koopt u?",
-        "texto": "Haal voor uw eerste week van Veganuary ingrediënten in huis voor een paar maaltijden die u echt gaat maken. Kies bonen of linzen, granen of pasta, groenten die u lekker vindt en iets voor een ontbijt dat u al kent. Zet aquafaba op uw lijst als u er een recept voor hebt gekozen. Voor één bereiding mayonaise gebruikt u {mayo_g} g vloeibare aquafaba. Voor chocolademousse voor ongeveer {mousse_yield} personen hebt u {mousse_g} g nodig.\n\nKijk voor het boodschappen doen in uw voorraadkast. Als u al pasta, tomaten in blik en een zak linzen hebt, hoeft u misschien alleen wat verse ingrediënten te halen."
+        "title": "Boodschappenlijst voor een vegan januari: hoeveel aquafaba?",
+        "description": "Maak een boodschappenlijst voor een vegan januari met gerechten die u lekker vindt. Lees welke basisproducten u nodig hebt en wanneer u aquafaba koopt.",
+        "h1": "Uw boodschappenlijst voor een vegan januari: hoeveel aquafaba koopt u?",
+        "texto": "Haal voor de eerste week van uw vegan januari ingrediënten in huis voor een paar maaltijden die u echt gaat maken. Kies bonen of linzen, granen of pasta, groenten die u lekker vindt en iets voor een ontbijt dat u al kent. Zet aquafaba op uw lijst als u er een recept voor hebt gekozen. Voor één bereiding mayonaise gebruikt u {mayo_g} g vloeibare aquafaba. Voor chocolademousse voor ongeveer {mousse_yield} personen hebt u {mousse_g} g nodig.\n\nKijk voor het boodschappen doen in uw voorraadkast. Als u al pasta, tomaten in blik en een zak linzen hebt, hoeft u misschien alleen wat verse ingrediënten te halen."
       },
       "content": {
         "secciones": [
@@ -773,7 +773,7 @@
           },
           {
             "h2": "Hoe doet u opnieuw boodschappen zonder van voren af aan te beginnen?",
-            "texto": "Zet de maaltijden die u nog eens zou maken bovenaan de lijst voor volgende week. Hebt u een geopend Tetrapak VERY AQUAFABA, plan de recepten waarin u het gebruikt dan kort na elkaar. Bewaar geopende vloeistof in de koelkast bij {opened_temp} °C en gebruik die binnen {opened_days} dagen, of <a href=\"/aquafaba-recipes/how-to-store-and-freeze-aquafaba/\">vries die in afgewogen porties in</a>. Probeert u recepten in verschillende weekenden, dan maakt u met poeder per recept aan wat u nodig hebt. Bewaar geopend poeder droog en gesloten tot de tenminstehoudbaardatum op het zakje.\n\nHebt u uw volgende recept gekozen, kijk dan <a href=\"/resources/where-to-buy/\">waar u VERY AQUAFABA koopt</a> in uw land. Ideeën voor wat u daarna kunt proberen, vindt u in de <a href=\"/resources/egg-substitutes/vegan-january/\">kookplanning voor Veganuary, week voor week</a>."
+            "texto": "Zet de maaltijden die u nog eens zou maken bovenaan de lijst voor volgende week. Hebt u een geopend Tetrapak VERY AQUAFABA, plan de recepten waarin u het gebruikt dan kort na elkaar. Bewaar geopende vloeistof in de koelkast bij {opened_temp} °C en gebruik die binnen {opened_days} dagen, of <a href=\"/aquafaba-recipes/how-to-store-and-freeze-aquafaba/\">vries die in afgewogen porties in</a>. Probeert u recepten in verschillende weekenden, dan maakt u met poeder per recept aan wat u nodig hebt. Bewaar geopend poeder droog en gesloten tot de tenminstehoudbaardatum op het zakje.\n\nHebt u uw volgende recept gekozen, kijk dan <a href=\"/resources/where-to-buy/\">waar u VERY AQUAFABA koopt</a> in uw land. Ideeën voor wat u daarna kunt proberen, vindt u in de <a href=\"/resources/egg-substitutes/vegan-january/\">kookplanning voor een vegan januari, week voor week</a>."
           },
           {
             "h2": "Maak de lijst in de volgorde waarin u kookt",
@@ -3821,7 +3821,7 @@
           },
           {
             "h2": "Schrijf op wat werkte, voor het volgende ontbijt",
-            "texto": "Noteer hoeveel aquafaba u hebt afgewogen en hoeveel melk of water er uiteindelijk in het beslag ging. Maakt u het recept opnieuw, dan begint u vanaf die notitie. Kiest u ook een andere melk of topping, controleer het hele recept dan nog eens apart. Zulke kleine proeven passen in <a href=\"/resources/egg-substitutes/vegan-january/\">een week vertrouwde maaltijden tijdens Veganuary</a>."
+            "texto": "Noteer hoeveel aquafaba u hebt afgewogen en hoeveel melk of water er uiteindelijk in het beslag ging. Maakt u het recept opnieuw, dan begint u vanaf die notitie. Kiest u ook een andere melk of topping, controleer het hele recept dan nog eens apart. Zulke kleine proeven passen in <a href=\"/resources/egg-substitutes/vegan-january/\">een week vertrouwde maaltijden tijdens een vegan januari</a>."
           }
         ]
       },

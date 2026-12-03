@@ -108,7 +108,7 @@ export default {
 
     'aquafaba-vs-chickpea-water': {
       title: 'Is aquafaba gewoon kikkererwtenvocht? | VERY AQUAFABA',
-      h1: 'Is aquafaba gewoon kikkererwtenvocht?',
+      h1: 'Een blik kikkererwten of een pak aquafaba voor uw sours?',
       crumb: 'Aquafaba of kikkererwtenvocht?',
       description: 'Aquafaba begint als kookvocht van kikkererwten. Vergelijk het vocht uit een blik met VERY AQUAFABA: dosering, voorbereiding en service achter de bar.',
       lead: `Ja. Aquafaba is het kookvocht van kikkererwten, dus het vocht in een blik en VERY AQUAFABA hebben dezelfde basis. Het verschil achter de bar zit in hoe u ermee werkt. Een blik moet open en uitgelekt worden, en het vocht kan verschillen per product dat u koopt. VERY AQUAFABA komt als een duidelijk omschreven product met een vaste dosis van {dose} ml per drankje, klaar om uit de koelkast te schenken.`,

@@ -671,10 +671,10 @@
     "lote": "765a8ee5-0396-41c7-809a-1546bfa5ee78",
     "data": {
       "intro": {
-        "title": "Veganuary : un mois de cuisine sans œufs",
-        "description": "Commencez Veganuary avec des repas familiers. Découvrez chaque semaine où utiliser l’aquafaba pour apprendre à cuisiner sans œufs.",
-        "h1": "Veganuary : comment cuisiner sans œufs pendant un mois ?",
-        "texto": "Pour Veganuary, commencez par des repas que vous connaissez déjà. Choisissez un dîner végétal, un petit déjeuner et un plat que vous aimeriez essayer sans œufs. Si une recette demande un blanc monté en neige et se prête à l’aquafaba, comptez {egg_white_g} g de VERY AQUAFABA liquide par blanc. Pour la mayonnaise, suivez une recette qui utilise l’aquafaba pour lier l’huile et les autres liquides.\n\nVous préparez peut-être déjà un chili aux haricots ou des spaghettis à la sauce tomate. Prévoyez l’un de ces plats pour la première semaine. Ajoutez une recette que vous n’avez jamais essayée pour voir si vous avez envie de la refaire."
+        "title": "Janvier vegan : un mois de cuisine sans œufs",
+        "description": "Commencez votre janvier vegan avec des repas familiers. Découvrez chaque semaine où utiliser l’aquafaba pour apprendre à cuisiner sans œufs.",
+        "h1": "Janvier vegan : comment cuisiner sans œufs pendant un mois ?",
+        "texto": "Pour un janvier vegan, commencez par des repas que vous connaissez déjà. Choisissez un dîner végétal, un petit déjeuner et un plat que vous aimeriez essayer sans œufs. Si une recette demande un blanc monté en neige et se prête à l’aquafaba, comptez {egg_white_g} g de VERY AQUAFABA liquide par blanc. Pour la mayonnaise, suivez une recette qui utilise l’aquafaba pour lier l’huile et les autres liquides.\n\nVous préparez peut-être déjà un chili aux haricots ou des spaghettis à la sauce tomate. Prévoyez l’un de ces plats pour la première semaine. Ajoutez une recette que vous n’avez jamais essayée pour voir si vous avez envie de la refaire."
       },
       "content": {
         "secciones": [
@@ -688,7 +688,7 @@
           },
           {
             "h2": "Comment progresser au fil du mois ?",
-            "texto": "La deuxième semaine, refaites le repas qui vous a plu et essayez une façon de cuisiner sans œufs. La troisième semaine, appliquez à une autre recette une technique que vous avez apprise. La quatrième semaine, gardez les repas et les ingrédients que vous avez vraiment envie de réutiliser.\n\nQuand une recette qui vous tente demande de l’aquafaba, inscrivez-le sur la même liste que les autres ingrédients. Pour une seule recette, vous pouvez partir du liquide égoutté de pois chiches sans sel ni arômes ajoutés, si la recette le permet. Si vous voulez cuisiner régulièrement avec de l’aquafaba, le VERY AQUAFABA prêt à doser vous évite d’ajuster chaque recette à ce que vous avez égoutté. La <a href=\"/resources/where-to-buy/vegan-january-shopping-list/\">liste de courses pour Veganuary</a> vous aide à choisir la quantité à acheter."
+            "texto": "La deuxième semaine, refaites le repas qui vous a plu et essayez une façon de cuisiner sans œufs. La troisième semaine, appliquez à une autre recette une technique que vous avez apprise. La quatrième semaine, gardez les repas et les ingrédients que vous avez vraiment envie de réutiliser.\n\nQuand une recette qui vous tente demande de l’aquafaba, inscrivez-le sur la même liste que les autres ingrédients. Pour une seule recette, vous pouvez partir du liquide égoutté de pois chiches sans sel ni arômes ajoutés, si la recette le permet. Si vous voulez cuisiner régulièrement avec de l’aquafaba, le VERY AQUAFABA prêt à doser vous évite d’ajuster chaque recette à ce que vous avez égoutté. La <a href=\"/resources/where-to-buy/vegan-january-shopping-list/\">liste de courses pour un janvier vegan</a> vous aide à choisir la quantité à acheter."
           },
           {
             "h2": "À quoi pourrait ressembler une semaine ?",
@@ -756,10 +756,10 @@
     "lote": "765a8ee5-0396-41c7-809a-1546bfa5ee78",
     "data": {
       "intro": {
-        "title": "Liste de courses pour Veganuary : combien d’aquafaba ?",
-        "description": "Préparez votre liste Veganuary à partir des repas que vous aimez. Découvrez les produits de base à acheter et quand ajouter l’aquafaba.",
-        "h1": "Votre liste de courses pour Veganuary : combien d’aquafaba acheter ?",
-        "texto": "Pour vos premières courses de Veganuary, prenez de quoi préparer quelques repas cette semaine. Choisissez des haricots ou des lentilles, des céréales ou des pâtes, des légumes que vous aimez et de quoi faire un petit déjeuner que vous connaissez déjà. Ajoutez l’aquafaba après avoir choisi une recette. Il faut {mayo_g} g d’aquafaba liquide pour une préparation de mayonnaise et {mousse_g} g pour une mousse au chocolat pour environ {mousse_yield} personnes.\n\nRegardez dans vos placards avant de partir. Si vous avez déjà des pâtes, des tomates en boîte et un paquet de lentilles, quelques produits frais suffiront peut-être."
+        "title": "Liste de courses du janvier vegan : combien d’aquafaba ?",
+        "description": "Préparez vos courses pour un janvier vegan à partir des repas que vous aimez. Découvrez les produits de base à acheter et quand ajouter l’aquafaba.",
+        "h1": "Votre liste de courses pour un janvier vegan : combien d’aquafaba acheter ?",
+        "texto": "Pour les premières courses de votre janvier vegan, prenez de quoi préparer quelques repas cette semaine. Choisissez des haricots ou des lentilles, des céréales ou des pâtes, des légumes que vous aimez et de quoi faire un petit déjeuner que vous connaissez déjà. Ajoutez l’aquafaba après avoir choisi une recette. Il faut {mayo_g} g d’aquafaba liquide pour une préparation de mayonnaise et {mousse_g} g pour une mousse au chocolat pour environ {mousse_yield} personnes.\n\nRegardez dans vos placards avant de partir. Si vous avez déjà des pâtes, des tomates en boîte et un paquet de lentilles, quelques produits frais suffiront peut-être."
       },
       "content": {
         "secciones": [
@@ -773,7 +773,7 @@
           },
           {
             "h2": "Comment refaire vos courses sans tout reprendre à zéro ?",
-            "texto": "Placez en haut de la liste de la semaine suivante les repas que vous referiez. Si vous avez une brique de VERY AQUAFABA ouverte, regroupez les recettes qui l’utilisent. Gardez le liquide entamé au réfrigérateur ({opened_temp} °C) et utilisez-le dans les {opened_days} jours, ou <a href=\"/aquafaba-recipes/how-to-store-and-freeze-aquafaba/\">congelez-le en portions pesées</a>. Si vous essayez des recettes sur des week-ends différents, la poudre vous permet de reconstituer ce qu’il faut, une recette à la fois. Gardez la poudre entamée au sec, sachet fermé, jusqu’à la date de consommation recommandée indiquée sur le sachet.\n\nUne fois votre prochaine recette choisie, regardez <a href=\"/resources/where-to-buy/\">où acheter VERY AQUAFABA</a> dans votre pays. Pour trouver des idées de recettes à essayer ensuite, suivez <a href=\"/resources/egg-substitutes/vegan-january/\">Veganuary semaine par semaine</a>."
+            "texto": "Placez en haut de la liste de la semaine suivante les repas que vous referiez. Si vous avez une brique de VERY AQUAFABA ouverte, regroupez les recettes qui l’utilisent. Gardez le liquide entamé au réfrigérateur ({opened_temp} °C) et utilisez-le dans les {opened_days} jours, ou <a href=\"/aquafaba-recipes/how-to-store-and-freeze-aquafaba/\">congelez-le en portions pesées</a>. Si vous essayez des recettes sur des week-ends différents, la poudre vous permet de reconstituer ce qu’il faut, une recette à la fois. Gardez la poudre entamée au sec, sachet fermé, jusqu’à la date de consommation recommandée indiquée sur le sachet.\n\nUne fois votre prochaine recette choisie, regardez <a href=\"/resources/where-to-buy/\">où acheter VERY AQUAFABA</a> dans votre pays. Pour trouver des idées de recettes à essayer ensuite, suivez <a href=\"/resources/egg-substitutes/vegan-january/\">le janvier vegan semaine par semaine</a>."
           },
           {
             "h2": "Écrivez la liste dans l’ordre où vous cuisinerez",
@@ -3821,7 +3821,7 @@
           },
           {
             "h2": "Notez ce qui a marché pour le prochain petit-déjeuner",
-            "texto": "Notez le poids d’aquafaba et la quantité de lait ou d’eau réellement versée dans la pâte. La prochaine fois que vous ferez cette recette, cette note vous servira de point de départ. Si vous changez aussi de lait ou de garniture, vérifiez la recette finale à part. Ce genre de petit essai trouve sa place dans <a href=\"/resources/egg-substitutes/vegan-january/\">une semaine de repas habituels pendant le Veganuary</a>."
+            "texto": "Notez le poids d’aquafaba et la quantité de lait ou d’eau réellement versée dans la pâte. La prochaine fois que vous ferez cette recette, cette note vous servira de point de départ. Si vous changez aussi de lait ou de garniture, vérifiez la recette finale à part. Ce genre de petit essai trouve sa place dans <a href=\"/resources/egg-substitutes/vegan-january/\">une semaine de repas habituels pendant un janvier vegan</a>."
           }
         ]
       },
