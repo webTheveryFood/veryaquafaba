@@ -67,6 +67,12 @@ const nextConfig = {
       // The two cost calculators of the November expansion, removed 17 November 2026: the nearest useful tool.
       { source: '/resources/tools/cocktail-cost-per-serving/', destination: '/resources/applications/cocktails/quantity-calculator/', permanent: true },
       { source: '/resources/tools/batch-cost-calculator/', destination: '/resources/tools/pack-finder/', permanent: true },
+      // "Veganuary" is a registered trade mark: the Vegan January pages left it on 3 December 2026.
+      { source: '/fr/ressources/ou-acheter/liste-de-courses-veganuary/', destination: '/fr/ressources/ou-acheter/liste-de-courses-janvier-vegan/', permanent: true },
+      { source: '/de/ressourcen/ei-ersatz/veganuary-ohne-eier-kochen/', destination: '/de/ressourcen/ei-ersatz/veganer-januar-ohne-eier-kochen/', permanent: true },
+      { source: '/de/ressourcen/wo-kaufen/veganuary-einkaufsliste/', destination: '/de/ressourcen/wo-kaufen/einkaufsliste-veganer-januar/', permanent: true },
+      { source: '/nl/bronnen/ei-vervanger/veganuary-koken-zonder-ei/', destination: '/nl/bronnen/ei-vervanger/vegan-januari-koken-zonder-ei/', permanent: true },
+      { source: '/nl/bronnen/waar-kopen/veganuary-boodschappenlijst/', destination: '/nl/bronnen/waar-kopen/boodschappenlijst-vegan-januari/', permanent: true },
       // Application guides moved under the resources hub (2026-09-16).
       ...legacyApplicationRedirects(),
     ];

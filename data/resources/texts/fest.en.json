@@ -679,10 +679,10 @@
   "checks_failed": 0,
   "data": {
    "intro": {
-    "title": "Veganuary for beginners: start with meals you know",
-    "description": "Start Veganuary with familiar meals and a simple week-by-week plan. Learn where aquafaba helps with eggs and how to build a plant-based cooking routine.",
-    "h1": "How to start Veganuary with meals you already know",
-    "texto": "Start Veganuary with meals you already know. Pick one plant-based dinner, one breakfast and one dish where you’d like to try cooking without eggs. For a recipe that calls for a whipped egg white and is suited to aquafaba, start with {egg_white_g}g of liquid VERY AQUAFABA per white. For mayonnaise, follow a recipe that uses aquafaba to help bind the oil and liquid together.\n\nYou might already make bean chilli or spaghetti with tomato sauce. Put one of those meals on the list for your first week. Adding one new recipe alongside it makes it easier to see what you’ll want to cook again."
+    "title": "Vegan January for beginners: start with meals you know",
+    "description": "Start a vegan January with familiar meals and a simple week-by-week plan. Learn where aquafaba helps with eggs and how to build a plant-based cooking routine.",
+    "h1": "How to start a vegan January with meals you already know",
+    "texto": "Start your vegan January with meals you already know. Pick one plant-based dinner, one breakfast and one dish where you’d like to try cooking without eggs. For a recipe that calls for a whipped egg white and is suited to aquafaba, start with {egg_white_g}g of liquid VERY AQUAFABA per white. For mayonnaise, follow a recipe that uses aquafaba to help bind the oil and liquid together.\n\nYou might already make bean chilli or spaghetti with tomato sauce. Put one of those meals on the list for your first week. Adding one new recipe alongside it makes it easier to see what you’ll want to cook again."
    },
    "content": {
     "secciones": [
@@ -696,7 +696,7 @@
      },
      {
       "h2": "How can you build on that over the month?",
-      "texto": "In week two, repeat the meal you liked and try one way to cook without eggs. In week three, use a technique you’ve learnt in another recipe. By the fourth week, keep the meals and ingredients you actually want to use again.\n\nWhen a recipe you want to make calls for aquafaba, put it on the same list as the rest of the ingredients. If you are trying one recipe, you can start with liquid drained from unsalted, unflavoured chickpeas where the recipe allows. If you want to cook with aquafaba regularly, ready-to-measure VERY AQUAFABA saves you from matching each recipe to what you’ve drained. The <a href=\"/resources/where-to-buy/vegan-january-shopping-list/\">Veganuary shopping list</a> helps you choose how much to buy."
+      "texto": "In week two, repeat the meal you liked and try one way to cook without eggs. In week three, use a technique you’ve learnt in another recipe. By the fourth week, keep the meals and ingredients you actually want to use again.\n\nWhen a recipe you want to make calls for aquafaba, put it on the same list as the rest of the ingredients. If you are trying one recipe, you can start with liquid drained from unsalted, unflavoured chickpeas where the recipe allows. If you want to cook with aquafaba regularly, ready-to-measure VERY AQUAFABA saves you from matching each recipe to what you’ve drained. The <a href=\"/resources/where-to-buy/vegan-january-shopping-list/\">vegan January shopping list</a> helps you choose how much to buy."
      },
      {
       "h2": "What could one week look like?",
@@ -765,10 +765,10 @@
   "checks_failed": 0,
   "data": {
    "intro": {
-    "title": "Veganuary shopping list for beginners",
-    "description": "Build a practical Veganuary shopping list from meals you already like. Learn which basics to stock and when to add aquafaba for egg-free recipes.",
-    "h1": "A Veganuary shopping list for your first plant-based meals",
-    "texto": "For your first Veganuary shop, start with ingredients for a few meals you’ll cook this week. Choose beans or lentils, a grain or pasta, vegetables you like and something you already know how to make for breakfast. Add aquafaba when you’ve picked a recipe for it. A batch of aquafaba mayo uses {mayo_g}g of liquid, while a chocolate mousse for about {mousse_yield} uses {mousse_g}g.\n\nLook in the cupboard before you go shopping. If you already have pasta, tins of tomatoes and a bag of lentils, you may only need a few fresh ingredients to get started."
+    "title": "Vegan January shopping list for beginners",
+    "description": "Build a practical vegan January shopping list from meals you already like. Learn which basics to stock and when to add aquafaba for egg-free recipes.",
+    "h1": "A vegan January shopping list for your first plant-based meals",
+    "texto": "For your first vegan January shop, start with ingredients for a few meals you’ll cook this week. Choose beans or lentils, a grain or pasta, vegetables you like and something you already know how to make for breakfast. Add aquafaba when you’ve picked a recipe for it. A batch of aquafaba mayo uses {mayo_g}g of liquid, while a chocolate mousse for about {mousse_yield} uses {mousse_g}g.\n\nLook in the cupboard before you go shopping. If you already have pasta, tins of tomatoes and a bag of lentils, you may only need a few fresh ingredients to get started."
    },
    "content": {
     "secciones": [
@@ -782,7 +782,7 @@
      },
      {
       "h2": "How can you shop again without starting over?",
-      "texto": "Put the meals you’d make again at the top of next week’s list. If you have an open carton of VERY AQUAFABA, plan the recipes that use it close together. Refrigerate opened liquid at {opened_temp} °C and use it within {opened_days} days, or <a href=\"/aquafaba-recipes/how-to-store-and-freeze-aquafaba/\">freeze it in weighed portions</a>. If you’re trying recipes on different weekends, powder lets you mix what you need one recipe at a time. Keep opened powder dry and closed until the best-before date on the pouch.\n\nOnce you’ve picked your next recipe, check <a href=\"/resources/where-to-buy/\">where to buy VERY AQUAFABA</a> for your country. For ideas on what to try next, use the <a href=\"/resources/egg-substitutes/vegan-january/\">week-by-week Veganuary cooking guide</a>."
+      "texto": "Put the meals you’d make again at the top of next week’s list. If you have an open carton of VERY AQUAFABA, plan the recipes that use it close together. Refrigerate opened liquid at {opened_temp} °C and use it within {opened_days} days, or <a href=\"/aquafaba-recipes/how-to-store-and-freeze-aquafaba/\">freeze it in weighed portions</a>. If you’re trying recipes on different weekends, powder lets you mix what you need one recipe at a time. Keep opened powder dry and closed until the best-before date on the pouch.\n\nOnce you’ve picked your next recipe, check <a href=\"/resources/where-to-buy/\">where to buy VERY AQUAFABA</a> for your country. For ideas on what to try next, use the <a href=\"/resources/egg-substitutes/vegan-january/\">week-by-week vegan January cooking guide</a>."
      },
      {
       "h2": "Make the list in the same order you’ll cook",
@@ -3862,7 +3862,7 @@
      },
      {
       "h2": "Write down what worked for the next breakfast",
-      "texto": "Record the aquafaba you weighed and how much milk or water actually went into the batter. The next time you make that recipe, the note gives you a starting point. If you change a milk or topping too, check the finished recipe on its own. The <a href=\"/resources/egg-substitutes/vegan-january/\">Veganuary cooking guide</a> puts that kind of small test into a week of familiar meals."
+      "texto": "Record the aquafaba you weighed and how much milk or water actually went into the batter. The next time you make that recipe, the note gives you a starting point. If you change a milk or topping too, check the finished recipe on its own. The <a href=\"/resources/egg-substitutes/vegan-january/\">vegan January cooking guide</a> puts that kind of small test into a week of familiar meals."
      }
     ]
    },

@@ -671,10 +671,10 @@
     "lote": "765a8ee5-0396-41c7-809a-1546bfa5ee78",
     "data": {
       "intro": {
-        "title": "Veganuary: einen Monat ohne Eier kochen",
-        "description": "Starten Sie den Veganuary mit vertrauten Gerichten und erfahren Sie Schritt für Schritt, wann Aquafaba beim Kochen Eier ersetzen kann.",
-        "h1": "Veganuary: einen Monat lang ohne Eier kochen",
-        "texto": "Beginnen Sie den Veganuary mit Gerichten, die Sie schon kennen. Wählen Sie ein pflanzliches Abendessen, ein Frühstück und ein Gericht, das Sie einmal ohne Eier zubereiten möchten. Wenn ein Rezept aufgeschlagenes Eiweiß braucht und sich für Aquafaba eignet, rechnen Sie mit {egg_white_g} g flüssigem VERY AQUAFABA pro Eiweiß. Für Mayonnaise nehmen Sie ein Rezept, in dem Aquafaba das Öl mit der übrigen Flüssigkeit verbindet.\n\nVielleicht kochen Sie ohnehin gern Bohnenchili oder Spaghetti mit Tomatensoße. Planen Sie eines dieser Gerichte für die erste Woche ein. Nehmen Sie ein neues Rezept dazu: So sehen Sie leichter, was Sie wieder kochen möchten."
+        "title": "Veganer Januar: einen Monat ohne Eier kochen",
+        "description": "Starten Sie den veganen Januar mit vertrauten Gerichten und erfahren Sie Schritt für Schritt, wann Aquafaba beim Kochen Eier ersetzen kann.",
+        "h1": "Veganer Januar: einen Monat lang ohne Eier kochen",
+        "texto": "Beginnen Sie den veganen Januar mit Gerichten, die Sie schon kennen. Wählen Sie ein pflanzliches Abendessen, ein Frühstück und ein Gericht, das Sie einmal ohne Eier zubereiten möchten. Wenn ein Rezept aufgeschlagenes Eiweiß braucht und sich für Aquafaba eignet, rechnen Sie mit {egg_white_g} g flüssigem VERY AQUAFABA pro Eiweiß. Für Mayonnaise nehmen Sie ein Rezept, in dem Aquafaba das Öl mit der übrigen Flüssigkeit verbindet.\n\nVielleicht kochen Sie ohnehin gern Bohnenchili oder Spaghetti mit Tomatensoße. Planen Sie eines dieser Gerichte für die erste Woche ein. Nehmen Sie ein neues Rezept dazu: So sehen Sie leichter, was Sie wieder kochen möchten."
       },
       "content": {
         "secciones": [
@@ -688,7 +688,7 @@
           },
           {
             "h2": "Wie geht es im Laufe des Monats weiter?",
-            "texto": "In der zweiten Woche kochen Sie das Gericht, das Ihnen geschmeckt hat, noch einmal und probieren eine Möglichkeit aus, ohne Eier zu kochen. In der dritten Woche wenden Sie eine Technik, die Sie gelernt haben, in einem anderen Rezept an. In der vierten Woche entscheiden Sie, welche Gerichte und Zutaten Sie wirklich behalten möchten.\n\nWenn ein Rezept, das Sie kochen möchten, Aquafaba verlangt, setzen Sie es mit den übrigen Zutaten auf dieselbe Liste. Wenn Sie nur ein Rezept ausprobieren, können Sie mit dem abgegossenen Wasser von Kichererbsen ohne Salz und Gewürze beginnen, sofern das Rezept es zulässt. Wenn Sie regelmäßig mit Aquafaba kochen möchten, können Sie VERY AQUAFABA direkt abmessen und müssen nicht jedes Rezept an das anpassen, was Sie gerade abgegossen haben. Wie viel Sie kaufen sollten, zeigt Ihnen die <a href=\"/resources/where-to-buy/vegan-january-shopping-list/\">Einkaufsliste für den Veganuary</a>."
+            "texto": "In der zweiten Woche kochen Sie das Gericht, das Ihnen geschmeckt hat, noch einmal und probieren eine Möglichkeit aus, ohne Eier zu kochen. In der dritten Woche wenden Sie eine Technik, die Sie gelernt haben, in einem anderen Rezept an. In der vierten Woche entscheiden Sie, welche Gerichte und Zutaten Sie wirklich behalten möchten.\n\nWenn ein Rezept, das Sie kochen möchten, Aquafaba verlangt, setzen Sie es mit den übrigen Zutaten auf dieselbe Liste. Wenn Sie nur ein Rezept ausprobieren, können Sie mit dem abgegossenen Wasser von Kichererbsen ohne Salz und Gewürze beginnen, sofern das Rezept es zulässt. Wenn Sie regelmäßig mit Aquafaba kochen möchten, können Sie VERY AQUAFABA direkt abmessen und müssen nicht jedes Rezept an das anpassen, was Sie gerade abgegossen haben. Wie viel Sie kaufen sollten, zeigt Ihnen die <a href=\"/resources/where-to-buy/vegan-january-shopping-list/\">Einkaufsliste für den veganen Januar</a>."
           },
           {
             "h2": "Wie könnte eine Woche aussehen?",
@@ -756,10 +756,10 @@
     "lote": "765a8ee5-0396-41c7-809a-1546bfa5ee78",
     "data": {
       "intro": {
-        "title": "Veganuary-Einkaufsliste: Wie viel Aquafaba?",
-        "description": "Planen Sie Ihren Veganuary-Einkauf mit Gerichten, die Sie gern essen: welche Vorräte Sie brauchen und wann Aquafaba für eifreie Rezepte dazukommt.",
-        "h1": "Ihre Einkaufsliste für den Veganuary: Wie viel Aquafaba brauchen Sie?",
-        "texto": "Kaufen Sie für die erste Woche im Veganuary Zutaten für ein paar Mahlzeiten ein, die Sie wirklich kochen werden. Wählen Sie Bohnen oder Linsen, Getreide oder Nudeln, Gemüse, das Sie gern essen, und Zutaten für ein vertrautes Frühstück. Wenn Sie ein Rezept mit Aquafaba ausgesucht haben, setzen Sie es auf die Liste. Für eine Portion Mayonnaise brauchen Sie {mayo_g} g flüssiges Aquafaba, für eine Schokoladenmousse für etwa {mousse_yield} Personen {mousse_g} g.\n\nSchauen Sie vor dem Einkauf in den Vorratsschrank. Wenn Sie schon Nudeln, Dosentomaten und Linsen haben, genügen für den Anfang vielleicht ein paar frische Zutaten."
+        "title": "Einkaufsliste für den veganen Januar: Wie viel Aquafaba?",
+        "description": "Planen Sie Ihren Einkauf für den veganen Januar mit Gerichten, die Sie gern essen: welche Vorräte Sie brauchen und wann Aquafaba für eifreie Rezepte dazukommt.",
+        "h1": "Ihre Einkaufsliste für den veganen Januar: Wie viel Aquafaba brauchen Sie?",
+        "texto": "Kaufen Sie für die erste Woche im veganen Januar Zutaten für ein paar Mahlzeiten ein, die Sie wirklich kochen werden. Wählen Sie Bohnen oder Linsen, Getreide oder Nudeln, Gemüse, das Sie gern essen, und Zutaten für ein vertrautes Frühstück. Wenn Sie ein Rezept mit Aquafaba ausgesucht haben, setzen Sie es auf die Liste. Für eine Portion Mayonnaise brauchen Sie {mayo_g} g flüssiges Aquafaba, für eine Schokoladenmousse für etwa {mousse_yield} Personen {mousse_g} g.\n\nSchauen Sie vor dem Einkauf in den Vorratsschrank. Wenn Sie schon Nudeln, Dosentomaten und Linsen haben, genügen für den Anfang vielleicht ein paar frische Zutaten."
       },
       "content": {
         "secciones": [
@@ -773,7 +773,7 @@
           },
           {
             "h2": "Wie kaufen Sie wieder ein, ohne von vorn anzufangen?",
-            "texto": "Setzen Sie die Gerichte, die Sie wieder kochen würden, ganz oben auf die Liste für die nächste Woche. Wenn Sie eine geöffnete Packung VERY AQUAFABA haben, kochen Sie die Rezepte damit kurz hintereinander. Bewahren Sie geöffnete Flüssigkeit bei {opened_temp} °C im Kühlschrank auf und verbrauchen Sie sie innerhalb von {opened_days} Tagen, oder <a href=\"/aquafaba-recipes/how-to-store-and-freeze-aquafaba/\">frieren Sie sie in abgewogenen Portionen ein</a>. Wenn Sie Rezepte an verschiedenen Wochenenden ausprobieren, rühren Sie mit Pulver immer nur so viel an, wie ein Rezept braucht. Angebrochenes Pulver hält sich trocken und gut verschlossen bis zum Mindesthaltbarkeitsdatum auf dem Beutel.\n\nWenn Ihr nächstes Rezept feststeht, sehen Sie nach, <a href=\"/resources/where-to-buy/\">wo Sie VERY AQUAFABA in Ihrem Land kaufen können</a>. Ideen, was Sie als Nächstes ausprobieren können, finden Sie im <a href=\"/resources/egg-substitutes/vegan-january/\">Kochplan für den Veganuary, Woche für Woche</a>."
+            "texto": "Setzen Sie die Gerichte, die Sie wieder kochen würden, ganz oben auf die Liste für die nächste Woche. Wenn Sie eine geöffnete Packung VERY AQUAFABA haben, kochen Sie die Rezepte damit kurz hintereinander. Bewahren Sie geöffnete Flüssigkeit bei {opened_temp} °C im Kühlschrank auf und verbrauchen Sie sie innerhalb von {opened_days} Tagen, oder <a href=\"/aquafaba-recipes/how-to-store-and-freeze-aquafaba/\">frieren Sie sie in abgewogenen Portionen ein</a>. Wenn Sie Rezepte an verschiedenen Wochenenden ausprobieren, rühren Sie mit Pulver immer nur so viel an, wie ein Rezept braucht. Angebrochenes Pulver hält sich trocken und gut verschlossen bis zum Mindesthaltbarkeitsdatum auf dem Beutel.\n\nWenn Ihr nächstes Rezept feststeht, sehen Sie nach, <a href=\"/resources/where-to-buy/\">wo Sie VERY AQUAFABA in Ihrem Land kaufen können</a>. Ideen, was Sie als Nächstes ausprobieren können, finden Sie im <a href=\"/resources/egg-substitutes/vegan-january/\">Kochplan für den veganen Januar, Woche für Woche</a>."
           },
           {
             "h2": "Schreiben Sie die Liste in der Reihenfolge, in der Sie kochen",
@@ -3821,7 +3821,7 @@
           },
           {
             "h2": "Notieren Sie für das nächste Frühstück, was funktioniert hat",
-            "texto": "Notieren Sie, wie viel Aquafaba Sie abgewogen haben und wie viel Milch oder Wasser tatsächlich in den Teig kam. Wenn Sie das Rezept das nächste Mal machen, haben Sie damit einen Ausgangspunkt. Wenn Sie auch Milch oder Topping ändern, prüfen Sie das fertige Rezept für sich. Solche kleinen Tests können Sie auch <a href=\"/resources/egg-substitutes/vegan-january/\">im Veganuary in eine Woche mit vertrauten Gerichten einbauen</a>."
+            "texto": "Notieren Sie, wie viel Aquafaba Sie abgewogen haben und wie viel Milch oder Wasser tatsächlich in den Teig kam. Wenn Sie das Rezept das nächste Mal machen, haben Sie damit einen Ausgangspunkt. Wenn Sie auch Milch oder Topping ändern, prüfen Sie das fertige Rezept für sich. Solche kleinen Tests können Sie auch <a href=\"/resources/egg-substitutes/vegan-january/\">im veganen Januar in eine Woche mit vertrauten Gerichten einbauen</a>."
           }
         ]
       },

@@ -69,7 +69,7 @@ export default {
 
     'aquafaba-vs-chickpea-water': {
       title: 'Is Aquafaba Just Chickpea Water? | VERY AQUAFABA',
-      h1: 'Is aquafaba just chickpea water?',
+      h1: 'A can of chickpeas or a pack of aquafaba for your sours?',
       crumb: 'Aquafaba or chickpea water?',
       description: 'Aquafaba starts as chickpea cooking water. Compare canned chickpea liquid with VERY AQUAFABA for dosing, prep and service behind the bar.',
       lead: `Yes. Aquafaba is the cooking liquid of chickpeas, so the liquid in a can and VERY AQUAFABA start from the same idea. The difference behind the bar is how you work with them. A can has to be opened and drained, and the liquid can vary with the product you buy. VERY AQUAFABA comes as a defined product with a working dose of {dose} ml per drink, ready to pour from the fridge.`,

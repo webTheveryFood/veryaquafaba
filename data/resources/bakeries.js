@@ -371,7 +371,7 @@ function build(key, text) {
     const url = `https://veryaquafaba.com${route}`;
     content.jsonLd['@graph'].push({
       '@type': 'Recipe', '@id': `${url}#recipe`, name: content.hero.title,
-      description: content.hero.text, url, inLanguage: LOCALE_TAGS[locale], dateModified: content.updated,
+      description: content.hero.text, url, image: [`https://veryaquafaba.com${content.seo.image}`], inLanguage: LOCALE_TAGS[locale], dateModified: content.updated,
       mainEntityOfPage: { '@id': url }, recipeCategory: extra.pastry,
       cookTime: `PT${recipe.bake_minutes}M`,
       recipeIngredient: locale === 'en' ? ingredients.map(([name, field]) => `${number(recipe[field])}g ${name}`) : t.dacquoise_ingredients.match(/<li>(.*?)<\/li>/g).map((s) => s.replace(/<[^>]+>/g, '')),

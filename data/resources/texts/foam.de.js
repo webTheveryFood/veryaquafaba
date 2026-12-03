@@ -110,7 +110,7 @@ export default {
 
     'aquafaba-vs-chickpea-water': {
       title: 'Ist Aquafaba nur Kichererbsenwasser? | VERY AQUAFABA',
-      h1: 'Ist Aquafaba nur Kichererbsenwasser?',
+      h1: 'Eine Dose Kichererbsen oder eine Packung Aquafaba für Ihre Sours?',
       crumb: 'Aquafaba oder Kichererbsenwasser?',
       description: 'Aquafaba beginnt als Kochwasser von Kichererbsen. Flüssigkeit aus der Dose und VERY AQUAFABA im Vergleich: Dosierung, Vorbereitung und Service an der Bar.',
       lead: `Ja. Aquafaba ist das Kochwasser von Kichererbsen, die Flüssigkeit aus der Dose und VERY AQUAFABA gehen also auf dieselbe Idee zurück. Der Unterschied hinter der Bar liegt darin, wie Sie damit arbeiten. Eine Dose muss geöffnet und abgegossen werden, und die Flüssigkeit kann je nach gekauftem Produkt schwanken. VERY AQUAFABA kommt als definiertes Produkt mit einer festen Arbeitsdosis von {dose} ml pro Drink, bereit zum Abmessen direkt aus dem Kühlschrank.`,

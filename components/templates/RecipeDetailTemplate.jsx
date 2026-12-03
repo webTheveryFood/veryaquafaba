@@ -7,6 +7,8 @@ import { applicationForRecipe, ctaDialog } from '../../data/applications';
 import { RECIPE_TO_APPLICATION } from '../../data/applications/ui';
 import CtaDialog from '../applications/CtaDialog';
 import CtaContact from '../applications/CtaContact';
+import { jsonLdHtml, originalRecipeJsonLd } from '../../lib/application-jsonld';
+import { contentSeoDescriptions, descriptionFromContent } from '../../data/content-seo';
 
 // Native, self-styled recipe page: full-bleed hero photo, title, the recipe
 // content (ingredients / method / tips), and the localized "go pro" product
@@ -19,9 +21,13 @@ export default function RecipeDetailTemplate({ page, nativeContent, translations
   const application = applicationForRecipe(page.translationKey, locale);
   // The CTA dialog (13 October 2026): the product block's button opens it, as on the guides.
   const dialog = ctaDialog(locale, { key: RECIPE_TO_APPLICATION[page.translationKey] || null, label: hero.title, route: page.route });
+  // Invisible Recipe markup (December 2026): the same description as the page's meta tag.
+  const recipeLd = originalRecipeJsonLd(page.route, nativeContent,
+    contentSeoDescriptions[page.route] || nativeContent.seo?.description || descriptionFromContent(nativeContent));
 
   return (
     <>
+      {recipeLd ? <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdHtml(recipeLd) }} /> : null}
       {/* Recipe pages use the post-87 Elementor CSS (not loaded globally) + preload of the hero photo (LCP). */}
       <link rel="stylesheet" href="/wp-content/uploads/elementor/css/post-87.css" precedence="page" />
       {heroImage ? <link rel="preload" as="image" href={heroImage} fetchPriority="high" /> : null}

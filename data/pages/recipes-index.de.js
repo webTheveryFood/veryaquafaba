@@ -16,7 +16,7 @@ export const recipesIndexDe = {
   footer: footerContentDe,
   seo: {
     title: "Aquafaba Tipps & Rezepte - VERY AQUAFABA",
-    description: "Explore tested recipes and inspiration from VERY AQUAFABA. Use our liquid and powdered formats in bulk to create high-performance dishes",
+    description: "Erprobte Aquafaba-Rezepte von VERY AQUAFABA, süß und herzhaft: Baiser, Macarons, Schokoladenmousse, Mayonnaise, Pavlova, Whiskey Sour, flüssig oder als Pulver.",
     image: "/wp-content/uploads/2025/09/VERYAQUAFABA_RECIPES_COVER.webp",
   },
   hero: {
