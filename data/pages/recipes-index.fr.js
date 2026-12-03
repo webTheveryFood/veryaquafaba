@@ -16,7 +16,7 @@ export const recipesIndexFr = {
   footer: footerContentFr,
   seo: {
     title: "Aquafaba Astuces et Recettes - VERY AQUAFABA",
-    description: "Explore tested recipes and inspiration from VERY AQUAFABA. Use our liquid and powdered formats in bulk to create high-performance dishes",
+    description: "Recettes avec l’aquafaba testées par VERY AQUAFABA : meringues, macarons, mousse au chocolat, mayonnaise, pavlova et whiskey sour, en liquide ou en poudre.",
     image: "/wp-content/uploads/2025/09/VERYAQUAFABA_RECIPES_COVER.webp",
   },
   hero: {

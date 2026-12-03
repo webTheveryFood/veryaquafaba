@@ -107,7 +107,7 @@ export default {
 
     'aquafaba-vs-chickpea-water': {
       title: "L'aquafaba, juste du jus de pois chiche ? | VERY AQUAFABA",
-      h1: "L'aquafaba, c'est juste du jus de pois chiche ?",
+      h1: "Une boîte de pois chiches ou un pack d'aquafaba pour vos sours ?",
       crumb: 'Aquafaba ou jus de pois chiche ?',
       description: "L'aquafaba, c'est d'abord l'eau de cuisson des pois chiches. Le jus d'une boîte face à VERY AQUAFABA : dose, préparation et service au bar.",
       lead: `Oui. L'aquafaba est le liquide de cuisson des pois chiches : le jus d'une boîte et VERY AQUAFABA partent donc de la même idée. Derrière le bar, la différence tient à la façon de les travailler. Une boîte doit être ouverte et égouttée, et le liquide peut varier selon le produit acheté. VERY AQUAFABA arrive comme un produit défini, avec une dose de travail de {dose} ml par cocktail, prêt à verser à la sortie du réfrigérateur.`,

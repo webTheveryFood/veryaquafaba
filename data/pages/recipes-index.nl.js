@@ -16,7 +16,7 @@ export const recipesIndexNl = {
   footer: footerContentNl,
   seo: {
     title: "Aquafaba Tips & Recepten - VERY AQUAFABA",
-    description: "Explore tested recipes and inspiration from VERY AQUAFABA. Use our liquid and powdered formats in bulk to create high-performance dishes",
+    description: "Recepten met aquafaba, getest door VERY AQUAFABA: meringues, macarons, chocolademousse, mayonaise, pavlova en whiskey sour, met vloeibare aquafaba of poeder.",
     image: "/wp-content/uploads/2025/09/VERYAQUAFABA_RECIPES_COVER.webp",
   },
   hero: {
