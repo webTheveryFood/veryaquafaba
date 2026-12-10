@@ -58,7 +58,8 @@ export default function CtaDialog({ content }) {
       if (toForm && document.getElementById(ENQUIRY_FORM_ID)) return;
       event.preventDefault();
       detectCountry();
-      setMode(trigger.getAttribute('data-cta-open') === 'contact' ? 'contact' : 'buy');
+      // The Spanish pilot has no shop: every opener lands on the forms (data/applications/index.js, contactOnly).
+      setMode(content.contactOnly || trigger.getAttribute('data-cta-open') === 'contact' ? 'contact' : 'buy');
       setPath(toForm ? 'pro' : null);
       ref.current?.showModal();
     };

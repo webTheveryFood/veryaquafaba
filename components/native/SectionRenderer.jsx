@@ -1,5 +1,6 @@
 import EnquiryLinks from '../applications/EnquiryLinks';
 import AwardBadge from '../applications/AwardBadge';
+import CtaDialog from '../applications/CtaDialog';
 import UpdatedDate from '../applications/UpdatedDate';
 import { imageSize } from '../../lib/image-size';
 import CARD_IMAGES from '../../data/card-images.json';
@@ -136,7 +137,13 @@ function Faq({ section }) {
   );
 }
 
+// The CTA dialog alone, closed until an opener of the page (the Spanish hub's "Contacto" in the menu) opens it.
+function Dialog({ section }) {
+  return section.cta ? <CtaDialog content={section.cta} /> : null;
+}
+
 const COMPONENTS = {
+  dialog: Dialog,
   'rich-text': RichText,
   'image-text': ImageText,
   cards: Cards,

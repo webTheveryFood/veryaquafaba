@@ -6,6 +6,10 @@ import FEST_DE from './texts/fest.de.json';
 import FEST_FR from './texts/fest.fr.json';
 import FEST_NL from './texts/fest.nl.json';
 import { FEST_PHOTOS } from './fest-routes.js';
+import JAN_TEXT from './texts/jan.json';
+import { JAN_PHOTOS } from './jan-routes.js';
+import ES_TEXT from './texts/es.json';
+import { ES_HUB, ES_PIECES, ES_BRANCHES } from './es-routes.js';
 import CALC_EN from './texts/novcalc.en.json';
 import TEXT_DE from './texts/novexp.de.json';
 import TEXT_FR from './texts/novexp.fr.json';
@@ -15,7 +19,7 @@ import CALC_FR from './texts/novcalc.fr.json';
 import CALC_NL from './texts/novcalc.nl.json';
 import { NOVEXP, NOVEXP_I18N } from './novexp-routes.js';
 import { BAKERY_ROUTES, bakeryRoute } from './bakeries-routes.js';
-import { derived, fillStrict, findRoute, fmtValue, whereToBuy, gramStyle } from '../applications/index';
+import { derived, fillStrict, findRoute, fmtValue, whereToBuy, ctaDialog, gramStyle, DEFAULT_IMAGE } from '../applications/index';
 import { UI, LOCALE_TAGS, APP_NAMES, PACK_LABELS } from '../applications/ui';
 import { RES_UI } from './ui';
 import { COUNTRY_SHOPS } from '../applications/country-shops';
@@ -36,7 +40,7 @@ const R = RES_UI.en;
 const products = findRoute('en', 'buy');
 const contact = `${products}#contact`;
 // The December pages (fest) go through the same builder; their copy is in texts/fest.en.json.
-const GENERATED = { ...NOV_EN, ...FEST_EN };
+const GENERATED = { ...NOV_EN, ...FEST_EN, ...JAN_TEXT.en };
 // A link is placed only toward a page that is built (a December page waits for its copy, so nothing links to a 404).
 const KNOWN = new Set([...ROUTES, ...Object.keys(GENERATED).filter((id) => NOVEXP[id]).map((id) => NOVEXP[id][0]), ...Object.values(NOVEXP_I18N).flatMap((pages) => Object.values(pages).map(([route]) => route))]);
 
@@ -182,7 +186,7 @@ const PHOTOS = {
   'P4-083': `${W}macaron-pistachio.webp`, 'P4-084': `${W}macaron-orange.webp`, 'P4-085': `${W}macaron-lavender.webp`,
   'P4-086': `${W}macaron-pink.webp`, 'P4-087': `${W}macaron-coffee.webp`, 'P4-077': `${U}reference-index.webp`, 'P4-089': `${U}aquafaba-wholesale.webp`,
 };
-Object.assign(PHOTOS, FEST_PHOTOS);
+Object.assign(PHOTOS, FEST_PHOTOS, JAN_PHOTOS);
 
 // The branch of each route: breadcrumb parent and eyebrow.
 function branch(route) {
@@ -412,6 +416,7 @@ function build(id, gen) {
       ...sections,
     ],
     faq: { title: ui.faqTitle, items: (d.end.faq || []).map((f) => ({ q: plain(copy(f.question)), a: plain(copy(f.answer)) })) },
+    ...(gen.cards ? { cocktailCards: gen.cards } : {}),
     whereToBuy: whereToBuy('en', null, contact, route, title),
     related: { title: ui.relatedTitle, items: related },
     breadcrumbs: [
@@ -428,9 +433,9 @@ function build(id, gen) {
 // Earlier translations supply rendered HTML. The November 26 consumer translations keep
 // the English sources' fact tokens and link targets so the builder can localize them.
 const TEXTS = {
-  de: { ...TEXT_DE, ...FEST_DE },
-  fr: { ...TEXT_FR, ...FEST_FR },
-  nl: { ...TEXT_NL, ...FEST_NL },
+  de: { ...TEXT_DE, ...FEST_DE, ...JAN_TEXT.de },
+  fr: { ...TEXT_FR, ...FEST_FR, ...JAN_TEXT.fr },
+  nl: { ...TEXT_NL, ...FEST_NL, ...JAN_TEXT.nl },
 };
 const CALC = { de: CALC_DE, fr: CALC_FR, nl: CALC_NL };
 const noTags = (s) => String(s || '').replace(/<[^>]+>/g, '');
@@ -466,7 +471,8 @@ const toolFacts = (locale) => ({
 
 function buildTranslated(id, gen, locale) {
   const [route, title] = NOVEXP_I18N[locale][id];
-  const tool = NOVEXP[id][2];
+  // A page of one language only (a king cake tradition) has no English entry.
+  const tool = NOVEXP[id]?.[2];
   const l = UI[locale];
   const r = RES_UI[locale];
   const buy = findRoute(locale, 'buy');
@@ -498,6 +504,7 @@ function buildTranslated(id, gen, locale) {
       ...d.content.secciones.map((s, i) => ({ type: 'rich-text', id: `s${i + 1}`, title: noTags(copy(s.h2)), html: sectionHtml[i] })),
     ],
     faq: { title: l.faqTitle, items: (d.end.faq || []).map((f) => ({ q: noTags(copy(f.question)), a: noTags(copy(f.answer)) })) },
+    ...(gen.cards ? { cocktailCards: gen.cards } : {}),
     whereToBuy: whereToBuy(locale, null, `${buy}#contact`, route, title),
     related: { title: l.relatedTitle, items: related },
     breadcrumbs: [
@@ -513,12 +520,73 @@ function buildTranslated(id, gen, locale) {
 
 // A translated page is built once its text is in and, for a tool page, once the calculator has the texts of that language.
 const translated = Object.entries(TEXTS).flatMap(([locale, texts]) => Object.entries(texts)
-  .filter(([id]) => NOVEXP_I18N[locale][id] && NOVEXP[id] && (!NOVEXP[id][2] || CALC[locale].toolTitle))
+  .filter(([id]) => NOVEXP_I18N[locale][id] && (!NOVEXP[id]?.[2] || CALC[locale].toolTitle))
   .map(([id, gen]) => [NOVEXP_I18N[locale][id][0], buildTranslated(id, gen, locale)]));
+
+// The Spanish pilot (es-routes.js, December 2026). The copy came back as text with its figures written out (the briefs
+// gave the facts), so it is laid out like the English pages: paragraphs, each anchor on its own words, leftovers to the
+// links list. No word links (they point at pages Spanish does not have) and no shop: the purchase block and the button
+// under the lead open the dialog on the contact form and the B2B form. The breadcrumb parent is the Spanish hub.
+const ES_PHOTOS = { 'ES-07': `${C}PISCO-SOUR.webp`, 'ES-08': '/wp-content/uploads/2026/11/christmas-brioche-cinnamon-rolls.webp' };
+const esPhoto = (id) => PHOTOS[id] || ES_PHOTOS[id];
+const esBranch = (route) => route.slice(ES_HUB.length).split('/')[0];
+
+function buildSpanish(id) {
+  const [route, title] = NOVEXP_I18N.es[id];
+  const gen = ES_TEXT[ES_PIECES[id]];
+  const d = gen.data;
+  const l = UI.es;
+  const sections = d.content.secciones.map((s, i) => ({ type: 'rich-text', id: `s${i + 1}`, title: s.h2, html: blocks(s.texto) }));
+  if (d.end.cierre) sections.at(-1).html += `\n${blocks(d.end.cierre)}`;
+  const htmls = [blocks(d.intro.texto), ...sections.map((s) => s.html)];
+  const left = placeLinks(htmls, d.end.anchors || [], route);
+  sections.forEach((s, i) => { s.html = htmls[i + 1]; });
+  // Go further: the anchors the text did not take, the other pages of the same branch, the hub.
+  const siblings = Object.values(NOVEXP_I18N.es).filter(([href]) => esBranch(href) === esBranch(route)).map(([href, label]) => ({ href, label }));
+  const seen = new Set([route]);
+  const related = [...left, ...siblings, { href: ES_HUB, label: l.resourcesLink }].filter((x) => !seen.has(x.href) && seen.add(x.href));
+  const content = {
+    locale: 'es', route, type: 'editorial', section: 'novexp', key: id,
+    source: { event: gen.id, lote: gen.lote, piece: ES_PIECES[id] },
+    ...dated('es'),
+    seo: { title: d.intro.title, description: d.intro.description, image: esPhoto(id) },
+    heroImage: esPhoto(id),
+    hero: { eyebrow: ES_BRANCHES[esBranch(route)], title, text: '', html: htmls[0] },
+    sections,
+    faq: { title: l.faqTitle, items: d.end.faq.map((f) => ({ q: plain(f.question), a: plain(f.answer) })) },
+    // The last section already says how to order: the block under it is the button alone.
+    whereToBuy: { ...whereToBuy('es', null, '#contact', route, title), title: null },
+    related: { title: l.relatedTitle, items: related },
+    breadcrumbs: [{ name: l.resourcesName, href: ES_HUB }, { name: title, href: route }],
+  };
+  content.jsonLd = applicationJsonLd(content);
+  return content;
+}
+
+// The Spanish hub: one card per page (its H1, its description, its photo), the seasonal roscón first. H1, title and
+// description are the approved plan's. "Contacto" in the menu opens the dialog the hub carries.
+function buildSpanishHub() {
+  const order = ['ES-08', ...Object.keys(NOVEXP_I18N.es).filter((id) => id !== 'ES-08')];
+  const description = 'Guías en español para usar VERY AQUAFABA: cuánta aquafaba por clara y por huevo, cócteles sin clara, el polvo y cómo pedirla desde España.';
+  return {
+    locale: 'es', route: ES_HUB, type: 'resources',
+    seo: { title: 'Recursos sobre aquafaba en español | VERY AQUAFABA', description, image: DEFAULT_IMAGE },
+    hero: { eyebrow: UI.es.resourcesName, title: 'Aquafaba para su cocina, su obrador o su barra', text: description },
+    sections: [
+      { type: 'cards', id: 'pages', items: order.map((id) => {
+        const [href, title] = NOVEXP_I18N.es[id];
+        return { href, title, text: ES_TEXT[ES_PIECES[id]].data.intro.description, image: esPhoto(id), label: UI.es.cardCta };
+      }) },
+      { type: 'dialog', id: 'contact', cta: ctaDialog('es', { label: UI.es.resourcesName, route: ES_HUB }) },
+    ],
+  };
+}
+export const spanishHub = { [ES_HUB]: buildSpanishHub() };
 
 // Only the topics whose copy has come back are built; the routes of the others wait.
 export const novexpPages = Object.fromEntries([
   ...Object.entries(GENERATED).filter(([id]) => NOVEXP[id]).map(([id, gen]) => [NOVEXP[id][0], build(id, gen)]),
   ...translated,
+  ...Object.keys(NOVEXP_I18N.es).map((id) => [NOVEXP_I18N.es[id][0], buildSpanish(id)]),
 ]);
 export const novexpBuilt = new Set(Object.keys(novexpPages));

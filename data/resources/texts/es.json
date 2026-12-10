@@ -1,0 +1,646 @@
+{
+ "ES-01": {
+  "id": 89101,
+  "lote": "9006c791-89ed-4d76-8057-c8eebb6368fd",
+  "model": "gpt-5.6-terra",
+  "data": {
+   "intro": {
+    "title": "Comprar aquafaba en España",
+    "description": "VERY AQUAFABA llega a España a través de distribuidores. Envíe su consulta para su bar, restaurante u obrador y le respondemos en dos días hábiles.",
+    "h1": "¿Dónde comprar VERY AQUAFABA en España?",
+    "texto": "En España, VERY AQUAFABA se pide con una consulta en el formulario de abajo y le respondemos en <strong>dos días hábiles</strong>, tanto si cocina en casa como si compra para un bar, restaurante u obrador.\n\nVERY AQUAFABA es aquafaba de cocción de garbanzo filtrada y estandarizada, lista para usar en formato líquido o en polvo. El líquido de 1 L equivale a 33 claras de huevo. Esta guía explica cómo enviarnos su consulta, qué datos conviene incluir, qué formato puede encajar según el transporte y cómo conservar el producto cuando lo reciba."
+   },
+   "content": {
+    "secciones": [
+     {
+      "h2": "¿Cómo se pide VERY AQUAFABA en España?",
+      "texto": "Atendemos los pedidos en España a través de distribuidores, no mediante una tienda online. Si compra para su cocina en casa o tiene una consulta general, puede usar el formulario de contacto de abajo.\n\nSi necesita VERY AQUAFABA para un bar, restaurante u obrador, use el formulario de consulta profesional. Indique el uso que va a darle para que podamos orientarle sobre el formato disponible. Puede conocer el proceso para <a href=\"/es/recursos/profesionales/probar-y-pedir/\">probar y pedir VERY AQUAFABA para su producción</a> antes de enviar los datos.\n\nLe responderemos en dos días hábiles. Los formatos grandes se cotizan para su proyecto, con la ficha técnica, el pedido mínimo y el plazo de entrega."
+     },
+     {
+      "h2": "¿Qué conviene poner en su consulta?",
+      "texto": "Si cocina en casa, indique si prefiere líquido o polvo y para qué preparación quiere usarlo.\n\nPara un bar, restaurante u obrador, añada el nombre de la empresa, el país, la aplicación y el volumen mensual previsto. Por ejemplo, puede indicar si lo necesita para montar merengue, elaborar macarons o usarlo en coctelera.\n\nEl líquido está disponible en Tetrapak de 1 L, que equivale a 33 claras de huevo. También trabajamos con <a href=\"/es/recursos/aquafaba-en-polvo/que-es-aquafaba-en-polvo/\">aquafaba en polvo</a> en bolsas de 30 g, 200 g y 3 kg."
+     },
+     {
+      "h2": "¿Pide desde lejos? Lo que pesa cada clara en el transporte",
+      "texto": "Cuando el transporte influye en su decisión, conviene comparar el producto antes de reconstituirlo. Una clara de huevo se sustituye con 30 g de VERY AQUAFABA líquida. En polvo, se usan 2 g y se añaden 30 ml de agua en el lugar de uso.\n\nEl polvo debe mezclarse primero con agua, nunca incorporarse seco a la preparación. Esa mezcla produce 32 g de aquafaba y sustituye una clara de huevo. Por eso puede ser una opción a valorar cuando necesita recibir el producto a distancia y añadir el agua en su cocina u obrador.\n\nEl formato líquido puede encajar si prefiere abrir y usar. El polvo puede encajar si quiere reconstituir solo la cantidad necesaria para cada elaboración."
+     },
+     {
+      "h2": "¿Cómo se conserva cuando llega?",
+      "texto": "Guarde el Tetrapak y la bolsa de polvo sin abrir a temperatura ambiente. Ambos formatos se conservan al menos 12 meses cerrados. Revise siempre la fecha de consumo preferente indicada en el envase.\n\nUna vez abierta, la aquafaba líquida se conserva de 3 a 4 días en frigorífico, entre 2 y 6 °C. Anote la fecha de apertura en el envase para controlar su uso. El polvo abierto puede mantenerse hasta la fecha de consumo preferente si permanece seco y bien cerrado.\n\nSi necesita formatos grandes, disponemos de bag-in-box de 10 L, bolsa de 3 kg e IBC de 1 T. Envíe la consulta profesional del formulario de abajo e indique su aplicación y volumen mensual para solicitar ficha técnica, pedido mínimo y plazo de entrega."
+     }
+    ]
+   },
+   "end": {
+    "faq": [
+     {
+      "question": "¿Hay alguna tienda online que venda VERY AQUAFABA en España?",
+      "answer": "No, en España no hay ninguna tienda online que venda VERY AQUAFABA. Envíe su consulta con el formulario de abajo y se la servimos a través de distribuidores."
+     },
+     {
+      "question": "¿Cuánto tardan en responder a mi consulta?",
+      "answer": "Le responderemos en dos días hábiles. Puede usar el formulario de contacto para una consulta general o el formulario profesional si compra para un bar, restaurante u obrador."
+     },
+     {
+      "question": "¿Puedo pedir solo el polvo?",
+      "answer": "Sí, puede consultar por VERY AQUAFABA en polvo. Está disponible en bolsas de 30 g, 200 g y 3 kg, y debe reconstituirse con agua antes de usarlo."
+     },
+     {
+      "question": "¿Cuánto dura la aquafaba líquida una vez abierta?",
+      "answer": "Una vez abierta, la aquafaba líquida se conserva de 3 a 4 días en frigorífico, entre 2 y 6 °C. Le recomendamos anotar la fecha de apertura en el envase."
+     },
+     {
+      "question": "¿Qué formatos grandes tienen?",
+      "answer": "Disponemos de bag-in-box de 10 L, bolsa de polvo de 3 kg e IBC de 1 T. Estos formatos se consultan por proyecto e incluyen la información sobre ficha técnica, pedido mínimo y plazo de entrega."
+     }
+    ],
+    "cierre": "Elija el formulario que corresponda a su consulta e indique cómo quiere usar VERY AQUAFABA. Si compra para casa, puede explicar la preparación que tiene en mente. Si compra para un negocio, añada su aplicación y volumen mensual para que podamos responderle con el formato adecuado.",
+    "anchors": [
+     {
+      "text": "probar y pedir VERY AQUAFABA para su producción",
+      "url": "/es/recursos/profesionales/probar-y-pedir/"
+     },
+     {
+      "text": "aquafaba en polvo",
+      "url": "/es/recursos/aquafaba-en-polvo/que-es-aquafaba-en-polvo/"
+     },
+     {
+      "text": "claras de huevo veganas",
+      "url": "/es/recursos/sustituto-huevo/claras-de-huevo-veganas/"
+     }
+    ]
+   }
+  }
+ },
+ "ES-02": {
+  "id": 89102,
+  "lote": "9006c791-89ed-4d76-8057-c8eebb6368fd",
+  "model": "gpt-5.6-terra",
+  "data": {
+   "intro": {
+    "title": "Probar y pedir aquafaba para producción",
+    "description": "De la consulta al suministro en cuatro pasos: qué enviarnos, la prueba en su receta, el presupuesto con ficha técnica y pedido mínimo, y el primer pedido.",
+    "h1": "Cómo probar y pedir VERY AQUAFABA para su producción",
+    "texto": "Cuando va a llevar una fórmula a una tirada piloto, puede iniciar una consulta para probar VERY AQUAFABA dentro de su propio proceso. El formato líquido de <strong>1 L equivale a 33 claras de huevo</strong>, una referencia para dimensionar la prueba y la producción. VERY AQUAFABA es agua de cocción de garbanzo filtrada y estandarizada, en líquido y en polvo.\n\nEn la consulta profesional, indíquenos qué producto fabrica, el volumen mensual previsto, su país y el formato que está valorando. Respondemos en dos días laborables y puede avanzar por una prueba documentada, un presupuesto y el suministro mediante el distribuidor de su país. Esta guía explica qué preparar en cada paso, desde la fórmula de prueba hasta el primer pedido, sin separar la validación técnica de las necesidades de producción."
+   },
+   "content": {
+    "secciones": [
+     {
+      "h2": "Paso 1: la consulta, con lo que produce y cuánto",
+      "texto": "Describa el producto que fabrica, la receta o aplicación que quiere evaluar y la cantidad prevista para la tirada piloto. Añada el volumen mensual que espera trabajar, su país y el formato que está considerando. El formulario profesional de abajo recoge la empresa, el país, la aplicación y el volumen mensual para situar la solicitud desde el inicio.\n\n<table><thead><tr><th>Formato</th><th>Claras de huevo que sustituye</th></tr></thead><tbody><tr><td>Tetrapak de 1 L (líquido)</td><td>33 claras</td></tr><tr><td>Bag-in-box de 10 L (líquido)</td><td>330 claras</td></tr><tr><td>IBC de 1 T (líquido)</td><td>33.000 claras</td></tr><tr><td>Bolsa de 30 g de polvo</td><td>15 claras</td></tr><tr><td>Bolsa de 200 g de polvo</td><td>100 claras</td></tr><tr><td>Bolsa de 3 kg de polvo</td><td>1.500 claras</td></tr></tbody></table>\n\nEsta equivalencia permite plantear la prueba con el formato que encaja con su volumen previsto."
+     },
+     {
+      "h2": "Paso 2: la prueba en su propia receta",
+      "texto": "Una fórmula lista para una tirada piloto se revisa dentro de su receta y de su proceso habitual. Defina antes los criterios con los que va a valorar la prueba. Registre la dosis, el orden de mezclado y el resultado en cada etapa para poder comparar el ajuste de la fórmula.\n\nSi evalúa aquafaba en polvo, prepárela primero con agua y no incorpore el polvo seco a la receta. Prepare solo la cantidad que necesita para el lote de prueba. Tras una consulta cualificada, nuestra respuesta incluye el envío de una muestra para realizar esta evaluación en su propio proceso."
+     },
+     {
+      "h2": "Paso 3: presupuesto, ficha técnica, pedido mínimo y plazo",
+      "texto": "Puede solicitar la ficha técnica y el certificado de análisis al realizar una consulta cualificada. No los publicamos.\n\nCuando haya validado la prueba, el presupuesto y el suministro se gestionan mediante el distribuidor de su país. El bag-in-box de 10 L, la bolsa de polvo de 3 kg y el IBC de 1 T se cotizan para cada proyecto, con la ficha técnica, el pedido mínimo y el plazo de entrega."
+     },
+     {
+      "h2": "Paso 4: el primer pedido y los siguientes",
+      "texto": "Con la prueba validada, el formato definido y la cotización revisada, el primer pedido se canaliza a través del distribuidor de su país. En España y Latinoamérica, el suministro empieza con la consulta.\n\nPara los pedidos siguientes, revise el volumen según su consumo y el manejo del formato elegido. El líquido abierto se conserva de 3 a 4 días en frío, entre 2 y 6 °C, y debe anotar la fecha de apertura en el envase. El polvo abierto se mantiene seco y bien cerrado hasta la fecha de consumo preferente."
+     }
+    ]
+   },
+   "end": {
+    "faq": [
+     {
+      "question": "¿Qué datos necesitan para darme un presupuesto?",
+      "answer": "Indique qué produce, la aplicación que quiere probar, el volumen mensual previsto, su país y el formato que está valorando. También conviene incluir la cantidad prevista para la tirada piloto, para que podamos situar su necesidad de suministro."
+     },
+     {
+      "question": "¿Me envían la ficha técnica antes de pedir?",
+      "answer": "Puede solicitar la ficha técnica y el certificado de análisis al realizar una consulta cualificada. No los publicamos: se envían a petición, con una consulta cualificada."
+     },
+     {
+      "question": "¿Cuál es el pedido mínimo?",
+      "answer": "El pedido mínimo se define en la cotización de su proyecto. Para el bag-in-box de 10 L, la bolsa de polvo de 3 kg y el IBC de 1 T, la propuesta incluye el pedido mínimo y el plazo de entrega."
+     },
+     {
+      "question": "¿Cuánto tardan en contestar?",
+      "answer": "Respondemos a la consulta en dos días laborables. En España y Latinoamérica, puede iniciar la solicitud mediante el formulario profesional de abajo."
+     }
+    ],
+    "cierre": "Si ya tiene una fórmula para evaluar, complete la consulta profesional del formulario de abajo con su aplicación, país, volumen mensual previsto y formato de interés. Revisaremos la información para orientar la prueba, facilitar la documentación disponible y preparar la vía de suministro mediante el distribuidor correspondiente.",
+    "anchors": [
+     {
+      "text": "pedir VERY AQUAFABA en España",
+      "url": "/es/recursos/donde-comprar/espana/"
+     },
+     {
+      "text": "la aquafaba en polvo",
+      "url": "/es/recursos/aquafaba-en-polvo/que-es-aquafaba-en-polvo/"
+     },
+     {
+      "text": "su carta de cócteles",
+      "url": "/es/recursos/profesionales/carta-de-cocteles-sin-clara/"
+     }
+    ]
+   }
+  }
+ },
+ "ES-03": {
+  "id": 89103,
+  "lote": "9006c791-89ed-4d76-8057-c8eebb6368fd",
+  "model": "gpt-5.6-terra",
+  "data": {
+   "intro": {
+    "title": "Claras de huevo veganas listas para usar",
+    "description": "30 g de VERY AQUAFABA líquida sustituyen una clara de huevo. Cuántas claras salen de cada envase, cómo se monta y cuánto dura una vez abierta en frío.",
+    "h1": "Claras de huevo veganas listas para usar: la aquafaba",
+    "texto": "Está separando huevos para un merengue o una mousse y prefiere tener las claras listas para verter. <strong>30 g de VERY AQUAFABA líquida sustituyen una clara de huevo</strong>: es agua de cocción de garbanzo filtrada y estandarizada, vegana y sin huevo, que puede montar, emulsionar o usar para ligar en repostería. Puede medirla como una clara y trabajar con ella sin abrir huevos.\n\nSi quiere hornear macarons, preparar una mousse o decidir entre líquido y polvo, conviene mirar cuánto va a usar y cuándo terminará el envase abierto. Esta guía explica cómo elegir el formato y pedir VERY AQUAFABA desde España."
+   },
+   "content": {
+    "secciones": [
+     {
+      "h2": "¿Cuánta aquafaba por clara?",
+      "texto": "Cuando una receta habla de una clara, mida 30 g de VERY AQUAFABA líquida. Un envase de 1 L equivale a 33 claras, una referencia útil si va a hacer varias tandas de merengue, mousse o macarons. Pésela si la receta está escrita en gramos y viértala como la clara que sustituye, sin tener que separar yemas.\n\nNo todas las recetas usan la clara del mismo modo. Para una espuma necesita montarla, mientras que en otras elaboraciones puede actuar como ligante o emulsionante. Si está cambiando una receta con huevo, consulte también el sustituto del huevo vegetal para distinguir qué parte del huevo pide cada preparación."
+     },
+     {
+      "h2": "Montarla para merengue, mousse o macarons",
+      "texto": "Para el merengue, enfríe 150 g de aquafaba a 4 °C y móntela a velocidad alta hasta los picos suaves, durante 3 a 5 minutos. Añada el azúcar poco a poco y continúe hasta lograr picos firmes y brillantes. Esa cantidad equivale a 5 claras.\n\nPara una mousse, use 120 g, equivalentes a 4 claras, y forme primero la espuma con el mismo orden. Incorpore el chocolate fundido, enfriado a 35 °C o menos, con movimientos ligeros. Los macarons también parten de 120 g o 4 claras: tras los picos firmes, integre la harina de almendra y el azúcar glas tamizados sin trabajar la mezcla en exceso."
+     },
+     {
+      "h2": "¿Va a terminar el envase abierto a tiempo?",
+      "texto": "Un envase líquido abierto debe guardarse en nevera entre 2 y 6 °C y consumirse en 3 a 4 días. Escriba la fecha de apertura en el envase para poder decidirlo al planificar la receta.\n\nLa comparación ayuda a verlo: un envase de 1 L equivale a 33 claras, una tanda de merengues usa 5 claras y una de mousse o macarons usa 4. Si no prevé utilizar varias preparaciones dentro de ese plazo, el polvo permite reconstituir solo la cantidad que necesita."
+     },
+     {
+      "h2": "Si usa poca, el sobre de polvo",
+      "texto": "Cuando hace pocas recetas o necesita una sola clara, el polvo evita abrir un envase líquido para una cantidad pequeña. Para obtener el equivalente a una clara, mezcle primero 2 g de polvo con 30 ml de agua. Esa mezcla da 32 g de aquafaba preparada, equivalente a una clara.\n\nNo añada el polvo directamente a la masa o al bol de la batidora. Reconstituya solo lo que vaya a usar. Una vez abierto, guarde el envase de polvo seco y bien cerrado hasta la fecha de consumo preferente indicada en el sobre. La bolsa de 30 g de aquafaba en polvo da para 15 claras."
+     },
+     {
+      "h2": "Cómo pedirla desde España",
+      "texto": "En España no hay una tienda online que venda VERY AQUAFABA. La servimos a través de distribuidores, por eso la compra comienza con una consulta.\n\nSi la quiere para su cocina, use el formulario de contacto de abajo e indique qué desea preparar. Si compra para una pastelería pequeña, puede usar el formulario de consulta profesional. Respondemos en un plazo de dos días laborables."
+     }
+    ]
+   },
+   "end": {
+    "faq": [
+     {
+      "question": "¿Cuántas claras salen de un litro de aquafaba?",
+      "answer": "Un envase de 1 L de VERY AQUAFABA equivale a 33 claras. Para una receta que pide una clara, puede medir 30 g de aquafaba líquida."
+     },
+     {
+      "question": "¿Cuánto dura abierta en la nevera?",
+      "answer": "Una vez abierto, el formato líquido se conserva 3 a 4 días en nevera entre 2 y 6 °C. Debe anotar la fecha de apertura en el envase para controlar ese plazo."
+     },
+     {
+      "question": "¿Cómo preparo el polvo para que equivalga a una clara?",
+      "answer": "Mezcle primero 2 g de polvo con 30 ml de agua. Obtendrá 32 g de aquafaba preparada, equivalente a una clara, y no debe añadir el polvo en seco a la receta."
+     },
+     {
+      "question": "¿La aquafaba lleva alérgenos?",
+      "answer": "VERY AQUAFABA no contiene huevo, lácteos, gluten ni soja. El garbanzo no forma parte de los 14 alérgenos que exige declarar la normativa de la Unión Europea. Aun así, existen alergias al garbanzo y a otras legumbres: revise también los demás ingredientes antes de describir un plato como vegano o sin alérgenos."
+     }
+    ],
+    "cierre": "Si va a empezar con merengue, mousse o macarons, anote cuántas claras pide su receta y elija líquido si va a utilizarlo en los días posteriores a abrirlo, o polvo si va a reconstituir solo una parte.",
+    "anchors": [
+     {
+      "text": "sustituto del huevo vegetal",
+      "url": "/es/recursos/sustituto-huevo/sustituto-de-huevo-vegetal/"
+     },
+     {
+      "text": "aquafaba en polvo",
+      "url": "/es/recursos/aquafaba-en-polvo/que-es-aquafaba-en-polvo/"
+     },
+     {
+      "text": "postres de San Valentín sin huevo",
+      "url": "/es/recursos/aplicaciones/postres-san-valentin-sin-huevo/"
+     }
+    ]
+   }
+  }
+ },
+ "ES-04": {
+  "id": 89104,
+  "lote": "9006c791-89ed-4d76-8057-c8eebb6368fd",
+  "model": "gpt-5.6-terra",
+  "data": {
+   "intro": {
+    "title": "Sustituto del huevo vegetal de garbanzo",
+    "description": "La aquafaba de garbanzo sustituye el huevo entero o solo la clara: 45 g por huevo y 30 g por clara. Para qué recetas sirve y cuánta conviene pedir.",
+    "h1": "Un sustituto del huevo vegetal, hecho de garbanzo",
+    "texto": "Cuando en enero quiere volver a hornear o cocinar sin usar huevo, <strong>45 g de VERY AQUAFABA sustituyen un huevo entero y 30 g sustituyen una clara</strong>. Es un sustituto del huevo vegetal hecho con agua de cocción de garbanzos, filtrada y estandarizada para que pueda repetir la receta con una referencia clara.\n\nVERY AQUAFABA lleva agua y garbanzos. El producto es vegano y sin huevo, y puede montarse para merengues, ligar masas y emulsionar una mayonesa. Así no tendrá que decidir a ojo si la receta pide un huevo entero, una clara o una yema. Puede elegirla líquida o en polvo según lo que vaya a preparar y la frecuencia con que cocine en casa. Esta guía explica las equivalencias, cómo incorporarla y qué formato pedir."
+   },
+   "content": {
+    "secciones": [
+     {
+      "h2": "¿Cuánta aquafaba por huevo?",
+      "texto": "Si una receta pide un huevo entero, mida 45 g de aquafaba. Cuando solo pide una clara, use 30 g. Para sustituir una yema en preparaciones donde haga falta aportar riqueza, use 15 g de aquafaba junto con 10 g de aceite.\n\nSi prefiere aquafaba en polvo, primero debe mezclarla con agua. Para una clara, prepare 2 g de polvo con 30 ml de agua, lo que da 32 g de aquafaba. Para un huevo entero, prepare 3 g con 45 ml de agua. No añada el polvo directamente a la masa."
+     },
+     {
+      "h2": "Monta, liga y emulsiona: qué hace en su receta",
+      "texto": "Cuando una receta necesita volumen, puede montar la aquafaba como montaría una clara. Enfríela antes, entre 4 y 6 °C, y añádala con movimientos suaves al resto de la preparación cuando ya haya alcanzado la textura que busca.\n\nEn una masa de galletas, ayuda a ligar los ingredientes y a dar estructura. En una mayonesa, contribuye a emulsionar, es decir, a unir la parte líquida con el aceite. En masas con bastante grasa, mézclela primero con el azúcar antes de añadir la grasa. Si la receta lleva mucho azúcar, móntela con una parte del azúcar antes de continuar."
+     },
+     {
+      "h2": "Recetas para empezar en enero",
+      "texto": "Después de las fiestas, puede empezar con recetas en las que el papel del huevo sea fácil de reconocer. En bizcochos y genovesas, la aquafaba aporta ligereza y suavidad. En galletas, ayuda a ligar la masa. En brioches y bollos dulces, se incorpora con los líquidos de la masa.\n\nTambién puede usarla en brownies y magdalenas para aportar humedad, o en una mayonesa para emulsionar. Si sustituye huevo entero, reduzca entre un 5 y un 10 % los demás líquidos, como agua o leche, y hornee la elaboración por completo. Si sustituye solo claras, no hace falta cambiar el resto de líquidos de la receta."
+     },
+     {
+      "h2": "¿Cuánto cocina sin huevo por semana?",
+      "texto": "La frecuencia con que hornea le ayudará a decidir qué cantidad le conviene tener en casa. El formato líquido de 1 L equivale a 33 claras. Una vez abierto, guárdelo en la nevera entre 2 y 6 °C, anote la fecha de apertura en el envase y úselo en 3 a 4 días.\n\nSin abrir, el Tetrapak y la bolsa se conservan al menos 12 meses a temperatura ambiente. Si cocina en cantidades pequeñas o de forma ocasional, puede valorar el polvo y preparar solo lo que necesite. Una vez abierta, la bolsa de polvo debe mantenerse seca y bien cerrada hasta la fecha de consumo preferente indicada."
+     },
+     {
+      "h2": "Cómo pedirla",
+      "texto": "Cuando ya sepa si quiere hacer merengues, bollería, galletas o mayonesa, indíquenos qué va a preparar y si prefiere formato líquido o en polvo. En España y América Latina atendemos cada país a través de distribuidores.\n\nPara consultas de cocina en casa, use el formulario de contacto de abajo. Le respondemos en un plazo de dos días laborables."
+     }
+    ]
+   },
+   "end": {
+    "faq": [
+     {
+      "question": "¿Cuánta aquafaba equivale a un huevo entero?",
+      "answer": "Para sustituir un huevo entero, use 45 g de VERY AQUAFABA. Si la receta necesita solo una clara, use 30 g."
+     },
+     {
+      "question": "¿Sirve para ligar una masa?",
+      "answer": "Sí, puede usarla para ligar masas como las de galletas y para aportar estructura. Añádala directamente cuando la receta requiera ligar o humedad, en lugar de montarla."
+     },
+     {
+      "question": "¿A qué sabe la aquafaba?",
+      "answer": "En el envase tiene una ligera nota tostada. Cuando se agita en una bebida, esa nota desaparece."
+     },
+     {
+      "question": "¿Cuánto dura sin abrir?",
+      "answer": "El formato líquido sin abrir se conserva al menos 12 meses a temperatura ambiente. Revise siempre la fecha de consumo preferente indicada en el envase."
+     }
+    ],
+    "cierre": "Empiece por una receta en la que el huevo tenga un papel claro, como unas galletas o una mayonesa. Anote si necesita sustituir un huevo entero o claras y prepare la cantidad correspondiente.",
+    "anchors": [
+     {
+      "text": "claras de huevo veganas",
+      "url": "/es/recursos/sustituto-huevo/claras-de-huevo-veganas/"
+     },
+     {
+      "text": "aquafaba en polvo",
+      "url": "/es/recursos/aquafaba-en-polvo/que-es-aquafaba-en-polvo/"
+     },
+     {
+      "text": "roscón de Reyes sin huevo",
+      "url": "/es/recursos/sustituto-huevo/roscon-de-reyes-sin-huevo/"
+     }
+    ]
+   }
+  }
+ },
+ "ES-05": {
+  "id": 89105,
+  "lote": "9006c791-89ed-4d76-8057-c8eebb6368fd",
+  "model": "gpt-5.6-terra",
+  "data": {
+   "intro": {
+    "title": "Aquafaba en polvo: qué es y cómo se usa",
+    "description": "2 g de VERY AQUAFABA en polvo y 30 ml de agua dan 32 g de aquafaba, lo mismo que 32 g de la líquida. Cómo se prepara, para qué sirve y cómo se guarda.",
+    "h1": "¿Qué es la aquafaba en polvo y cómo se usa?",
+    "texto": "Cuando una receta pide una clara o una coctelera necesita espuma, la aquafaba en polvo se prepara con <strong>2 g de polvo y 30 ml de agua para obtener 32 g de aquafaba, equivalentes a una clara</strong>. En VERY AQUAFABA partimos del agua de cocción de garbanzos, filtrada y estandarizada, para que se comporte del mismo modo en cada preparación. Primero se reconstituye con agua, nunca se añade seca.\n\nPuede montarla para merengues, mousse y macarons, usarla en cócteles, emulsionar mayonesa o ligar masas de repostería. Para cocinar en casa, conviene preparar únicamente la cantidad que pide la receta. En un obrador o una barra, el polvo permite planificar cada elaboración desde un formato cerrado. Esta guía explica cómo mezclarla, conservar el sobre abierto, elegir el formato y pedirla desde España o Latinoamérica."
+   },
+   "content": {
+    "secciones": [
+     {
+      "h2": "Cómo se prepara: 2 g de polvo y 30 ml de agua",
+      "texto": "Empiece midiendo el agua que necesita y reconstituya el polvo antes de incorporarlo al resto de ingredientes. Para una clara, combine 2 g de polvo con 30 ml de agua: obtendrá 32 g de aquafaba, la misma cantidad que 32 g de la versión líquida.\n\nNo añada el polvo directamente a una masa, una crema o una coctelera. Mézclelo primero con el agua hasta integrarlo y use la aquafaba resultante en su elaboración. Si necesita más cantidad, prepare solo la que corresponda a la receta o al servicio que va a realizar."
+     },
+     {
+      "h2": "Qué puede hacer con ella",
+      "texto": "Una vez reconstituida, la aquafaba puede montarse para preparar merengues, mousse y macarons. También emulsiona mayonesa y ayuda a ligar elaboraciones de repostería. VERY AQUAFABA es vegana y sin huevo.\n\nPara cocinar en casa, puede sustituir una clara en la receta y trabajarla como aquafaba líquida. En un obrador, permite preparar la cantidad necesaria para cada tanda. En coctelería, mida 20 ml por bebida con un jigger. Agite en seco durante 10 a 15 segundos y después con hielo durante 10 a 15 segundos. Beba con responsabilidad."
+     },
+     {
+      "h2": "Cómo se guarda una vez abierto",
+      "texto": "El sobre sin abrir puede conservarse durante al menos 12 meses a temperatura ambiente. Tras abrirlo, manténgalo seco y bien cerrado. En esas condiciones, el polvo se conserva hasta la fecha de consumo preferente indicada en el sobre.\n\nEvite que entre humedad en el envase al medir el producto. Prepare la aquafaba con agua solo cuando vaya a usarla, en lugar de reconstituir más cantidad de la que necesita. Así podrá mantener el polvo restante cerrado y disponible para la siguiente receta, tanda de obrador o servicio de barra."
+     },
+     {
+      "h2": "Sobres de 30 g, 200 g y 3 kg: cuántas claras da cada uno",
+      "texto": "<table><thead><tr><th>Sobre</th><th>Claras</th></tr></thead><tbody><tr><td>30 g</td><td>15 claras</td></tr><tr><td>200 g</td><td>100 claras</td></tr><tr><td>3 kg</td><td>1.500 claras</td></tr></tbody></table>"
+     },
+     {
+      "h2": "Cómo pedirla desde España o Latinoamérica",
+      "texto": "En España y Latinoamérica atendemos cada país mediante distribuidores. El polvo resulta más económico de transportar que la aquafaba líquida, una diferencia útil cuando necesita organizar un pedido desde cualquiera de estos mercados.\n\nSi cocina en casa o tiene una consulta general, utilice el formulario de contacto. Si compra para un obrador, un bar u otra actividad profesional, indique su empresa, país, aplicación y volumen mensual en el formulario profesional. Respondemos en un plazo de dos días laborables."
+     }
+    ]
+   },
+   "end": {
+    "faq": [
+     {
+      "question": "¿Cuánto polvo necesito para una clara?",
+      "answer": "<strong>Para una clara, necesita 2 g de polvo y 30 ml de agua, que dan 32 g de aquafaba.</strong> Primero debe reconstituir el polvo con agua, nunca añadirlo seco. Prepare solo la cantidad que necesite para su receta."
+     },
+     {
+      "question": "¿Cuánto dura el sobre abierto?",
+      "answer": "Si mantiene el sobre abierto seco y bien cerrado, puede conservarlo hasta la fecha de consumo preferente indicada. Evite que entre humedad en el envase y reconstituya el polvo solo cuando vaya a utilizarlo."
+     },
+     {
+      "question": "¿Puedo usarla en cócteles?",
+      "answer": "Sí, puede usar la aquafaba ya reconstituida en cócteles. Mida 20 ml por bebida con un jigger y agite primero sin hielo, después con hielo."
+     },
+     {
+      "question": "¿Cuántas claras da un sobre de 200 g?",
+      "answer": "Un sobre de 200 g sustituye 100 claras. Debe reconstituir el polvo con agua antes de usarlo y preparar la cantidad necesaria para cada elaboración."
+     }
+    ],
+    "cierre": "Antes de cocinar o preparar un servicio, decida cuántas claras necesita y mida solo el polvo y el agua de esa elaboración. Si trabaja con cócteles, tenga un jigger a mano.",
+    "anchors": [
+     {
+      "text": "pedirla desde España",
+      "url": "/es/recursos/donde-comprar/espana/"
+     },
+     {
+      "text": "claras de huevo veganas",
+      "url": "/es/recursos/sustituto-huevo/claras-de-huevo-veganas/"
+     },
+     {
+      "text": "cócteles sin clara de huevo",
+      "url": "/es/recursos/profesionales/carta-de-cocteles-sin-clara/"
+     }
+    ]
+   }
+  }
+ },
+ "ES-06": {
+  "id": 89106,
+  "lote": "9006c791-89ed-4d76-8057-c8eebb6368fd",
+  "model": "gpt-5.6-terra",
+  "data": {
+   "intro": {
+    "title": "Cócteles sin clara de huevo en su carta",
+    "description": "20 ml de VERY AQUAFABA por cóctel, medidos con jigger: un litro da para 50 sours. Cómo cambiar la clara en su carta sin tocar el resto de la receta.",
+    "h1": "Cómo sustituir la clara de huevo por aquafaba en su carta de cócteles",
+    "texto": "Para el primer servicio con la carta nueva, sustituya la clara de huevo de cada sour por <strong>20 ml de VERY AQUAFABA</strong>, medidos con jigger.\n\nVERY AQUAFABA es agua de cocción de garbanzo filtrada y estandarizada, lista para coctelería. La única línea que cambia en cada ficha es la de clara: anote 20 ml de aquafaba y conserve el resto de la especificación. Así puede revisar Pisco Sour, Whiskey Sour, Amaretto Sour, Gin Fizz, White Lady y las recetas de la casa que ya llevaban clara, sin añadir espumante a cócteles que no lo llevaban. Esta guía explica la dosis, el agitado, la presentación, los alérgenos y el formato según su rotación."
+   },
+   "content": {
+    "secciones": [
+     {
+      "h2": "La dosis: 20 ml con jigger en cada sour",
+      "texto": "Cuando revise las fichas de sus sours, cambie solo la línea de clara por 20 ml de VERY AQUAFABA. Mida esa cantidad siempre con jigger y mantenga sin cambios el destilado, el cítrico y el sirope o endulzante que ya figuran en la receta.\n\nEn un Pisco Sour, por ejemplo, la ficha conserva 40 ml de pisco, 20 ml de zumo de lima y 20 ml de sirope de caña, y sustituye la clara por los 20 ml de aquafaba. Pruebe cada ficha revisada en su propia barra antes de reincorporarla a la carta."
+     },
+     {
+      "h2": "La coctelera: qué cambia y qué no",
+      "texto": "En la coctelera, incorpore los 20 ml de VERY AQUAFABA cuando vaya a agitar el cóctel. Agite primero sin hielo durante 10 a 15 segundos y repita el agitado con hielo durante 10 a 15 segundos.\n\nPuede adelantar en una botella el destilado, el cítrico y el sirope de cada receta. Añada la aquafaba solo en la coctelera, en el momento del servicio."
+     },
+     {
+      "h2": "El sabor y la espuma en la copa",
+      "texto": "Al abrir el envase puede percibirse una nota tostada ligera. Una vez que la aquafaba se agita dentro del cóctel, esa nota desaparece. Por eso la comprobación debe hacerse con la bebida terminada, no a partir del aroma del envase.\n\nMantenga la proporción de destilado, cítrico y sirope de cada ficha, y evalúe el resultado en la copa que ya usa para ese sour. El agitado en seco y después con hielo es el paso que trabaja la espuma antes del servicio. Si una receta de la casa llevaba clara, pruébela con la nueva línea antes de imprimir o comunicar el cambio de carta."
+     },
+     {
+      "h2": "Los alérgenos en su carta",
+      "texto": "En la carta puede nombrar la aquafaba de forma directa. Por ejemplo: Pisco Sour, pisco, lima, sirope de caña y aquafaba. Así la ficha expresa el ingrediente que ha sustituido a la clara sin alterar el resto de la receta.\n\nVERY AQUAFABA no contiene huevo, lácteos, gluten ni soja. El garbanzo no forma parte de los 14 alérgenos cubiertos por el etiquetado obligatorio de la Unión Europea, aunque pueden existir alergias al garbanzo y a otras legumbres. Revise por separado cada ingrediente del cóctel antes de comunicar información sobre alérgenos."
+     },
+     {
+      "h2": "¿Cuántos sours vende por semana?",
+      "texto": "Cuente los sours que salen de su barra durante la semana y compárelos con el tiempo de uso tras abrir el envase. Cada Tetrapak de 1 L da para 50 cócteles, y el líquido abierto se conserva 3 a 4 días en frigorífico entre 2 y 6 °C. Anote la fecha de apertura en el envase.\n\nPara semanas de menor rotación, puede utilizar aquafaba en polvo preparada con agua, nunca añadida seca, y medir los mismos 20 ml en cada cóctel. Una vez abierto, guarde el polvo seco y cerrado hasta la fecha de consumo preferente indicada en la bolsa."
+     }
+    ]
+   },
+   "end": {
+    "faq": [
+     {
+      "question": "¿Cuánta aquafaba lleva un sour?",
+      "answer": "Utilice 20 ml de VERY AQUAFABA por cada sour y mídalos con jigger. En la ficha, sustituya solo la línea de clara de huevo y conserve el resto de ingredientes."
+     },
+     {
+      "question": "¿Cuántos cócteles salen de un litro?",
+      "answer": "Un Tetrapak de 1 L de VERY AQUAFABA da para 50 cócteles. Puede usar este dato para contrastar su rotación de sours con el plazo de conservación una vez abierto."
+     },
+     {
+      "question": "¿Se nota el sabor en el cóctel?",
+      "answer": "Puede percibirse una nota tostada ligera al abrir el envase. Al agitar la aquafaba dentro del cóctel, esa nota desaparece."
+     },
+     {
+      "question": "¿Cuánto dura abierta en la barra?",
+      "answer": "El líquido abierto se conserva 3 a 4 días en frigorífico entre 2 y 6 °C. Escriba la fecha de apertura en el envase para controlar su uso en barra."
+     },
+     {
+      "question": "¿Cómo indico los alérgenos en la carta?",
+      "answer": "Puede indicar aquafaba como ingrediente en la descripción del cóctel. VERY AQUAFABA no contiene huevo, lácteos, gluten ni soja, pero debe revisar cada ingrediente de la receta por separado. El garbanzo no forma parte de los 14 alérgenos cubiertos por el etiquetado obligatorio de la Unión Europea, aunque pueden existir alergias al garbanzo y a otras legumbres."
+     }
+    ],
+    "cierre": "Si desea revisar formatos para su volumen de sours, envíenos la consulta profesional desde el formulario de abajo e indique su empresa, país, aplicación y volumen mensual. Responderemos en un plazo de dos días laborables. Beba con responsabilidad.",
+    "anchors": [
+     {
+      "text": "pisco sour sin clara de huevo",
+      "url": "/es/recursos/aplicaciones/cocteles/pisco-sour/"
+     },
+     {
+      "text": "aquafaba en polvo",
+      "url": "/es/recursos/aquafaba-en-polvo/que-es-aquafaba-en-polvo/"
+     },
+     {
+      "text": "probar y pedir VERY AQUAFABA",
+      "url": "/es/recursos/profesionales/probar-y-pedir/"
+     }
+    ]
+   }
+  }
+ },
+ "ES-07": {
+  "id": 89107,
+  "lote": "9006c791-89ed-4d76-8057-c8eebb6368fd",
+  "model": "gpt-5.6-terra",
+  "data": {
+   "intro": {
+    "title": "Pisco sour sin clara de huevo",
+    "description": "El pisco sour con 20 ml de VERY AQUAFABA en lugar de la clara: lo que va en la coctelera, cómo se agita y cuántos salen de un litro de aquafaba.",
+    "h1": "Pisco sour sin clara de huevo, con aquafaba",
+    "texto": "El pisco sour sin clara de huevo lleva <strong>20 ml de VERY AQUAFABA</strong> en la coctelera, junto a 40 ml de pisco, 20 ml de zumo de lima y 20 ml de sirope de caña.\n\nEn una barra, mida la aquafaba con jigger y añádala en cada agitado, no a la botella que deja preparada. VERY AQUAFABA es agua de cocción de garbanzo filtrada y estandarizada, lista para usar, y no contiene huevo. La misma pauta sirve para un servicio profesional y para preparar el cóctel en casa. Esta guía explica qué entra en la coctelera, cómo hacer el doble agitado, cómo calcular el volumen por noche y cómo pedir aquafaba para su barra."
+   },
+   "content": {
+    "secciones": [
+     {
+      "h2": "Lo que va en la coctelera, tal como lo da la receta",
+      "texto": "Mida cada ingrediente con jigger para mantener la misma receta en cada servicio. La dosis de VERY AQUAFABA sustituye a la clara de huevo dentro de la mezcla, sin modificar las cantidades de pisco, lima o sirope.\n\n<ul><li>40 ml de pisco.</li><li>20 ml de zumo de lima.</li><li>20 ml de sirope de caña.</li><li>20 ml de VERY AQUAFABA.</li><li>Sirva en un vaso old fashioned.</li></ul>\n\nEl vaso old fashioned es el servicio indicado para esta receta. Reserve el hielo para el segundo agitado, después de mezclar los ingredientes en la coctelera."
+     },
+     {
+      "h2": "Cómo agitarlo",
+      "texto": "Agite primero en seco, sin hielo, durante 10 a 15 segundos.\n\nDespués añada hielo y vuelva a agitar durante 10 a 15 segundos. En el envase puede percibirse una nota tostada ligera. Al agitarla dentro del cóctel, esa nota desaparece."
+     },
+     {
+      "h2": "¿Cuántos pisco sours vende por noche?",
+      "texto": "Revise cuántos pisco sours registra en una noche y organice la previsión en bloques de 50 servicios. Un Tetrapak de 1 L de VERY AQUAFABA rinde 50 pisco sours, con una dosis de 20 ml por bebida.\n\nAntes del servicio, puede mezclar el pisco, el zumo de lima y el sirope de caña en una botella. Reserve la aquafaba para la coctelera y añádala al preparar cada pedido. De este modo, la premezcla contiene los tres ingredientes que pueden dejarse preparados y la aquafaba se incorpora durante el agitado."
+     },
+     {
+      "h2": "Pedir la aquafaba para su barra",
+      "texto": "En España y América Latina, VERY AQUAFABA se solicita a través de distribuidores. Puede pedir el Tetrapak de 1 L, el bag-in-box de 10 L o el IBC de 1 T, además de las bolsas de aquafaba en polvo.\n\nPara una barra, complete el formulario profesional de abajo con su empresa, país, aplicación y volumen mensual. Si prepara pisco sours en casa, utilice el formulario de contacto. Le respondemos en un plazo de dos días laborables."
+     }
+    ]
+   },
+   "end": {
+    "faq": [
+     {
+      "question": "¿Cuánta aquafaba lleva un pisco sour?",
+      "answer": "La receta lleva 20 ml de VERY AQUAFABA por pisco sour. Mídalos con jigger y añádalos a la coctelera."
+     },
+     {
+      "question": "¿Cuántos pisco sours salen de un litro?",
+      "answer": "Un Tetrapak de 1 L rinde 50 pisco sours. Cada servicio utiliza 20 ml de VERY AQUAFABA."
+     },
+     {
+      "question": "¿Se nota la aquafaba en el sabor?",
+      "answer": "En el envase puede percibirse una nota tostada ligera. Al agitar la aquafaba dentro del cóctel, esa nota desaparece."
+     },
+     {
+      "question": "¿Puedo dejar la mezcla preparada?",
+      "answer": "Sí, puede mezclar por adelantado el pisco, el zumo de lima y el sirope de caña en una botella. Añada VERY AQUAFABA en la coctelera al preparar cada pisco sour."
+     },
+     {
+      "question": "¿Cuánto dura el envase abierto?",
+      "answer": "El líquido abierto se conserva entre 3 y 4 días en frigorífico, entre 2 y 6 °C. Anote la fecha de apertura en el envase. El polvo abierto se conserva hasta su fecha de consumo preferente si permanece seco y bien cerrado."
+     }
+    ],
+    "cierre": "Beba con responsabilidad.",
+    "anchors": [
+     {
+      "text": "cambiar la clara en su carta de cócteles",
+      "url": "/es/recursos/profesionales/carta-de-cocteles-sin-clara/"
+     },
+     {
+      "text": "pedir VERY AQUAFABA en España",
+      "url": "/es/recursos/donde-comprar/espana/"
+     },
+     {
+      "text": "aquafaba en polvo",
+      "url": "/es/recursos/aquafaba-en-polvo/que-es-aquafaba-en-polvo/"
+     }
+    ]
+   }
+  }
+ },
+ "ES-08": {
+  "id": 89108,
+  "lote": "9006c791-89ed-4d76-8057-c8eebb6368fd",
+  "model": "gpt-5.6-terra",
+  "data": {
+   "intro": {
+    "title": "Roscón de Reyes sin huevo, con aquafaba",
+    "description": "Cambie los huevos de su roscón por VERY AQUAFABA: 45 g por huevo en la masa y aquafaba a pincel antes del horno. Cuánta necesita y cuándo pedirla.",
+    "h1": "Roscón de Reyes sin huevo: la aquafaba en la masa y en el pintado",
+    "texto": "Cuando va a amasar un roscón de Reyes, cambie cada huevo de su masa por <strong>45 g de VERY AQUAFABA</strong>, añadiéndola con los líquidos y bajando entre un 5 y un 10 % los demás líquidos. Para el acabado, pincele la masa formada con VERY AQUAFABA líquida, sin batir, justo antes de hornear. La ofrecemos filtrada y estandarizada, lista para incorporarla a su propia receta.\n\nQuien hornea en casa puede conservar su fórmula y ajustar solo esos dos pasos. Quien prepara roscones en un obrador puede calcular el volumen a partir de los huevos de cada unidad y de la producción prevista. La rosca de Reyes sigue el mismo criterio cuando su masa lleva huevo. Esta guía explica la sustitución en la masa, el pintado y la previsión del envase para el 6 de enero."
+   },
+   "content": {
+    "secciones": [
+     {
+      "h2": "¿Cuánta aquafaba lleva su roscón?",
+      "texto": "Parta del número de huevos enteros que indica su receta: cada uno se sustituye por 45 g de VERY AQUAFABA líquida. Incorpórela junto con los demás líquidos de la masa, no como un añadido al final.\n\nReduzca entre un 5 y un 10 % el agua, la leche u otros líquidos de la fórmula. Mantenga el resto de ingredientes y el proceso de su receta. Si una preparación concreta solo usa claras, la equivalencia es de 30 g por clara y no hace falta modificar los demás líquidos."
+     },
+     {
+      "h2": "El pintado antes del horno, sin huevo",
+      "texto": "Con el roscón ya formado, aplique VERY AQUAFABA líquida directamente del envase. No hace falta batirla. Extiéndala con una brocha en una capa fina y uniforme antes de introducir la masa en el horno.\n\nRevise los pliegues y las zonas donde pueda haberse acumulado líquido. Retire esos excesos con la misma brocha para que el pintado quede repartido. Después, hornee el roscón según las indicaciones de su propia receta y de su horno."
+     },
+     {
+      "h2": "Si hace roscones para vender: la cuenta del obrador",
+      "texto": "Para calcular la necesidad del obrador, multiplique los huevos enteros de cada roscón por las unidades previstas y por 45 g. La fórmula es: huevos por roscón × número de roscones × 45 g. Así puede separar la cantidad destinada a la masa de la que reservará para el pintado.\n\nComo referencia de formato, el Tetrapak líquido de 1 L equivale a 33 claras, el bag-in-box de 10 L a 330 y el IBC de 1 T a 33.000. En polvo, los envases de 30 g, 200 g y 3 kg equivalen a 15, 100 y 1.500 claras. Los formatos de 10 L, 3 kg y 1 T se gestionan según el proyecto, con ficha técnica, pedido mínimo y plazo de entrega."
+     },
+     {
+      "h2": "Para el 6 de enero: cuándo tener la aquafaba",
+      "texto": "El roscón de Reyes en España y la rosca de Reyes en México se preparan para el 6 de enero. Un envase sin abrir se conserva al menos 12 meses a temperatura ambiente, por lo que puede prever la compra antes de la elaboración.\n\nUna vez abierto, el producto líquido se mantiene entre 3 y 4 días en frigorífico, entre 2 y 6 °C. Anote la fecha de apertura en el envase. El polvo abierto se conserva seco y bien cerrado hasta su fecha de consumo preferente. Para pedirla desde España o América Latina, envíenos su consulta: el formulario de contacto si hornea en casa, o el formulario profesional, con empresa, país, aplicación y volumen mensual, si hace roscones para vender. Respondemos en dos días laborables."
+     }
+    ]
+   },
+   "end": {
+    "faq": [
+     {
+      "question": "¿Cuánta aquafaba pongo por cada huevo de la masa?",
+      "answer": "Debe usar 45 g de VERY AQUAFABA por cada huevo entero de la masa. Añádala con los líquidos y reduzca entre un 5 y un 10 % los demás líquidos de su receta."
+     },
+     {
+      "question": "¿Con qué pinto el roscón antes de hornearlo?",
+      "answer": "Puede pintar el roscón con VERY AQUAFABA líquida directamente del envase. Aplíquela sin batir, en una capa fina sobre la masa formada, y retire con la brocha cualquier acumulación en los pliegues."
+     },
+     {
+      "question": "¿Sirve también para la rosca de Reyes?",
+      "answer": "Sí, puede aplicar el mismo cambio en una rosca de Reyes cuando su masa lleva huevos enteros. Sustituya cada huevo por 45 g de VERY AQUAFABA y use una capa fina para el pintado antes del horno."
+     },
+     {
+      "question": "¿Cuánto dura el envase abierto?",
+      "answer": "Si abre VERY AQUAFABA líquida, consérvela entre 3 y 4 días en frigorífico, entre 2 y 6 °C, y anote la fecha de apertura. Si usa polvo, manténgalo seco y bien cerrado hasta la fecha de consumo preferente indicada en el envase."
+     }
+    ],
+    "cierre": "",
+    "anchors": [
+     {
+      "text": "sustituto del huevo vegetal",
+      "url": "/es/recursos/sustituto-huevo/sustituto-de-huevo-vegetal/"
+     },
+     {
+      "text": "claras de huevo veganas",
+      "url": "/es/recursos/sustituto-huevo/claras-de-huevo-veganas/"
+     },
+     {
+      "text": "pedidos para obradores",
+      "url": "/es/recursos/profesionales/probar-y-pedir/"
+     }
+    ]
+   }
+  }
+ },
+ "ES-09": {
+  "id": 89109,
+  "lote": "9006c791-89ed-4d76-8057-c8eebb6368fd",
+  "model": "gpt-5.6-terra",
+  "data": {
+   "intro": {
+    "title": "Postres de San Valentín sin huevo",
+    "description": "Macarons, mousse de chocolate, merengues y pavlova para San Valentín con aquafaba en lugar de la clara. Cuánta necesita para dos o para su vitrina.",
+    "h1": "Postres de San Valentín sin huevo: macarons, mousse y merengues",
+    "texto": "Cuando prepara postres para el 14 de febrero, puede sustituir la clara por VERY AQUAFABA en macarons, mousse, merengues y pavlova. El Tetrapak de 1 L equivale a <strong>33 claras</strong>, una referencia útil tanto para una cena para dos como para preparar una vitrina. Nuestra aquafaba está filtrada y estandarizada, y VERY AQUAFABA es vegetal y sin huevo.\n\nSi cocina en casa, puede elegir una receta y organizarla con antelación. Si prepara pedidos para un obrador, conviene calcular las tandas completas y separar lo que puede dejar listo la víspera. Esta guía reúne cantidades, rendimientos, conservación y una forma de planificar la semana de San Valentín."
+   },
+   "content": {
+    "secciones": [
+     {
+      "h2": "Macarons para regalar",
+      "texto": "Una tanda de macarons lleva 120 g de aquafaba fría, equivalentes a 4 claras, y rinde unos 40 macarons rellenos, es decir, 80 conchas. Añada 150 g de azúcar, 150 g de harina de almendra y 150 g de azúcar glas, y prevea unos 300 g de relleno, como ganache, crema de mantequilla, mermelada o compota.\n\nMonte hasta picos suaves, incorpore el azúcar hasta obtener picos firmes y brillantes, y añada los secos tamizados en tres veces. Forme discos de 3 a 4 cm, déjelos reposar hasta que se forme una piel y hornéelos a 130 °C, sin ventilador. Las conchas pueden hacerse la víspera y guardarse herméticas. Una vez rellenos, déjelos madurar 24 horas."
+     },
+     {
+      "h2": "Mousse de chocolate para dos, o para su vitrina",
+      "texto": "La receta de mousse combina 120 g de aquafaba fría, equivalentes a 4 claras, 100 g de azúcar y 180 g de chocolate negro al 70 %. Rinde unas 6 porciones. Para dos personas, prepare un tercio de la tanda, con 40 g de aquafaba, y mantenga la misma proporción del resto de ingredientes.\n\nDerrita el chocolate entre 45 y 50 °C y déjelo bajar a 35 °C o menos antes de integrarlo. Monte la aquafaba hasta picos suaves, añada el azúcar poco a poco hasta lograr picos firmes y mezcle el chocolate con movimientos ligeros. Reparta y enfríe a 4 °C durante al menos 2 horas. Puede conservar la mousse cerrada en frío durante 3 días. Para una vitrina, mezcle primero una parte del chocolate con un poco de aquafaba antes de incorporar el resto de la espuma."
+     },
+     {
+      "h2": "Merengues y pavlova",
+      "texto": "Para unos 30 merengues pequeños, use 150 g de aquafaba fría, equivalentes a 5 claras, y 150 g de azúcar. Puede añadir 2 g de crémor tártaro o 1 g de ácido cítrico. Monte hasta picos suaves, agregue el azúcar cucharada a cucharada y termine con picos firmes y brillantes. Hornee a 90 °C, sin ventilador, hasta que queden secos.\n\nPara una pavlova, utilice 150 g de aquafaba, 150 g de azúcar, 5 g de maicena y 5 g de vinagre de vino blanco o zumo de limón. Esta cantidad forma una base de 20 cm. Hornee a 110 °C, sin ventilador, y enfríela dentro del horno con la puerta entreabierta. Los merengues y la base de pavlova pueden prepararse la víspera y guardarse herméticos. Termine la pavlova con 250 ml de nata vegetal montada y 300 g de fruta justo antes de servir."
+     },
+     {
+      "h2": "Prepararlos la víspera",
+      "texto": "La víspera permite repartir el trabajo sin cambiar las recetas. Puede hornear las conchas de macaron, los merengues y la base de pavlova, y conservarlos en un recipiente hermético. Si tiene una bolsita desecante apta para alimentos, puede colocarla con los merengues y la pavlova para limitar la humedad.\n\nLa mousse también admite preparación previa: una vez porcionada, guárdela cerrada a 4 °C. Los macarons necesitan 24 horas de maduración después del relleno. Para casa, marque qué postre va a terminar el día 14. Para vitrina, separe las elaboraciones secas de los rellenos, la nata vegetal montada y la fruta, que conviene añadir cerca del servicio."
+     },
+     {
+      "h2": "Cuánta aquafaba pedir para la semana del 14",
+      "texto": "Una tanda de macarons, una de mousse, una de merengues y una pavlova suman 540 g de aquafaba, equivalentes a 18 claras. Un Tetrapak de 1 L equivale a 33 claras, por lo que sirve como referencia para calcular cuántas tandas completas va a preparar durante la semana del 14 de febrero.\n\nSi duplica esas cuatro elaboraciones, necesitará el equivalente a 36 claras. Planifique las tandas según sus reservas y tenga en cuenta que la aquafaba líquida abierta se conserva 3 a 4 días en frigorífico, entre 2 y 6 °C. Anote la fecha de apertura en el envase."
+     }
+    ]
+   },
+   "end": {
+    "faq": [
+     {
+      "question": "¿Cuánta aquafaba necesito para una mousse para dos?",
+      "answer": "La receta de mousse para 6 porciones usa 120 g de aquafaba. Para dos personas, emplee un tercio de la tanda, es decir, 40 g, y mantenga las proporciones del azúcar y del chocolate."
+     },
+     {
+      "question": "¿Puedo hacer los macarons con aquafaba en polvo?",
+      "answer": "Sí. Para la tanda de macarons, reconstituya 8 g de aquafaba en polvo con 120 ml de agua. Después enfríela antes de montarla y siga el mismo proceso de la receta."
+     },
+     {
+      "question": "¿Con cuánta antelación puedo hacer los merengues?",
+      "answer": "Puede hacer los merengues la víspera de San Valentín. Guárdelos herméticos a temperatura ambiente para que no absorban humedad."
+     },
+     {
+      "question": "¿Cuánto dura el envase abierto?",
+      "answer": "La aquafaba líquida abierta se conserva 3 a 4 días en frigorífico, entre 2 y 6 °C. Anote la fecha de apertura en el envase. La aquafaba en polvo abierta se conserva hasta la fecha de consumo preferente si la mantiene seca y bien cerrada."
+     }
+    ],
+    "cierre": "Elija las recetas que va a preparar, sume las tandas completas y revise cuándo abrirá cada envase. Si cocina en casa, use el formulario de contacto de abajo. Si necesita volumen para un obrador, indique país, aplicación y volumen mensual en el formulario profesional. Respondemos en un plazo de dos días laborables.",
+    "anchors": [
+     {
+      "text": "claras de huevo veganas",
+      "url": "/es/recursos/sustituto-huevo/claras-de-huevo-veganas/"
+     },
+     {
+      "text": "aquafaba en polvo",
+      "url": "/es/recursos/aquafaba-en-polvo/que-es-aquafaba-en-polvo/"
+     },
+     {
+      "text": "sustituto del huevo vegetal",
+      "url": "/es/recursos/sustituto-huevo/sustituto-de-huevo-vegetal/"
+     }
+    ]
+   }
+  }
+ }
+}

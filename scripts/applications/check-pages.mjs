@@ -8,6 +8,15 @@
 // characters, twitter:card summary_large_image, every <img> with width and height. --strict also requires FAQ + 4 sections.
 import fs from 'node:fs';
 import { BAKERY_ROUTE_KEYS } from '../../data/resources/bakeries-routes.js';
+import { NOVEXP, NOVEXP_I18N } from '../../data/resources/novexp-routes.js';
+import { ES_I18N } from '../../data/resources/es-routes.js';
+
+// Pages written for one language only (the king cake traditions, the Spanish pisco sour and roscón): their id is in no
+// other language, so they carry their own hreflang and nothing else.
+const ids = [NOVEXP, ...Object.values(NOVEXP_I18N)].flatMap((pages) => Object.entries(pages));
+const SINGLE_LANGUAGE = new Set(ids.filter(([id]) => ids.filter(([other]) => other === id).length === 1).map(([, [route]]) => route));
+// The Spanish pilot's pages (not its hub, which has no text for llms-full.txt): the translated ones carry Spanish too.
+const SPANISH = new Set(Object.values(ES_I18N).map(([route]) => route));
 
 const BASE = process.argv.find((a) => a.startsWith('http')) || 'http://localhost:3058';
 const strict = process.argv.includes('--strict');
@@ -16,7 +25,7 @@ const APP_ROOTS = ['/resources/applications/', '/fr/ressources/applications/', '
 // Set-2 sections: the root is a pillar page, the leaves are topic pages (where-to-buy leaves list stockists).
 const SECTION_ROOTS = ['/resources/professional/', '/de/ressourcen/profis/', '/fr/ressources/professionnels/', '/nl/bronnen/professionals/', '/resources/reference/', '/de/ressourcen/wissen/', '/fr/ressources/reference/', '/nl/bronnen/kennis/', '/resources/egg-substitutes/', '/de/ressourcen/ei-ersatz/', '/fr/ressources/substitut-oeuf/', '/nl/bronnen/ei-vervanger/', '/resources/where-to-buy/', '/de/ressourcen/wo-kaufen/', '/fr/ressources/ou-acheter/', '/nl/bronnen/waar-kopen/'];
 const STOCKIST_HINTS = ['where-to-buy', 'wo-kaufen', 'ou-acheter', 'waar-kopen'];
-const apps = routes.filter((r) => BAKERY_ROUTE_KEYS[r] || APP_ROOTS.some((p) => r.startsWith(p)) || SECTION_ROOTS.some((p) => r.startsWith(p)));
+const apps = routes.filter((r) => BAKERY_ROUTE_KEYS[r] || SPANISH.has(r) || APP_ROOTS.some((p) => r.startsWith(p)) || SECTION_ROOTS.some((p) => r.startsWith(p)));
 const SITE = 'https://veryaquafaba.com';
 let bad = 0;
 const fail = (r, m) => { bad++; console.log(`FAIL ${r} ${m}`); };
@@ -43,7 +52,7 @@ for (const r of apps) {
   const root = appRoot || SECTION_ROOTS.find((p) => r.startsWith(p)) || '/resources/';
   const depth = r.slice(root.length).split('/').filter(Boolean).length;
   // A section root is a sub-hub of Resources (applications index layout), like the applications index.
-  const kind = BAKERY_ROUTE_KEYS[r] ? 'editorial' : depth === 0 ? 'index' : !appRoot ? (depth === 1 && STOCKIST_HINTS.some((h) => r.includes(h)) ? 'stockists' : 'topic') : depth === 1 ? 'guide' : 'child';
+  const kind = BAKERY_ROUTE_KEYS[r] || SPANISH.has(r) ? 'editorial' : depth === 0 ? 'index' : !appRoot ? (depth === 1 && STOCKIST_HINTS.some((h) => r.includes(h)) ? 'stockists' : 'topic') : depth === 1 ? 'guide' : 'child';
   const res = await fetch(BASE + r, { redirect: 'manual' });
   if (res.status !== 200) { fail(r, `HTTP ${res.status}`); continue; }
   const html = await res.text();
@@ -54,13 +63,13 @@ for (const r of apps) {
   const canon = html.match(/<link rel="canonical" href="([^"]+)"/)?.[1];
   if (canon !== SITE + r) fail(r, `canonical ${canon}`);
   const alts = [...html.matchAll(/<link rel="alternate" hrefLang="([^"]+)" href="([^"]+)"/gi)].map((m) => m[1]);
-  const locale = r.startsWith('/de/') ? 'de' : r.startsWith('/fr/') ? 'fr' : r.startsWith('/nl/') ? 'nl' : 'en';
+  const locale = r.startsWith('/de/') ? 'de' : r.startsWith('/fr/') ? 'fr' : r.startsWith('/nl/') ? 'nl' : r.startsWith('/es/') ? 'es' : 'en';
   // Editorial pages now expose all four translations plus the English default.
-  const expected = kind === 'stockists' ? [locale] : ['en', 'de', 'fr', 'nl', 'x-default'];
+  const expected = kind === 'stockists' || SINGLE_LANGUAGE.has(r) ? [locale] : ['en', 'de', 'fr', 'nl', ...(SPANISH.has(r) ? ['es'] : []), 'x-default'];
   for (const l of expected) if (!alts.includes(l)) fail(r, `missing hreflang ${l}`);
   if (kind === 'stockists' && alts.includes('en') && !alts.includes('x-default')) fail(r, 'missing hreflang x-default');
   const lang = html.match(/<html[^>]*\blang="([^"]+)"/)?.[1];
-  const wanted = { de: 'de-DE', fr: 'fr-FR', nl: 'nl-NL' }[r.split('/')[1]] || 'en-GB';
+  const wanted = { de: 'de-DE', fr: 'fr-FR', nl: 'nl-NL', es: 'es-ES' }[r.split('/')[1]] || 'en-GB';
   if (lang !== wanted) fail(r, `html lang ${lang}`);
   const desc = decode(html.match(/<meta name="description" content="([^"]*)"/)?.[1] || '');
   if (desc.length < 70 || desc.length > 160) fail(r, `description ${desc.length} characters`);
@@ -72,7 +81,8 @@ for (const r of apps) {
   if (!/<h1[^>]*>[^<]+<\/h1>/.test(html)) fail(r, 'no h1');
   if (!/<time dateTime="\d{4}-\d{2}-\d{2}"/.test(html)) fail(r, 'no visible updated date');
   if (/[—–]/.test(body)) fail(r, 'em/en dash in body');
-  if (/\[[^\]]*\]|TODO|lorem/i.test(body)) fail(r, 'placeholder text');
+  // TODO in capitals only: Spanish "todo" and "todos" are words of the copy.
+  if (/\[[^\]]*\]|\bTODO\b|lorem/.test(body) || /lorem ipsum/i.test(body)) fail(r, 'placeholder text');
   const ld = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)?.[1];
   if (!ld) { fail(r, 'no JSON-LD'); continue; }
   let data;

@@ -1,4 +1,4 @@
-import { pageRegistry } from '../../lib/page-registry';
+import { pageRegistry, isPublicPage } from '../../lib/page-registry';
 import { getNativePage } from '../../data/native-pages';
 import { contentSeoTitles } from '../../data/content-seo';
 
@@ -9,7 +9,7 @@ import { contentSeoTitles } from '../../data/content-seo';
 export const dynamic = 'force-static';
 
 const SITE = 'https://veryaquafaba.com';
-const LANG = { en: 'EN', de: 'DE', fr: 'FR', nl: 'NL' };
+const LANG = { en: 'EN', de: 'DE', fr: 'FR', nl: 'NL', es: 'ES' };
 const strip = (html) => String(html || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
 const clip = (s, n = 220) => (s.length > n ? `${s.slice(0, n - 1).replace(/\s+\S*$/, '')}…` : s);
 
@@ -26,15 +26,15 @@ const line = (page) => {
 };
 
 export function GET() {
-  const order = ['en', 'de', 'fr', 'nl'];
+  const order = ['en', 'de', 'fr', 'nl', 'es'];
   const pub = pageRegistry
-    .filter((p) => p.locale !== 'es' && p.type !== 'utility')
+    .filter((p) => isPublicPage(p) && p.type !== 'utility')
     .sort((a, b) => order.indexOf(a.locale) - order.indexOf(b.locale) || a.route.localeCompare(b.route));
   const by = (type) => pub.filter((p) => p.type === type);
   const out = [
     '# VERY AQUAFABA',
     '',
-    '> VERY AQUAFABA (Maison Médelys, France) produces chickpea aquafaba for professionals in two formats: liquid, ready to pour, in a 1L Tetrapak (33 egg whites), a 10L bag-in-box (330) and a 1T IBC (33,000); and powder in 30g, 200g and 3kg pouches (15, 100 and 1,500 egg whites). Published equivalence: 30 g of liquid or 2 g of powder replace one egg white; 45 g of liquid replace one whole egg. Plant-based, egg-free, shelf-stable before opening; used for foaming (meringue, mousse, cocktails, macarons), emulsifying (mayonnaise) and binding (baking). Winner at the Sirha Europain Awards, Sirha Bake & Snack 2024. Site in English, German, French and Dutch.',
+    '> VERY AQUAFABA (Maison Médelys, France) produces chickpea aquafaba for professionals in two formats: liquid, ready to pour, in a 1L Tetrapak (33 egg whites), a 10L bag-in-box (330) and a 1T IBC (33,000); and powder in 30g, 200g and 3kg pouches (15, 100 and 1,500 egg whites). Published equivalence: 30 g of liquid or 2 g of powder replace one egg white; 45 g of liquid replace one whole egg. Plant-based, egg-free, shelf-stable before opening; used for foaming (meringue, mousse, cocktails, macarons), emulsifying (mayonnaise) and binding (baking). Winner at the Sirha Europain Awards, Sirha Bake & Snack 2024. Site in English, German, French and Dutch, with a first set of pages in Spanish under /es/recursos/.',
     '',
     'Every figure on this site comes from the Products page or the recipe it is linked to, with the source and date shown on the page. Technical sheets and free samples are available through the contact form.',
     '',
