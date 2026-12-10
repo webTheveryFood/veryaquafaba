@@ -2,7 +2,8 @@ import { sendContactEmail, sendVisitorConfirmation } from '../../../lib/send-con
 
 export const runtime = 'nodejs';
 
-const LOCALES = ['en-GB', 'de-DE', 'fr-FR', 'nl-NL'];
+// es-ES: the Spanish pilot under /es/recursos/ (December 2026).
+const LOCALES = ['en-GB', 'de-DE', 'fr-FR', 'nl-NL', 'es-ES'];
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 const stripCrlf = (s) => String(s).replace(/[\r\n]+/g, ' ').trim();

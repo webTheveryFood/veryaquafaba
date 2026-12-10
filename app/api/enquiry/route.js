@@ -6,7 +6,8 @@ import { verifyTurnstile, clientIp } from '../../../lib/turnstile';
 // payload, is validated as a site path and is written into the notification.
 export const runtime = 'nodejs';
 
-const LOCALES = ['en-GB', 'de-DE', 'fr-FR', 'nl-NL'];
+// es-ES: the Spanish pilot under /es/recursos/ (December 2026).
+const LOCALES = ['en-GB', 'de-DE', 'fr-FR', 'nl-NL', 'es-ES'];
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const FIELDS = [
   ['company', 200], ['country', 100], ['email', 200], ['application', 200], ['volume', 200], ['project', 3000],

@@ -4,7 +4,8 @@ export default function MainNav({ items, active = false, onNavigate }) {
       <ul>
         {items.map((item) => (
           <li key={item.href}>
-            <a href={item.href} onClick={onNavigate}>{item.label}</a>
+            {/* `cta`: an item that opens the page's CTA dialog on its forms (the Spanish pilot's "Contacto"). */}
+            <a href={item.href} onClick={onNavigate} {...(item.cta ? { 'data-cta-open': 'contact', 'data-cta': item.cta } : {})}>{item.label}</a>
           </li>
         ))}
       </ul>

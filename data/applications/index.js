@@ -219,22 +219,26 @@ export function whereToBuy(locale, key, contact, route, label) {
 // Switzerland, InstantChef in France (whisky.fr too on the cocktail pages), Qualifirst in Canada,
 // the contact form elsewhere (Arnaud, 28 August and 15 October 2026). For a business: the
 // enquiry form, plus pro.medelys.fr for France. `country` is the fallback when the
-// visitor's country cannot be read. Null for the hidden Spanish pages.
+// visitor's country cannot be read. Null for the hidden Spanish pages. The Spanish pilot (/es/recursos/) opens it on
+// the two forms only, never on a shop (Esteban, 10 December 2026: Arnaud answers from the form).
 export function ctaDialog(locale, { key = null, label = '', route }) {
   const m = CTA_MODAL[locale];
-  if (!m) return null;
+  const spanish = locale === 'es';
+  if (!m || (spanish && !String(route).startsWith('/es/recursos/'))) return null;
   const shop = (href, name) => ({ href: purchaseHref(href), name, label: m.buy.replace('{shop}', name), goal: purchaseGoal(href), rel: PURCHASE_REL });
   const cocktails = key === 'cocktails';
   const [liquid, powder] = WHERE_TO_BUY.fr.also.cocktails.links;
   const link = (href, text) => ({ href, label: text, goal: purchaseGoal(href), rel: PURCHASE_REL });
   return {
     modal: { ...m, contact: UI[locale].enquiryGenLink },
+    contactOnly: spanish,
     countries: CTA_COUNTRIES[locale],
     country: { en: 'US', de: 'DE', fr: 'FR', nl: 'NL' }[locale],
-    shops: Object.fromEntries(Object.entries(COUNTRY_SHOPS).map(([c, s]) => [c, shop((c === 'US' && cocktails && WHERE_TO_BUY.en.overrides.cocktails) || s.href, s.name)])),
+    shops: spanish ? {} : Object.fromEntries(Object.entries(COUNTRY_SHOPS).map(([c, s]) => [c, shop((c === 'US' && cocktails && WHERE_TO_BUY.en.overrides.cocktails) || s.href, s.name)])),
     whisky: cocktails ? { label: m.whisky.label, links: [link(liquid.href, m.whisky.liquid), link(powder.href, m.whisky.powder)] } : null,
     medelys: link('https://pro.medelys.fr/', m.medelys),
-    contact: `${findRoute(locale, 'buy')}#contact`,
+    // The Spanish pilot never links the hidden Spanish Products page.
+    contact: spanish ? '#contact' : `${findRoute(locale, 'buy')}#contact`,
     enquiry: { form: ENQUIRY_FORM[locale], locale: LOCALE_TAGS[locale], application: key ? APP_NAMES[locale][key] : label, sourcePath: route },
   };
 }
