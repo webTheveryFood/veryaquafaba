@@ -99,7 +99,7 @@ export default {
         },
         {
           "q": "¿Dónde puedo comprar aquafaba para pisco sours?",
-          "a": "Depende de dónde esté su bar: puede [comprar aquafaba para cócteles]({where_to_buy_page_href}) en Amazon en Estados Unidos y Alemania, en InstantChef en Francia, y mediante el formulario de consulta en la mayoría de los demás países."
+          "a": "Con una consulta desde el país de su bar: [pida aquafaba para cócteles]({where_to_buy_page_href}) y le respondemos en dos días hábiles."
         }
       ]
     },
@@ -416,17 +416,17 @@ export default {
   },
   "topics": {
     "where-to-buy": {
-      "title": "Dónde comprar aquafaba para cócteles | VERY AQUAFABA",
-      "h1": "Dónde comprar aquafaba para cócteles",
-      "crumb": "Dónde comprar",
+      "title": "Cómo pedir aquafaba para cócteles | VERY AQUAFABA",
+      "h1": "Cómo pedir aquafaba para cócteles",
+      "crumb": "Cómo pedir",
       "eyebrow": "Cócteles",
-      "description": "Dónde comprar VERY AQUAFABA para su bar: Amazon en Estados Unidos, Alemania y Austria, InstantChef en Francia, Siradis en Suiza, Qualifirst en Canadá.",
-      "lead": "Cuando la aquafaba se gana un sitio en la barra, empiezan las preguntas prácticas. ¿Puede conseguirla cerca? ¿Quiere líquido listo para servir, o polvo que pueda esperar en la estantería entre semanas más tranquilas? VERY AQUAFABA se vende por canales distintos según el país, y el formato adecuado depende sobre todo de lo rápido que va a gastar un envase abierto.",
+      "description": "Cómo pedir VERY AQUAFABA para su bar desde su país: una consulta, la respuesta en dos días hábiles y el envase según los sours que sirve.",
+      "lead": "Cuando la aquafaba se gana un sitio en la barra, empiezan las preguntas prácticas. ¿Puede conseguirla cerca? ¿Quiere líquido listo para servir, o polvo que pueda esperar en la estantería entre semanas más tranquilas? VERY AQUAFABA se pide con una consulta desde su país, y el formato adecuado depende sobre todo de lo rápido que va a gastar un envase abierto.",
       "sections": [
         {
           "id": "countries",
-          "title": "Dónde comprar aquafaba en su país",
-          "html": "<table class=\"va-guide-grid\">\n<thead><tr><th scope=\"col\">Dónde está</th><th scope=\"col\">Dónde comprar</th></tr></thead>\n<tbody>\n<tr><td data-label=\"Dónde está\"><a href=\"{united_states_en_href}\">Estados Unidos</a></td><td data-label=\"Dónde comprar\">Amazon, incluida la ficha para cócteles</td></tr>\n<tr><td data-label=\"Dónde está\"><a href=\"{germany_en_href}\">Alemania</a></td><td data-label=\"Dónde comprar\">Amazon</td></tr>\n<tr><td data-label=\"Dónde está\"><a href=\"{france_en_href}\">Francia</a></td><td data-label=\"Dónde comprar\">InstantChef</td></tr>\n<tr><td data-label=\"Dónde está\"><a href=\"{austria_en_href}\">Austria</a></td><td data-label=\"Dónde comprar\">Amazon Alemania</td></tr>\n<tr><td data-label=\"Dónde está\"><a href=\"{switzerland_en_href}\">Suiza</a></td><td data-label=\"Dónde comprar\">Siradis</td></tr>\n<tr><td data-label=\"Dónde está\"><a href=\"{canada_en_href}\">Canadá</a></td><td data-label=\"Dónde comprar\">Qualifirst</td></tr>\n<tr><td data-label=\"Dónde está\"><a href=\"{united_kingdom_en_href}\">Reino Unido</a>, <a href=\"{belgium_en_href}\">Bélgica</a>, <a href=\"{netherlands_en_href}\">Países Bajos</a> y cualquier otro país</td><td data-label=\"Dónde comprar\">El formulario de consulta de abajo</td></tr>\n</tbody>\n</table>\n<p>La vía de compra cambia según el mercado, así que empiece por su país y no por el tamaño del envase.</p>"
+          "title": "Cómo pedir desde su país",
+          "html": "<p>Cada pedido empieza con una consulta en el <a href=\"#enquiry-form\">formulario de abajo</a>. Indique su país, los cócteles que sirve y el formato que quiere probar, y le respondemos en dos días hábiles con la forma de hacerle llegar el pedido.</p>\n<p>Trabajamos con distribuidores en cada país, así que empiece por el suyo y no por el tamaño del envase. Los formatos grandes se presupuestan para su proyecto, con la ficha técnica, el pedido mínimo y el plazo de entrega.</p>"
         },
         {
           "id": "choose",
@@ -446,16 +446,16 @@ export default {
       ],
       "faq": [
         {
-          "q": "¿Dónde puedo comprar aquafaba para cócteles en Estados Unidos?",
-          "a": "En Amazon, incluida una ficha para cócteles: [comprar VERY AQUAFABA en Estados Unidos]({united_states_en_href})."
+          "q": "¿Cómo pido aquafaba para cócteles para mi bar?",
+          "a": "Envíe una consulta con su país y el formato que quiere probar. Le respondemos en dos días hábiles."
         },
         {
-          "q": "¿Puedo comprar VERY AQUAFABA en el Reino Unido?",
-          "a": "Mediante el formulario de consulta de abajo: deje sus datos y los formatos que necesita, y le respondemos sobre el pedido."
+          "q": "¿Puedo pedirla desde cualquier país?",
+          "a": "Sí. Trabajamos con distribuidores en cada país: deje en el formulario de consulta de abajo sus datos y los formatos que necesita, y le respondemos sobre el pedido."
         },
         {
-          "q": "¿Dónde la compro en Francia?",
-          "a": "En InstantChef, líquida y en polvo: [comprar VERY AQUAFABA en Francia]({france_en_href})."
+          "q": "¿Cuánto tardan en responder?",
+          "a": "Dos días hábiles. En la respuesta le indicamos cómo hacer su pedido desde su país."
         },
         {
           "q": "¿Qué envase debería comprar un bar?",
@@ -523,7 +523,7 @@ export default {
         },
         {
           "q": "¿Dónde puedo comprar aquafaba en polvo para cócteles?",
-          "a": "Depende de su país: [pida aquafaba en polvo para su bar]({where_to_buy_page_href}) en Amazon, InstantChef o mediante nuestro formulario de consulta."
+          "a": "Con una consulta desde su país: [pida aquafaba en polvo para su bar]({where_to_buy_page_href}) y le respondemos en dos días hábiles."
         }
       ]
     },
@@ -584,7 +584,7 @@ export default {
         },
         {
           "q": "¿Dónde compro aquafaba para cócteles?",
-          "a": "Puede [pedir aquafaba para su bar]({where_to_buy_page_href}) en Amazon en Estados Unidos y Alemania, en InstantChef en Francia, o mediante el formulario de consulta en cualquier otro país."
+          "a": "[Pida aquafaba para su bar]({where_to_buy_page_href}) con una consulta desde su país, y le respondemos en dos días hábiles."
         }
       ]
     },
