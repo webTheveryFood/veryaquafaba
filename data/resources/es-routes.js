@@ -5,9 +5,11 @@
 export const ES_HUB = '/es/recursos/';
 
 // Topic id -> [route, H1]. A page that translates an English page carries that page's id, so the registry pairs them as
-// translations (hreflang, switcher); the pisco sour and the roscón are Spanish only.
+// translations (hreflang, switcher); the ordering page, the pisco sour and the roscón are Spanish only. The ordering page
+// was the Spain page (P4-087) until 15 December: Esteban made it general, for every Spanish speaker, and its direction
+// comes later from the countries the enquiries arrive from.
 export const ES_I18N = {
-  'P4-087': ['/es/recursos/donde-comprar/espana/', '¿Dónde comprar VERY AQUAFABA en España?'],
+  'ES-01': ['/es/recursos/como-pedir/', '¿Cómo pedir VERY AQUAFABA desde su país?'],
   'P4-029': ['/es/recursos/profesionales/probar-y-pedir/', 'Cómo probar y pedir VERY AQUAFABA para su producción'],
   'D-204': ['/es/recursos/sustituto-huevo/claras-de-huevo-veganas/', 'Claras de huevo veganas listas para usar: la aquafaba'],
   'D-214': ['/es/recursos/sustituto-huevo/sustituto-de-huevo-vegetal/', 'Un sustituto del huevo vegetal, hecho de garbanzo'],
@@ -20,7 +22,7 @@ export const ES_I18N = {
 
 // Topic id -> the piece of the batch in texts/es.json (ES-01 to ES-09, MCP events 89101 to 89109).
 export const ES_PIECES = {
-  'P4-087': 'ES-01', 'P4-029': 'ES-02', 'D-204': 'ES-03', 'D-214': 'ES-04', 'P4-069': 'ES-05',
+  'ES-01': 'ES-01', 'P4-029': 'ES-02', 'D-204': 'ES-03', 'D-214': 'ES-04', 'P4-069': 'ES-05',
   'P4-006': 'ES-06', 'ES-07': 'ES-07', 'ES-08': 'ES-08', 'J-201': 'ES-09',
 };
 
@@ -29,7 +31,7 @@ export const ES_PUBLIC = new Set([ES_HUB, ...Object.values(ES_I18N).map(([route]
 
 // Eyebrow of each branch (no Spanish index page per branch yet, so the breadcrumb parent is the hub).
 export const ES_BRANCHES = {
-  'donde-comprar': 'Dónde comprar',
+  'como-pedir': 'Cómo pedir',
   profesionales: 'Profesionales',
   'sustituto-huevo': 'Sustitutos del huevo',
   'aquafaba-en-polvo': 'Aquafaba en polvo',

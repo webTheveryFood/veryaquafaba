@@ -265,7 +265,27 @@ const AMAZON = { en: COUNTRY_SHOPS.US.href, de: COUNTRY_SHOPS.DE.href, fr: COUNT
 // Austria page of any language: Austria orders from Amazon Germany (country-shops.js).
 const AMAZON_DE_NAMES = { 'Amazon Germany': COUNTRY_SHOPS.DE.href, 'Amazon in Germany': COUNTRY_SHOPS.DE.href, 'Amazon.de': COUNTRY_SHOPS.DE.href };
 const AMAZON_DE_PAGE = /\/(germany|austria|allemagne|autriche|deutschland|oesterreich|duitsland|oostenrijk)\/$/;
+const esRoute = (id) => NOVEXP_I18N.es[id][0];
 const WORD_NAMES = {
+  // Spanish (pilot, 15 December): our Spanish pages first; a pack, a recipe or a cocktail with no Spanish page links to
+  // its English page. No countries and no shops: the Spanish pages order through their forms (es-routes.js).
+  es: {
+    cocktails: 'en', shops: false,
+    recipes: {
+      'pisco sour': esRoute('ES-07'), 'roscón de Reyes': esRoute('ES-08'), 'rosca de Reyes': esRoute('ES-08'), 'roscón': esRoute('ES-08'), roscones: esRoute('ES-08'),
+      'San Valentín': esRoute('J-201'), 'aquafaba en polvo': esRoute('P4-069'), 'claras de huevo veganas': esRoute('D-204'),
+      'sustituto del huevo': esRoute('D-214'), 'sustituto de huevo vegetal': esRoute('D-214'), 'carta de cócteles': esRoute('P4-006'),
+      'whiskey sour': '/aquafaba-recipes/whiskey-sour/', merengues: '/aquafaba-recipes/meringues/', 'mousse de chocolate': '/aquafaba-recipes/chocolate-mousse/',
+      macarons: '/aquafaba-recipes/macarons/', mayonesa: '/aquafaba-recipes/mayonnaise/', pavlova: '/aquafaba-recipes/pavlova/',
+    },
+    packs: {
+      'Tetrapak de 1 L': '/resources/liquid-aquafaba/1l-tetrapak/', 'Tetrapak líquido de 1 L': '/resources/liquid-aquafaba/1l-tetrapak/',
+      'bag-in-box de 10 L': '/resources/liquid-aquafaba/10l-bag-in-box/', 'IBC de 1 T': '/resources/liquid-aquafaba/1t-ibc/',
+      ...Object.fromEntries([['30 g', '30g'], ['200 g', '200g'], ['3 kg', '3kg']].flatMap(([w, g]) => [`bolsa de ${w}`, `bolsas de ${w}`, `bolsa de polvo de ${w}`].map((n) => [n, `/resources/aquafaba-powder/${g}-pouch/`]))),
+    },
+    countries: {},
+    countryRoot: '',
+  },
   en: {
     recipes: { 'whiskey sour': '/aquafaba-recipes/whiskey-sour/', meringues: '/aquafaba-recipes/meringues/', 'chocolate mousse': '/aquafaba-recipes/chocolate-mousse/', macarons: '/aquafaba-recipes/macarons/', mayonnaise: '/aquafaba-recipes/mayonnaise/', pavlova: '/aquafaba-recipes/pavlova/' },
     packs: { '1L Tetrapak': '/resources/liquid-aquafaba/1l-tetrapak/', '10L bag-in-box': '/resources/liquid-aquafaba/10l-bag-in-box/', '1T IBC': '/resources/liquid-aquafaba/1t-ibc/', ...Object.fromEntries(['30g', '200g', '3kg'].flatMap((g) => [[`${g} pouch`, `/resources/aquafaba-powder/${g}-pouch/`], [`${g} powder pouch`, `/resources/aquafaba-powder/${g}-pouch/`], [`${g} pouches`, `/resources/aquafaba-powder/${g}-pouch/`]])) },
@@ -294,6 +314,7 @@ const WORD_NAMES = {
 };
 // The dishes a page names on their own ("Mousse", "Cake with 3 eggs", "brownies"): each to its recipe, guide or page.
 const MORE_WORDS = {
+  es: { merengue: '/aquafaba-recipes/meringues/', mousse: '/aquafaba-recipes/chocolate-mousse/', brioche: '/resources/egg-substitutes/egg-free-brioche/' },
   en: {
     mousse: '/aquafaba-recipes/chocolate-mousse/', meringue: '/aquafaba-recipes/meringues/', mayo: '/aquafaba-recipes/mayonnaise/',
     cake: '/resources/applications/baking/', cakes: '/resources/applications/baking/',
@@ -323,13 +344,13 @@ const key = (name) => name.toLowerCase().replace(/\s+/g, ' ');
 const shopTag = (href) => `<a href="${purchaseHref(href)}" rel="${PURCHASE_REL}" target="_blank" data-goal="${purchaseGoal(href)}">`;
 const WORDS = Object.fromEntries(Object.entries(WORD_NAMES).map(([locale, w]) => {
   const internal = [
-    ...Object.entries(facts.cocktail_recipes).filter(([, c]) => c?.name).map(([k, c]) => [c.name, cocktailRoute(locale, k)]),
+    ...Object.entries(facts.cocktail_recipes).filter(([, c]) => c?.name).map(([k, c]) => [c.name, cocktailRoute(w.cocktails || locale, k)]),
     ...Object.entries(w.recipes), ...Object.entries(w.packs),
     // A country links only as a name, with its capital: French "meringue suisse" is not Switzerland.
     ...Object.entries(w.countries).map(([n, slug]) => [n, `${w.countryRoot}${slug}/`, true]),
     ...Object.entries(w.extra || {}), ...Object.entries(MORE_WORDS[locale]),
   ].filter(([, href]) => KNOWN.has(href.split('#')[0])).map(([n, href, proper]) => [key(n), { href, tag: `<a href="${href}">`, proper }]);
-  const shops = Object.entries({ ...SHOP_LINKS, Amazon: AMAZON[locale], ...AMAZON_DE_NAMES }).map(([n, href]) => [key(n), { href, tag: shopTag(href) }]);
+  const shops = w.shops === false ? [] : Object.entries({ ...SHOP_LINKS, Amazon: AMAZON[locale], ...AMAZON_DE_NAMES }).map(([n, href]) => [key(n), { href, tag: shopTag(href) }]);
   const map = new Map([...internal, ...shops]);
   const re = new RegExp(`(^|[^\\w-])(${[...map.keys()].sort((a, b) => b.length - a.length).map((n) => n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/ /g, '\\s')).join('|')})(?![\\w-])`, 'gi');
   return [locale, { map, re }];
@@ -525,9 +546,9 @@ const translated = Object.entries(TEXTS).flatMap(([locale, texts]) => Object.ent
 
 // The Spanish pilot (es-routes.js, December 2026). The copy came back as text with its figures written out (the briefs
 // gave the facts), so it is laid out like the English pages: paragraphs, each anchor on its own words, leftovers to the
-// links list. No word links (they point at pages Spanish does not have) and no shop: the purchase block and the button
+// links list. The words that name our pages link as in the other languages (WORD_NAMES.es); no shop: the purchase block and the button
 // under the lead open the dialog on the contact form and the B2B form. The breadcrumb parent is the Spanish hub.
-const ES_PHOTOS = { 'ES-07': `${C}PISCO-SOUR.webp`, 'ES-08': '/wp-content/uploads/2026/11/christmas-brioche-cinnamon-rolls.webp' };
+const ES_PHOTOS = { 'ES-01': PHOTOS['P4-087'], 'ES-07': `${C}PISCO-SOUR.webp`, 'ES-08': '/wp-content/uploads/2026/11/christmas-brioche-cinnamon-rolls.webp' };
 const esPhoto = (id) => PHOTOS[id] || ES_PHOTOS[id];
 const esBranch = (route) => route.slice(ES_HUB.length).split('/')[0];
 
@@ -540,7 +561,8 @@ function buildSpanish(id) {
   if (d.end.cierre) sections.at(-1).html += `\n${blocks(d.end.cierre)}`;
   const htmls = [blocks(d.intro.texto), ...sections.map((s) => s.html)];
   const left = placeLinks(htmls, d.end.anchors || [], route);
-  sections.forEach((s, i) => { s.html = htmls[i + 1]; });
+  const linked = wordLinks(htmls, 'es', route);
+  sections.forEach((s, i) => { s.html = linked[i + 1]; });
   // Go further: the anchors the text did not take, the other pages of the same branch, the hub.
   const siblings = Object.values(NOVEXP_I18N.es).filter(([href]) => esBranch(href) === esBranch(route)).map(([href, label]) => ({ href, label }));
   const seen = new Set([route]);
@@ -551,7 +573,7 @@ function buildSpanish(id) {
     ...dated('es'),
     seo: { title: d.intro.title, description: d.intro.description, image: esPhoto(id) },
     heroImage: esPhoto(id),
-    hero: { eyebrow: ES_BRANCHES[esBranch(route)], title, text: '', html: htmls[0] },
+    hero: { eyebrow: ES_BRANCHES[esBranch(route)], title, text: '', html: linked[0] },
     sections,
     faq: { title: l.faqTitle, items: d.end.faq.map((f) => ({ q: plain(f.question), a: plain(f.answer) })) },
     // The last section already says how to order: the block under it is the button alone.
@@ -567,7 +589,7 @@ function buildSpanish(id) {
 // description are the approved plan's. "Contacto" in the menu opens the dialog the hub carries.
 function buildSpanishHub() {
   const order = ['ES-08', ...Object.keys(NOVEXP_I18N.es).filter((id) => id !== 'ES-08')];
-  const description = 'Guías en español para usar VERY AQUAFABA: cuánta aquafaba por clara y por huevo, cócteles sin clara, el polvo y cómo pedirla desde España.';
+  const description = 'Guías en español para usar VERY AQUAFABA: cuánta aquafaba por clara y por huevo, cócteles sin clara, el polvo y cómo pedirla desde su país.';
   return {
     locale: 'es', route: ES_HUB, type: 'resources',
     seo: { title: 'Recursos sobre aquafaba en español | VERY AQUAFABA', description, image: DEFAULT_IMAGE },
