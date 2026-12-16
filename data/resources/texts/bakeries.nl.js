@@ -1386,14 +1386,22 @@ export default {
       },
       {
         "id": "wrong",
-        "title": "Wat controleert u als het schuim niet lukt?",
-        "html": "<table class=\"va-guide-grid va-guide-grid--wrap\">\n<thead><tr><th scope=\"col\">Wat u ziet</th><th scope=\"col\">Oorzaak</th><th scope=\"col\">Oplossing</th></tr></thead>\n<tbody><tr><td data-label=\"Wat u ziet\">Het schuim bereikt nooit het volledige volume</td><td data-label=\"Oorzaak\">Vet op de kom of garde</td><td data-label=\"Oplossing\">Gebruik schoon, vetvrij materiaal</td></tr>\n<tr><td data-label=\"Wat u ziet\">Het schuim vormt langzaam en blijft zwak</td><td data-label=\"Oorzaak\">De aquafaba is te warm</td><td data-label=\"Oplossing\">Koel vóór het opkloppen</td></tr>\n<tr><td data-label=\"Wat u ziet\">Siroopdruppels op de meringues</td><td data-label=\"Oorzaak\">De suiker is sneller toegevoegd dan ze kon oplossen</td><td data-label=\"Oplossing\">Voeg geleidelijk toe op middelhoge snelheid</td></tr>\n<tr><td data-label=\"Wat u ziet\">Volumeverlies vóór het opspuiten of spatelen</td><td data-label=\"Oorzaak\">Het afgewerkte schuim heeft staan wachten</td><td data-label=\"Oplossing\">Bereid de volgende stap voor vóór het opkloppen</td></tr>\n<tr><td data-label=\"Wat u ziet\">Het poeder schuimt niet</td><td data-label=\"Oorzaak\">Het is droog gebruikt</td><td data-label=\"Oplossing\">Maak vóór het opkloppen aan met water</td></tr></tbody>\n</table>"
+        "title": "Waarom wordt uw aquafaba niet stijf?",
+        "html": "<p>Aquafaba laat zich opkloppen omdat het kookvocht van kikkererwten oplosbare eiwitten en polysacchariden bevat. De garde klopt lucht in het vocht en die stoffen houden de lucht vast. Daarom gedraagt aquafaba zich in de kom vergelijkbaar met eiwit. Blijft het schuim plat, dan hield iets ze tegen: vet, aquafaba die te warm is, vocht dat te dun is of poeder dat droog werd gebruikt.</p>\n<table class=\"va-guide-grid va-guide-grid--wrap\">\n<thead><tr><th scope=\"col\">Wat u ziet</th><th scope=\"col\">Oorzaak</th><th scope=\"col\">Oplossing</th></tr></thead>\n<tbody><tr><td data-label=\"Wat u ziet\">Het schuim bereikt nooit het volledige volume</td><td data-label=\"Oorzaak\">Vet op de kom of garde</td><td data-label=\"Oplossing\">Gebruik schoon, vetvrij materiaal</td></tr>\n<tr><td data-label=\"Wat u ziet\">Het schuim vormt langzaam en blijft zwak</td><td data-label=\"Oorzaak\">De aquafaba is te warm</td><td data-label=\"Oplossing\">Koel vóór het opkloppen</td></tr>\n<tr><td data-label=\"Wat u ziet\">Siroopdruppels op de meringues</td><td data-label=\"Oorzaak\">De suiker is sneller toegevoegd dan ze kon oplossen</td><td data-label=\"Oplossing\">Voeg geleidelijk toe op middelhoge snelheid</td></tr>\n<tr><td data-label=\"Wat u ziet\">Volumeverlies vóór het opspuiten of spatelen</td><td data-label=\"Oorzaak\">Het afgewerkte schuim heeft staan wachten</td><td data-label=\"Oplossing\">Bereid de volgende stap voor vóór het opkloppen</td></tr>\n<tr><td data-label=\"Wat u ziet\">Het poeder schuimt niet</td><td data-label=\"Oorzaak\">Het is droog gebruikt</td><td data-label=\"Oplossing\">Maak vóór het opkloppen aan met water</td></tr>\n<tr><td data-label=\"Wat u ziet\">Het schuim blijft los en waterig</td><td data-label=\"Oorzaak\">Het vocht uit blik is te dun</td><td data-label=\"Oplossing\">Kook het voorzichtig in en weeg het opnieuw</td></tr></tbody>\n</table>"
       }
     ],
     "faq": [
       {
         "q": "Hoelang duurt het om aquafaba op te kloppen?",
         "a": "Bij de meringuewerkwijze bereikt {meringue_dose} g, gekoeld tot {meringue_chill} °C, op hoge snelheid na ongeveer {meringue_whip} minuten zachte pieken."
+      },
+      {
+        "q": "Waarom wordt mijn aquafaba niet stijf?",
+        "a": "Kijk eerst of er vet op de kom of de garde zit, en dan naar de temperatuur: koel de aquafaba tot {meringue_chill} °C voordat u gaat kloppen. Vocht uit blik kan ook te dun zijn; kook het dan voorzichtig in voordat u het weegt."
+      },
+      {
+        "q": "Waarom schuimt aquafaba?",
+        "a": "Het bevat oplosbare eiwitten en polysacchariden uit het koken van de kikkererwten, en die houden de lucht vast die de garde erin klopt."
       },
       {
         "q": "Heb ik wijnsteen nodig?",
@@ -1429,7 +1437,7 @@ export default {
       {
         "id": "dose",
         "title": "Hoeveel aquafaba vervangt één heel ei?",
-        "html": "<p>Gebruik {egg_liquid} g vloeibare aquafaba per heel ei, afgewogen. Maak poeder eerst aan in de verhouding {white_powder} g per {white_water} ml water en reken met dezelfde {egg_liquid} g aangemaakte aquafaba. Een recept met drie eieren vraagt {eggs_3_liquid} g. Voor eiwit geldt een andere regel: {white_liquid} g per eiwit, opgeklopt als het eiwit ook werd opgeklopt.</p>\n<p>Bepaal dus eerst welke functie het ei vervulde. Werden de eieren gesplitst en de eiwitten opgeklopt, behandel de eiwitten dan afzonderlijk. Werden hele eieren toegevoegd, zoals in de meeste cakes, koekjes en muffins, gebruik dan de regel voor hele eieren hieronder.</p>"
+        "html": "<p>Gebruik {egg_liquid} g vloeibare aquafaba per heel ei, afgewogen. Maak poeder eerst aan in de verhouding {white_powder} g per {white_water} ml water en reken met dezelfde {egg_liquid} g aangemaakte aquafaba. Voor eiwit geldt een andere regel: {white_liquid} g per eiwit, opgeklopt als het eiwit ook werd opgeklopt.</p>\n<p>Weeg af voor het aantal eieren in uw recept, heel of alleen het eiwit:</p>\n<table class=\"va-guide-grid va-guide-grid--wrap\">\n<thead><tr><th scope=\"col\">Eieren in het recept</th><th scope=\"col\">Hele eieren</th><th scope=\"col\">Alleen eiwit</th></tr></thead>\n<tbody><tr><td data-label=\"Eieren in het recept\">1</td><td data-label=\"Hele eieren\">{egg_liquid} g</td><td data-label=\"Alleen eiwit\">{white_liquid} g</td></tr>\n<tr><td data-label=\"Eieren in het recept\">2</td><td data-label=\"Hele eieren\">{eggs_2_liquid} g</td><td data-label=\"Alleen eiwit\">{whites_2_liquid} g</td></tr>\n<tr><td data-label=\"Eieren in het recept\">3</td><td data-label=\"Hele eieren\">{eggs_3_liquid} g</td><td data-label=\"Alleen eiwit\">{whites_3_liquid} g</td></tr>\n<tr><td data-label=\"Eieren in het recept\">4</td><td data-label=\"Hele eieren\">{eggs_4_liquid} g</td><td data-label=\"Alleen eiwit\">{whites_4_liquid} g</td></tr></tbody>\n</table>\n<p>Bepaal dus eerst welke functie het ei vervulde. Werden de eieren gesplitst en de eiwitten opgeklopt, behandel de eiwitten dan afzonderlijk. Werden hele eieren toegevoegd, zoals in de meeste cakes, koekjes en muffins, gebruik dan de regel voor hele eieren hieronder.</p>"
       },
       {
         "id": "bakes",
@@ -1451,6 +1459,10 @@ export default {
       {
         "q": "Hoeveel aquafaba komt overeen met één ei?",
         "a": "{egg_liquid} g vloeibare aquafaba voor een heel ei en {white_liquid} g voor een eiwit. Twee hele eieren zijn {eggs_2_liquid} g."
+      },
+      {
+        "q": "Hoeveel aquafaba heb ik nodig voor 3 eieren?",
+        "a": "{eggs_3_liquid} g vloeibare aquafaba voor drie hele eieren, of {whites_3_liquid} g als het recept alleen de eiwitten gebruikt. Bij hele eieren verlaagt u de andere vloeistoffen met {reduce_liquids} procent."
       },
       {
         "q": "Moet ik aquafaba opkloppen wanneer ze hele eieren vervangt?",

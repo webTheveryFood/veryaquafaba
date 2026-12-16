@@ -7,6 +7,7 @@ import copyEn from './copy.en.json';
 import copyDe from './copy.de.json';
 import copyFr from './copy.fr.json';
 import copyNl from './copy.nl.json';
+import copyEs from './copy.es.json';
 import { APPLICATION_KEYS, APPLICATION_LOCALES, APPLICATION_ROOTS, RESOURCES_ROOTS, applicationRoute, childRoute } from './routes';
 import {
   LOCALE_TAGS, TITLES, APP_PHRASE, APP_NAMES, ANSWER, YIELD_UNITS, UNIT_WORDS, ROW_LABELS,
@@ -22,10 +23,11 @@ import bakeriesEn from '../resources/texts/bakeries.en.js';
 import bakeriesFr from '../resources/texts/bakeries.fr.js';
 import bakeriesDe from '../resources/texts/bakeries.de.js';
 import bakeriesNl from '../resources/texts/bakeries.nl.js';
+import bakeriesEs from '../resources/texts/bakeries.es.js';
 
 // The powder page of each application (bakery expansion): the guide links it in Go further (November 2026).
 const POWDER_PAGES = { meringue: 'p_meringue', 'chocolate-mousse': 'p_mousse', mayonnaise: 'p_mayonnaise', macarons: 'p_macarons', baking: 'p_baking' };
-const BAKERY_TEXTS = { en: bakeriesEn, fr: bakeriesFr, de: bakeriesDe, nl: bakeriesNl };
+const BAKERY_TEXTS = { en: bakeriesEn, fr: bakeriesFr, de: bakeriesDe, nl: bakeriesNl, es: bakeriesEs };
 import { sectionLinks, cocktailCards } from '../resources/section-links.js';
 
 // Composes the 24 application decision pages (6 applications x 4 locales).
@@ -38,7 +40,7 @@ const SITE = 'https://veryaquafaba.com';
 // Hero + og:image fallback for applications whose related page has no photo (baking
 // guide): the recipes hub's pavlova photo (no text baked into the image).
 export const DEFAULT_IMAGE = '/wp-content/uploads/2025/09/RESOURCES_AND_RECIPES_HEROIMAGE_PAVLOVA.webp';
-const COPY = { en: copyEn, de: copyDe, fr: copyFr, nl: copyNl };
+const COPY = { en: copyEn, de: copyDe, fr: copyFr, nl: copyNl, es: copyEs };
 const { ratio } = facts.shared;
 const POWDER_PER_LIQUID_G = ratio.egg_white_powder_g / ratio.egg_white_liquid_g;
 const APP_TO_RECIPE_KEY = Object.fromEntries(Object.entries(RECIPE_TO_APPLICATION).map(([k, v]) => [v, k]));
@@ -219,26 +221,23 @@ export function whereToBuy(locale, key, contact, route, label) {
 // Switzerland, InstantChef in France (whisky.fr too on the cocktail pages), Qualifirst in Canada,
 // the contact form elsewhere (Arnaud, 28 August and 15 October 2026). For a business: the
 // enquiry form, plus pro.medelys.fr for France. `country` is the fallback when the
-// visitor's country cannot be read. Null for the hidden Spanish pages. The Spanish pilot (/es/recursos/) opens it on
-// the two forms only, never on a shop (Esteban, 10 December 2026: Arnaud answers from the form).
+// visitor's country cannot be read. In Spanish it opens on the two forms only, never on a shop (Esteban, 10 December
+// 2026: Arnaud answers from the form), on every Spanish page since Spanish became a full language (16 December).
 export function ctaDialog(locale, { key = null, label = '', route }) {
   const m = CTA_MODAL[locale];
-  const spanish = locale === 'es';
-  if (!m || (spanish && !String(route).startsWith('/es/recursos/'))) return null;
+  if (!m) return null;
   const shop = (href, name) => ({ href: purchaseHref(href), name, label: m.buy.replace('{shop}', name), goal: purchaseGoal(href), rel: PURCHASE_REL });
   const cocktails = key === 'cocktails';
   const [liquid, powder] = WHERE_TO_BUY.fr.also.cocktails.links;
   const link = (href, text) => ({ href, label: text, goal: purchaseGoal(href), rel: PURCHASE_REL });
   return {
     modal: { ...m, contact: UI[locale].enquiryGenLink },
-    contactOnly: spanish,
     countries: CTA_COUNTRIES[locale],
     country: { en: 'US', de: 'DE', fr: 'FR', nl: 'NL' }[locale],
-    shops: spanish ? {} : Object.fromEntries(Object.entries(COUNTRY_SHOPS).map(([c, s]) => [c, shop((c === 'US' && cocktails && WHERE_TO_BUY.en.overrides.cocktails) || s.href, s.name)])),
+    shops: Object.fromEntries(Object.entries(COUNTRY_SHOPS).map(([c, s]) => [c, shop((c === 'US' && cocktails && WHERE_TO_BUY.en.overrides.cocktails) || s.href, s.name)])),
     whisky: cocktails ? { label: m.whisky.label, links: [link(liquid.href, m.whisky.liquid), link(powder.href, m.whisky.powder)] } : null,
     medelys: link('https://pro.medelys.fr/', m.medelys),
-    // The Spanish pilot never links the hidden Spanish Products page.
-    contact: spanish ? '#contact' : `${findRoute(locale, 'buy')}#contact`,
+    contact: `${findRoute(locale, 'buy')}#contact`,
     enquiry: { form: ENQUIRY_FORM[locale], locale: LOCALE_TAGS[locale], application: key ? APP_NAMES[locale][key] : label, sourcePath: route },
   };
 }

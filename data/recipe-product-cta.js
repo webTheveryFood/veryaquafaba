@@ -2,6 +2,7 @@ import { recipesIndexEn } from './pages/recipes-index.en';
 import { recipesIndexDe } from './pages/recipes-index.de';
 import { recipesIndexFr } from './pages/recipes-index.fr';
 import { recipesIndexNl } from './pages/recipes-index.nl';
+import { recipesIndexEs } from './pages/recipes-index.es';
 import { SECTION_ROOTS } from './applications/routes';
 
 const MAP = {
@@ -9,6 +10,7 @@ const MAP = {
   de: recipesIndexDe,
   fr: recipesIndexFr,
   nl: recipesIndexNl,
+  es: recipesIndexEs,
 };
 
 // The "skip the cans, go pro" product block that closes every recipe page,

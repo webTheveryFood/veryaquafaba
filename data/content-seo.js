@@ -28,6 +28,7 @@ export const contentSeoDescriptions = {
   '/de/404-fehler/': 'Diese Seite existiert nicht oder wurde verschoben. Rezepte, Leitfäden und Produkte von VERY AQUAFABA finden Sie auf der Startseite.',
   '/de/rezepte/pavlova/': 'Pavlova mit Aquafaba ist ein elegantes Dessert mit stabiler, knuspriger Baiserschale und weichem, marshmallowartigem Kern.',
   '/nl/404-fout/': 'Deze pagina bestaat niet of is verplaatst. Vind de aquafaba-recepten, gidsen en producten van VERY AQUAFABA via de startpagina.',
+  '/es/en-construccion/': 'Muy pronto, algo nuevo en VERY AQUAFABA. Mientras tanto, encuentre nuestras recetas con aquafaba, las guías profesionales y los productos.',
 };
 
 // Meta description of a migrated content page: its own opening text, cut at a sentence end so it
@@ -95,6 +96,22 @@ export const contentSeoTitles = {
   '/nl/aquafaba-recepten/hoe-maak-je-aquafaba/': 'Hoe maak je aquafaba | Stapsgewijze gids - VERY AQUAFABA',
   '/nl/aquafaba-recepten/hoeveel-staat-gelijk-aan-een-ei/': 'Aquafaba-ei-verhouding | Hoeveel staat gelijk aan één ei',
   '/nl/aquafaba-recepten/aquafaba-van-a-tot-z/': 'Aquafaba van A tot Z | Wat het is & hoe je het gebruikt',
+  // Spanish (16 December 2026): the recipes and legal pages had no <title> once Spanish went public. The legal pages keep Arnaud's text: their title is their own heading, their description their opening text.
+  '/es/recetas-de-aquafaba/macarons/': 'Macarons con aquafaba: brillantes y precisos | VERY AQUAFABA',
+  '/es/recetas-de-aquafaba/mayonesa/': 'Mayonesa con aquafaba: cremosa y estable | VERY AQUAFABA',
+  '/es/recetas-de-aquafaba/mousse-de-chocolate/': 'Mousse de chocolate con aquafaba, ligera y aireada',
+  '/es/recetas-de-aquafaba/pavlova/': 'Pavlova con aquafaba: costra crujiente y centro tierno',
+  '/es/recetas-de-aquafaba/proporcion-aquafaba-huevo/': `¿Cuánta aquafaba equivale a un huevo? ${ratio.egg_liquid_g} g, o ${ratio.egg_white_liquid_g} g por clara`,
+  '/es/recetas-de-aquafaba/como-conservar-y-congelar-aquafaba/': 'Cómo conservar y congelar la aquafaba | VERY AQUAFABA',
+  '/es/recetas-de-aquafaba/merengues/': 'Merengues con aquafaba: crujientes y ligeros | VERY AQUAFABA',
+  '/es/recetas-de-aquafaba/aquafaba-de-la-a-a-la-z/': 'La aquafaba de la A a la Z: qué es y cómo se usa',
+  '/es/recetas-de-aquafaba/como-hacer-aquafaba/': 'Cómo hacer aquafaba en casa, paso a paso | VERY AQUAFABA',
+  '/es/recetas-de-aquafaba/como-usar-aquafaba-en-reposteria-y-panaderia/': 'Cómo usar la aquafaba en repostería y panadería',
+  '/es/recetas-de-aquafaba/whiskey-sour/': 'Whiskey sour con aquafaba: espuma sedosa | VERY AQUAFABA',
+  '/es/politica-de-privacidad/': 'Política de privacidad y cookies | VERY AQUAFABA',
+  '/es/terminos-de-uso/': 'Aviso legal | VERY AQUAFABA',
+  '/es/aviso-legal/': 'Aviso legal | VERY AQUAFABA',
+  '/es/en-construccion/': 'En construcción | VERY AQUAFABA',
   '/fr/mentions-legales/': 'Mentions légales - VERY AQUAFABA',
   '/fr/politique-de-confidentialite/': 'Politique de confidentialité - VERY AQUAFABA',
   '/de/datenschutzrichtlinie/': 'Datenschutzrichtlinie - VERY AQUAFABA',

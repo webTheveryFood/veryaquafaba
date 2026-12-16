@@ -12,9 +12,10 @@ export const bakeryExtraLabels = {
   en: { macaronsGuide: 'Macarons with aquafaba: the professional guide', meringueGuide: 'Meringue method and troubleshooting', meringueRecipe: 'The meringue recipe', recipes: 'Recipes with aquafaba', resources: 'Resources and practical guides', pastry: 'Pastry' },
   fr: { macaronsGuide: "Macarons à l’aquafaba : le guide professionnel", meringueGuide: 'Meringue : méthode et résolution des problèmes', meringueRecipe: 'La recette de meringue', recipes: "Recettes à l’aquafaba", resources: 'Ressources et guides pratiques', pastry: 'Pâtisserie' },
   de: { macaronsGuide: 'Macarons mit Aquafaba: der Leitfaden für Profis', meringueGuide: 'Baiser: Zubereitung und Fehlerbehebung', meringueRecipe: 'Das Baiserrezept', recipes: 'Rezepte mit Aquafaba', resources: 'Ressourcen und praktische Anleitungen', pastry: 'Feingebäck' },
+  es: { macaronsGuide: 'Macarons con aquafaba: la guía profesional', meringueGuide: 'Merengue: método y solución de problemas', meringueRecipe: 'La receta de merengue', recipes: 'Recetas con aquafaba', resources: 'Recursos y guías prácticas', pastry: 'Pastelería' },
   nl: { macaronsGuide: 'Macarons met aquafaba: de professionele gids', meringueGuide: 'Meringue: werkwijze en problemen oplossen', meringueRecipe: 'Het meringuerecept', recipes: 'Recepten met aquafaba', resources: 'Bronnen en praktische gidsen', pastry: 'Banket' },
 };
-const LANG = { fr: 0, de: 1, nl: 2 };
+const LANG = { fr: 0, de: 1, nl: 2, es: 3 };
 const WORDS = {
   'Sugar': ['Sucre', 'Zucker', 'Suiker'],
   'Icing sugar': ['Sucre glace', 'Puderzucker', 'Poedersuiker'],
@@ -71,6 +72,27 @@ const WORDS = {
   'VERY AQUAFABA, almond dacquoise recipe': ['VERY AQUAFABA, recette de dacquoise aux amandes', 'VERY AQUAFABA, Rezept für Mandel-Dacquoise', 'VERY AQUAFABA, recept voor amandeldacquoise'],
   'VERY AQUAFABA, coconut marshmallow recipe': ['VERY AQUAFABA, recette de guimauves à la noix de coco', 'VERY AQUAFABA, Rezept für Kokos-Marshmallows', 'VERY AQUAFABA, recept voor kokosmarshmallows'],
 };
+// Spanish (16 December 2026): the fourth column, the figures in the same order as in English.
+const WORDS_ES = {
+  'Sugar': 'Azúcar', 'Icing sugar': 'Azúcar glas', 'Ground almonds': 'Almendra molida', 'Baking powder': 'Levadura química', 'Cornflour': 'Maicena', 'Corn starch': 'Maicena',
+  'Caster sugar': 'Azúcar extrafino', 'Cream of tartar (or 1g citric acid)': 'Cremor tártaro (o 1 g de ácido cítrico)', 'White wine vinegar or lemon juice': 'Vinagre de vino blanco o zumo de limón',
+  'Whipped plant-based cream': 'Nata vegetal montada', 'Fresh fruit': 'Fruta fresca', 'Oven': 'Horno', 'Drying time': 'Tiempo de secado', 'Aquafaba temperature': 'Temperatura de la aquafaba',
+  'Base': 'Base', 'Baking time': 'Tiempo de horneado', 'Mould': 'Molde', 'frame or ring': 'marco o aro', 'Water for the syrup': 'Agua para el almíbar', 'Sugar for the syrup': 'Azúcar para el almíbar',
+  'Invert sugar': 'Azúcar invertido', 'Water for the carrageenan': 'Agua para el carragenano', 'Sugar for the carrageenan': 'Azúcar para el carragenano', 'Iota carrageenan': 'Carragenano iota',
+  'Toasted coconut in the mix': 'Coco tostado en la masa', 'Grated coconut to toast, mix and coating': 'Coco rallado para tostar, para la masa y el rebozado', 'Syrup': 'Almíbar', 'Carrageenan': 'Carragenano', 'Coconut': 'Coco',
+  'frame on a silicone mat or a guitar sheet': 'marco sobre un tapete de silicona o una hoja de guitarra', 'Ingredient': 'Ingrediente', 'One batch': 'Una tanda', 'Double batch': 'Tanda doble',
+  'What you check': 'Qué revisar', 'Powder': 'Polvo', 'Liquid': 'Líquida', 'Source': 'Fuente',
+  'Water, chickpeas. No additives, no preservatives.': 'Agua, garbanzos. Sin aditivos ni conservantes.', 'None of the 14 EU allergens': 'Ninguno de los 14 alérgenos de la UE',
+  'Potato protein, fibres (soluble corn, flax), acacia fibre, xanthan gum, salt': 'Proteína de patata, fibras (maíz soluble, lino), fibra de acacia, goma xantana, sal',
+  'Starch, pea protein, thickener guar gum, salt (organic)': 'Almidón, proteína de guisante, espesante goma guar, sal (ecológico)',
+  'May contain traces of egg, milk, soy and nuts': 'Puede contener trazas de huevo, leche, soja y frutos de cáscara', 'Water, chickpea extract': 'Agua, extracto de garbanzo',
+  'Not stated on the product page': 'No indicado en la página del producto', '72g, 1kg and 15kg': '72 g, 1 kg y 15 kg',
+  '3g of powder with 27g of water per egg white': '3 g de polvo con 27 g de agua por clara de huevo', '105g in 895g of cold water for 33 egg whites': '105 g en 895 g de agua fría para 33 claras de huevo',
+  'Made up: 0 to 6 °C, used within 7 days': 'Reconstituido: de 0 a 6 °C, se usa en 7 días', '20g sachet': 'Sobre de 20 g',
+  '10g of powder with 80 ml of sparkling water, whipped': '10 g de polvo con 80 ml de agua con gas, montado', '200 ml and 1L cartons, 10L bag-in-box': 'Briks de 200 ml y de 1 L, bag-in-box de 10 L',
+  'October 2026': 'octubre de 2026', 'VERY AQUAFABA, almond dacquoise recipe': 'VERY AQUAFABA, receta de dacquoise de almendra', 'VERY AQUAFABA, coconut marshmallow recipe': 'VERY AQUAFABA, receta de malvaviscos de coco',
+};
+for (const [key, es] of Object.entries(WORDS_ES)) WORDS[key][LANG.es] = es;
 // Keep figures owned by the source facts, even in label text supplied as strings.
 const wordPatterns = Object.fromEntries(Object.entries(WORDS).map(([key, values]) => [key.replace(/\d+(?:\.\d+)?/g, '#'), values]));
 const word = (locale, s) => {
@@ -88,9 +110,10 @@ const grid = (heads, rows) => `<table class="va-guide-grid va-guide-grid--wrap">
 const METHODS = {
   fr: ['Versez l’aquafaba dans la cuve du batteur et fouettez jusqu’à ce qu’il soit ferme.', 'Ajoutez le sucre pour obtenir une meringue.', 'Lorsque la meringue se tient, incorporez progressivement la poudre d’amande, le sucre glace, la levure chimique et la fécule de maïs.', 'Mélangez pour homogénéiser.', 'Versez dans un cadre ou un cercle et faites cuire {dacquoise_minutes} minutes à {dacquoise_oven} °C.'],
   de: ['Geben Sie das Aquafaba in die Rührschüssel und schlagen Sie es steif.', 'Geben Sie den Zucker hinzu, um eine Baisermasse herzustellen.', 'Sobald die Baisermasse stabil ist, geben Sie gemahlene Mandeln, Puderzucker, Backpulver und Maisstärke nach und nach hinzu.', 'Vermischen Sie alles gleichmäßig.', 'Füllen Sie die Masse in einen Backrahmen oder Tortenring und backen Sie sie {dacquoise_minutes} Minuten bei {dacquoise_oven} °C.'],
+  es: ['Vierta la aquafaba en el bol de la batidora y móntela hasta que esté firme.', 'Añada el azúcar para obtener un merengue.', 'Cuando el merengue esté firme, incorpore poco a poco la almendra molida, el azúcar glas, la levadura química y la maicena.', 'Mezcle hasta que quede homogéneo.', 'Viértalo en un marco o un aro y hornee {dacquoise_minutes} minutos a {dacquoise_oven} °C.'],
   nl: ['Giet de aquafaba in de mengkom van een mixer en klop stevig op.', 'Voeg de suiker toe om een meringue te maken.', 'Voeg zodra de meringue stevig is de gemalen amandelen, poedersuiker, het bakpoeder en maïszetmeel beetje bij beetje toe.', 'Meng tot alles is opgenomen.', 'Giet in een bakraam of bakring en bak {dacquoise_minutes} minuten op {dacquoise_oven} °C.'],
 };
-const SOURCE_PAGE = { fr: 'Page produit de', de: 'Produktseite von', nl: 'Productpagina van' };
+const SOURCE_PAGE = { fr: 'Page produit de', de: 'Produktseite von', nl: 'Productpagina van', es: 'Página del producto de' };
 
 export function localizedBakeryTokens(locale, original, contact, routes) {
   if (locale === 'en') return {};
@@ -122,6 +145,7 @@ export function localizedBakeryTokens(locale, original, contact, routes) {
 const TOOL_COPY = {
   fr: { base: 'fond de pavlova de {pavlova_diameter} cm', oven: '{pavlova_oven} °C, chaleur statique', hours: '{pavlova_hours} heures', edge: '{pavlova_diameter} cm, avec des bords légèrement relevés', minutes: '{dacquoise_minutes} minutes', syrup: '{mm_syrup_c} °C, refroidi à {mm_syrup_cool_c} °C', coconut: '{mm_toast_min} minutes à {mm_toast_c} °C, chaleur tournante' },
   de: { base: 'Pavlovaboden mit {pavlova_diameter} cm Durchmesser', oven: '{pavlova_oven} °C, ohne Umluft', hours: '{pavlova_hours} Stunden', edge: '{pavlova_diameter} cm, mit leicht erhöhtem Rand', minutes: '{dacquoise_minutes} Minuten', syrup: '{mm_syrup_c} °C, auf {mm_syrup_cool_c} °C abgekühlt', coconut: '{mm_toast_min} Minuten bei {mm_toast_c} °C mit Umluft' },
+  es: { base: 'base de pavlova de {pavlova_diameter} cm', oven: '{pavlova_oven} °C, sin ventilador', hours: '{pavlova_hours} horas', edge: '{pavlova_diameter} cm, con los bordes ligeramente levantados', minutes: '{dacquoise_minutes} minutos', syrup: '{mm_syrup_c} °C, enfriado a {mm_syrup_cool_c} °C', coconut: '{mm_toast_min} minutos a {mm_toast_c} °C, con ventilador' },
   nl: { base: 'pavlovabodem van {pavlova_diameter} cm', oven: '{pavlova_oven} °C, zonder ventilator', hours: '{pavlova_hours} uur', edge: '{pavlova_diameter} cm, met iets opstaande randen', minutes: '{dacquoise_minutes} minuten', syrup: '{mm_syrup_c} °C, afgekoeld tot {mm_syrup_cool_c} °C', coconut: '{mm_toast_min} minuten op {mm_toast_c} °C, met ventilator' },
 };
 export function localizedBakeryTool(locale, tool, tokens) {
@@ -138,6 +162,16 @@ export function localizedBakeryTool(locale, tool, tokens) {
 }
 
 const FINDER = {
+  es: {
+    days: 'Claras que sustituye en {opened_days} días', week: 'Claras que sustituye en una semana', unit: 'claras de huevo', result: 'El formato para su semana', pick: 'Nuestra recomendación', why: 'Por qué', liquidWeek: 'Líquida para la semana', powderWeek: 'Polvo para la semana, con su agua',
+    empty: 'Indique cuántas claras de huevo sustituye en {opened_days} días y en una semana.', powderPouch: 'Bolsa de polvo de {size}',
+    whyLiquid: 'Usa el equivalente a {liquid_1l_whites} claras de huevo en los {opened_days} días siguientes a la apertura: puede verter la líquida directamente en el bol.',
+    whyBib: 'Usa {bib_10l_whites} claras o más en {opened_days} días: para este uso continuo, un grifo sustituye a diez Tetrapaks. Lo presupuestamos para su proyecto.',
+    whyIbc: 'Una producción que sustituye {ibc_1t_whites} claras en pocos días dosifica por kilos en una línea: el IBC se presupuesta para su proyecto.',
+    whyP30: 'Menos de {powder_30g_whites} claras por semana: la bolsa de prueba sustituye {powder_30g_whites} claras, reconstituidas tanda a tanda.',
+    whyP200: 'No terminaría un litro abierto en {opened_days} días. La bolsa se conserva seca y cerrada, y sustituye {powder_200g_whites} claras.',
+    whyP3kg: 'Más de {powder_200g_whites} claras por semana, pero no las suficientes en {opened_days} días para usar la líquida: elija la bolsa que equivale a {powder_3kg_whites} claras, que presupuestamos para su proyecto.',
+  },
   fr: {
     days: 'Blancs d’œufs remplacés en {opened_days} jours', week: 'Blancs d’œufs remplacés en une semaine', unit: 'blancs d’œufs', result: 'Le conditionnement pour votre semaine', pick: 'Notre conseil', why: 'Pourquoi', liquidWeek: 'Liquide pour la semaine', powderWeek: 'Poudre pour la semaine, avec son eau',
     empty: 'Indiquez le nombre de blancs d’œufs que vous remplacez en {opened_days} jours et en une semaine.',

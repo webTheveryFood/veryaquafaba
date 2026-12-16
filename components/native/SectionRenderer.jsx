@@ -38,7 +38,7 @@ function ImageText({ section }) {
 // priority as the page's largest element; the rest load as the reader scrolls. Until November 2026 a section index
 // downloaded every card photo on arrival (24 images, 1.7 MB on the applications index).
 // On the Resources pages a card shows its photo as a centred square: there it uses the square copies of
-// scripts/card-images.mjs (480 and 960 px) instead of the original file of up to 1920 px. Elsewhere (the hidden Spanish
+// scripts/card-images.mjs (480 and 960 px) instead of the original file of up to 1920 px. Elsewhere (the Spanish
 // recipe hub, 4:3 cards) the original stays.
 const cardImage = (src, square) => {
   const card = square && CARD_IMAGES[String(src).split(/[?#]/)[0]];

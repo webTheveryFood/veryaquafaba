@@ -4,6 +4,7 @@
 // Rule: no em dash / en dash anywhere in this file (client, 2026-09-21: no dashes at all;
 // the CTA labels use a colon instead of the dash of the original mockup).
 import { COUNTRY_SHOPS } from './country-shops.js';
+import UI_ES from './ui.es.json';
 
 export const LOCALE_TAGS = { en: 'en-GB', de: 'de-DE', fr: 'fr-FR', nl: 'nl-NL', es: 'es-ES' };
 
@@ -205,8 +206,9 @@ export const CTA_MODAL = {
   de: { question: 'Wo setzen Sie VERY AQUAFABA ein?', homeHint: 'Cocktails, Kochen und Backen zu Hause', businessHint: 'Bars, Restaurants, Bäckereien und Produktion', back: 'Zurück', open: 'VERY AQUAFABA beziehen', close: 'Schließen', home: 'Für zu Hause', business: 'Für einen Betrieb', buy: 'Auf {shop} kaufen', noShop: 'Schreiben Sie uns, und wir sagen Ihnen, wo Sie VERY AQUAFABA in Ihrem Land kaufen können.', medelys: 'Profis in Frankreich: auf pro.medelys.fr bestellen', whisky: { label: 'Auch bei whisky.fr:', liquid: 'flüssig 1 L', powder: 'Pulver 200 g' }, form: { name: 'Ihr Name', email: 'Ihre E-Mail-Adresse', message: 'Ihre Nachricht', submit: 'Senden', sending: 'Wird gesendet…', success: 'Vielen Dank. Ihre Nachricht wurde gesendet; wir melden uns in Kürze bei Ihnen.', error: 'Ihre Nachricht konnte nicht gesendet werden. Bitte versuchen Sie es erneut.' } },
   fr: { question: 'Où allez-vous utiliser VERY AQUAFABA ?', homeHint: 'Cocktails, cuisine et pâtisserie à la maison', businessHint: 'Bars, restaurants, boulangeries et production', back: 'Retour', open: 'Se procurer VERY AQUAFABA', close: 'Fermer', home: 'Pour la maison', business: 'Pour une entreprise', buy: 'Acheter sur {shop}', noShop: 'Écrivez-nous et nous vous dirons où acheter VERY AQUAFABA dans votre pays.', medelys: 'Professionnels en France : commandez sur pro.medelys.fr', whisky: { label: 'Aussi sur whisky.fr :', liquid: 'liquide 1 L', powder: 'poudre 200 g' }, form: { name: 'Votre nom', email: 'Votre adresse e-mail', message: 'Votre message', submit: 'Envoyer', sending: 'Envoi…', success: 'Merci. Votre message a bien été envoyé ; nous vous répondrons rapidement.', error: "Votre message n'a pas pu être envoyé. Veuillez réessayer." } },
   nl: { question: 'Waar gaat u VERY AQUAFABA gebruiken?', homeHint: 'Cocktails, koken en bakken thuis', businessHint: 'Bars, restaurants, bakkerijen en productie', back: 'Terug', open: 'VERY AQUAFABA bestellen', close: 'Sluiten', home: 'Voor thuis', business: 'Voor een bedrijf', buy: 'Kopen op {shop}', noShop: 'Schrijf ons en wij vertellen u waar u VERY AQUAFABA in uw land kunt kopen.', medelys: 'Professionals in Frankrijk: bestel via pro.medelys.fr', whisky: { label: 'Ook bij whisky.fr:', liquid: 'vloeibaar 1 L', powder: 'poeder 200 g' }, form: { name: 'Uw naam', email: 'Uw e-mailadres', message: 'Uw bericht', submit: 'Bericht verzenden', sending: 'Versturen…', success: 'Bedankt. Uw bericht is verzonden; we nemen spoedig contact met u op.', error: 'Uw bericht kon niet worden verzonden. Probeer het opnieuw.' } },
-  // Spanish pilot: the dialog opens on the forms only (ctaDialog, contactOnly), so the shop strings are never shown.
-  es: { question: '¿Dónde va a usar VERY AQUAFABA?', homeHint: 'Cócteles, cocina y repostería en casa', businessHint: 'Bares, restaurantes, obradores y producción', back: 'Volver', open: 'Pedir VERY AQUAFABA', close: 'Cerrar', home: 'Para casa', business: 'Para un negocio', buy: 'Comprar en {shop}', noShop: 'Escríbanos y le diremos cómo conseguir VERY AQUAFABA en su país.', medelys: '', whisky: { label: '', liquid: '', powder: '' }, form: { name: 'Su nombre', email: 'Su correo electrónico', message: 'Su mensaje', submit: 'Enviar mensaje', sending: 'Enviando…', success: 'Gracias. Hemos recibido su mensaje y le responderemos en breve.', error: 'No se ha podido enviar su mensaje. Inténtelo de nuevo.' } },
+  // Spanish (16 December 2026, Esteban: "lo importante es la venta y el contacto"): the shop of the visitor's country, as in the
+  // other languages, and the forms everywhere else.
+  es: { question: '¿Dónde va a usar VERY AQUAFABA?', homeHint: 'Cócteles, cocina y repostería en casa', businessHint: 'Bares, restaurantes, obradores y producción', back: 'Volver', open: 'Pedir VERY AQUAFABA', close: 'Cerrar', home: 'Para casa', business: 'Para un negocio', buy: 'Comprar en {shop}', noShop: 'Escríbanos y le diremos cómo conseguir VERY AQUAFABA en su país.', medelys: 'Profesionales en Francia: pedidos en pro.medelys.fr', whisky: { label: 'También en whisky.fr:', liquid: 'líquida, 1 L', powder: 'en polvo, 200 g' }, form: { name: 'Su nombre', email: 'Su correo electrónico', message: 'Su mensaje', submit: 'Enviar mensaje', sending: 'Enviando…', success: 'Gracias. Hemos recibido su mensaje y le responderemos en breve.', error: 'No se ha podido enviar su mensaje. Inténtelo de nuevo.' } },
 };
 
 // Manual country choice in the CTA dialog, when the detected country is not the visitor's.
@@ -215,7 +217,7 @@ export const CTA_COUNTRIES = {
   de: { label: 'Ihr Land:', US: 'USA', DE: 'Deutschland', AT: 'Österreich', CH: 'Schweiz', FR: 'Frankreich', CA: 'Kanada', OTHER: 'Anderes Land' },
   fr: { label: 'Votre pays :', US: 'États-Unis', DE: 'Allemagne', AT: 'Autriche', CH: 'Suisse', FR: 'France', CA: 'Canada', OTHER: 'Autre pays' },
   nl: { label: 'Uw land:', US: 'Verenigde Staten', DE: 'Duitsland', AT: 'Oostenrijk', CH: 'Zwitserland', FR: 'Frankrijk', CA: 'Canada', OTHER: 'Ander land' },
-  es: { label: 'Su país:', OTHER: 'Otro país' },
+  es: { label: 'Su país:', US: 'Estados Unidos', DE: 'Alemania', AT: 'Austria', CH: 'Suiza', FR: 'Francia', CA: 'Canadá', OTHER: 'Otro país' },
 };
 
 export const UI = {
@@ -255,8 +257,8 @@ export const UI = {
     home: 'Home', resourcesName: 'Bronnen', resourcesSeoTitle: 'Bronnen over aquafaba voor professionals', resourcesTitle: 'Bronnen over aquafaba voor professionals', resourcesText: 'Gidsen, tools en antwoorden voor professionals die eiwit vervangen door aquafaba: hoeveel u gebruikt, welk formaat u kiest en waar u het koopt.', resourcesLink: 'Alle professionele gidsen', guidesLink: 'Vloeibaar of poeder? Bekijk onze professionele gidsen', cardCta: 'Lees de gids',
     recipeToApp: 'Vloeibaar of poeder voor deze toepassing? Lees de professionele gids',
   },
-  // Spanish pilot (/es/recursos/): only the strings its pages show. No shop button (buyCta null) and no recipe or guide
-  // links: the Spanish recipes are the hidden originals.
+  // Spanish: the pilot's strings (/es/recursos/, 10 December 2026), completed from ui.es.json below since Spanish became a
+  // full language (16 December). No shop button (buyCta null): Spanish pages end on the forms.
   es: {
     updatedLabel: 'Actualizado', faqTitle: 'Preguntas frecuentes', buyTitle: 'Cómo pedir VERY AQUAFABA',
     buyCta: null, sheetCta: 'Pedir la ficha técnica',
@@ -294,3 +296,9 @@ export const RECIPE_TO_APPLICATION = {
   'recipe:whiskey-sour': 'cocktails',
   'recipe:how-to-use-aquafaba-in-baking': 'baking',
 };
+
+// Spanish, full language (16 December 2026): the tables the pilot did not need and the rest of UI, translated from the
+// English entries (seo/es-tr/import.mjs writes ui.es.json).
+const ES_TABLES = { TITLES, APP_PHRASE, APP_NAMES, ANSWER, YIELD_UNITS, UNIT_WORDS, STORAGE_LABELS, ROW_LABELS, FORMAT_LABELS, PACK_LABELS, RECONSTITUTION_LABELS };
+for (const [name, value] of Object.entries(UI_ES.tables)) ES_TABLES[name].es = value;
+Object.assign(UI.es, UI_ES.UI);

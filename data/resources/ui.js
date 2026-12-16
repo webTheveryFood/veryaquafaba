@@ -1,6 +1,8 @@
 // Interface strings of the set-2 resources pages (applications index, guide children).
 // Hand-written per language, no em/en dash. Product figures never live here: they come
 // from facts.json through tokens. Page copy lives in data/resources/texts/.
+import RES_UI_ES from './ui.es.json';
+
 export const RES_UI = {
   en: {
     backToResources: 'Back to resources',
@@ -170,4 +172,6 @@ export const RES_UI = {
       checks: 'Controles', see: 'Wat u ziet', check: 'Oorzaak', fix: 'Oplossing', powder: 'Poeder',
     },
   },
+  // Spanish, full language (16 December 2026), translated from the English entry (seo/es-tr/import.mjs).
+  es: RES_UI_ES,
 };

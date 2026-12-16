@@ -1,0 +1,123 @@
+{
+  "backToResources": "Volver a recursos",
+  "tabs": {
+    "applications": "Guías por elaboración",
+    "tools": "Calculadoras y fichas de proceso",
+    "liquid-aquafaba": "Aquafaba líquida",
+    "aquafaba-powder": "Aquafaba en polvo",
+    "professional": "Guías por profesión",
+    "reference": "Datos y cifras",
+    "egg-substitutes": "Sustitutos del huevo comparados",
+    "where-to-buy": "Cómo pedir VERY AQUAFABA"
+  },
+  "hubCards": {
+    "cta": "Abrir la sección",
+    "applications": "Una guía para cada elaboración: el método, la dosis y si la aquafaba líquida o en polvo se adapta a su forma de trabajar.",
+    "tools": "Una calculadora de cantidades y una ficha de proceso imprimible para cada aplicación, además de un buscador de formatos para su semana.",
+    "liquid-aquafaba": "Cómo usar la aquafaba líquida, montada o vertida, y qué formato rota a tiempo.",
+    "aquafaba-powder": "Qué es la aquafaba en polvo, cómo reconstituirla y qué bolsa guardar en la estantería.",
+    "professional": "Qué cambia la aquafaba en un obrador, detrás de una barra, en restauración y en una línea de producción.",
+    "reference": "Las proporciones, las normas de conservación, los formatos y qué revisar cuando un lote no responde bien, en un solo lugar.",
+    "egg-substitutes": "Qué función tiene el huevo en su receta, cuánta aquafaba lo sustituye y cómo se comparan otros sustitutos del huevo y agentes espumantes.",
+    "where-to-buy": "Los formatos, qué aquafaba elegir y cómo hacernos su pedido desde su país."
+  },
+  "toolsPage": {
+    "title": "Calculadoras y fichas de proceso | VERY AQUAFABA",
+    "crumb": "Herramientas",
+    "h1": "Calculadoras y fichas de proceso para cada aplicación",
+    "lead": "Una calculadora de cantidades y una ficha de proceso para cada aplicación, además de un buscador de formatos para su semana. La calculadora ajusta la receta a su tanda, con líquido o con polvo y su agua. La ficha enumera cada paso con su valor de referencia y una columna para su propia tanda, lista para imprimir.",
+    "description": "Calculadora de cantidades y ficha de proceso imprimible para cada aplicación de aquafaba, desde merengues hasta malvaviscos, y buscador de formatos.",
+    "calculator": "{app}: calculadora de cantidades",
+    "process": "{app}: ficha de proceso",
+    "cta": "Abrir la herramienta"
+  },
+  "applicationsName": "Aplicaciones",
+  "applicationsLink": "Todas las guías de aplicaciones",
+  "calculatorLink": "Calculadora de cantidades para esta aplicación",
+  "processLink": "Ficha de proceso y controles",
+  "guideLink": "Volver a la guía: ¿líquida o en polvo?",
+  "toolsTitle": "Herramientas por aplicación",
+  "eyebrow": {
+    "calculator": "Calculadora de cantidades",
+    "process": "Ficha de proceso"
+  },
+  "calc": {
+    "title": "Calcule sus cantidades de aquafaba",
+    "mode": "Calcular por",
+    "batches": "tandas",
+    "pieces": "unidades",
+    "quantity": "Cuántas",
+    "result": "Sus cantidades",
+    "liquid": "VERY AQUAFABA líquida",
+    "powder": "VERY AQUAFABA en polvo",
+    "water": "Agua para el polvo",
+    "eggWhites": "Claras de huevo sustituidas",
+    "makes": "Rinde aproximadamente",
+    "batchesOut": "Tandas de la receta",
+    "fixed": "No cambia, sea cual sea el tamaño de la tanda",
+    "note": "Los tiempos, las temperaturas y el equipamiento no cambian con las cantidades de ingredientes."
+  },
+  "calcExtra": {
+    "grams": "gramos",
+    "eggs": "Huevos enteros de su receta",
+    "whites": "Claras de huevo de su receta",
+    "yolks": "Yemas de huevo de su receta",
+    "liquidTotal": "VERY AQUAFABA líquida, total",
+    "oilYolks": "Aceite que añadir para las yemas",
+    "subTitle": "Sustituya los huevos de su receta",
+    "mustard": "Mostaza por tanda",
+    "salt": "Sal por tanda",
+    "lemon": "Zumo de limón o vinagre por tanda",
+    "almond": "Harina de almendra por tanda",
+    "icing_sugar": "Azúcar glas por tanda",
+    "whiskey": "Whiskey por cóctel",
+    "lemon_juice": "Zumo de limón por cóctel",
+    "syrup": "Sirope simple por cóctel"
+  },
+  "sections": {
+    "professional": "Profesionales",
+    "reference": "Referencia",
+    "egg-substitutes": "Sustitutos del huevo",
+    "where-to-buy": "Cómo pedir"
+  },
+  "sectionLinks": {
+    "professional": "Aquafaba para profesionales",
+    "reference": "Referencia técnica",
+    "egg-substitutes": "Sustitutos vegetales del huevo",
+    "where-to-buy": "Cómo pedir VERY AQUAFABA desde su país"
+  },
+  "figuresTitle": "Cifras clave",
+  "recon": {
+    "whites": "Claras de huevo",
+    "powder": "Polvo",
+    "water": "Agua",
+    "total": "Aquafaba obtenida"
+  },
+  "ctaLead": "Los volúmenes profesionales, los formatos y la ficha técnica se responden según cada proyecto, así que indíquenos qué prepara y en qué cantidad.",
+  "stockist": {
+    "title": "Dónde comprar {in_country}",
+    "titleForm": "¿Listo para pedir {in_country}?",
+    "channel": "Tienda",
+    "formats": "Producto",
+    "liquid_1l": "Líquida, Tetrapak de 1 L",
+    "cocktails": "Líquida, Tetrapak de 1 L para bares de cócteles",
+    "pack4": "Líquida, paquete de cuatro",
+    "powder_200g": "Polvo, bolsa de 200 g",
+    "range": "Pregunte por la gama actual",
+    "note": "Productos confirmados por VERY AQUAFABA en septiembre de 2026. Los precios y las existencias son de la tienda. Para volúmenes profesionales, use el formulario de abajo.",
+    "noteForm": "Complete el [formulario de abajo](#enquiry-form) y le responderemos con los formatos, la ficha técnica, el presupuesto y el plazo de entrega para su volumen.",
+    "countriesTitle": "Países con canal de compra"
+  },
+  "sheet": {
+    "title": "Ficha de proceso",
+    "step": "Paso",
+    "reference": "Referencia",
+    "yours": "Su tanda",
+    "print": "Imprimir esta ficha",
+    "checks": "Controles",
+    "see": "Qué observa",
+    "check": "Por qué",
+    "fix": "Corrección",
+    "powder": "Polvo"
+  }
+}

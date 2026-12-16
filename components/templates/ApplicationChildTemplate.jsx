@@ -42,7 +42,7 @@ export default function ApplicationChildTemplate({ page, nativeContent: content,
         ) : null}
 
         <article className="va-recipe-body">
-          <nav className="va-guide-breadcrumbs" aria-label={{ en: 'Breadcrumb', fr: 'Fil d’Ariane', de: 'Brotkrümelnavigation', nl: 'Kruimelpad' }[locale]}>
+          <nav className="va-guide-breadcrumbs" aria-label={{ en: 'Breadcrumb', fr: 'Fil d’Ariane', de: 'Brotkrümelnavigation', nl: 'Kruimelpad', es: 'Ruta de navegación' }[locale]}>
             <ol>
               {content.breadcrumbs.map((b, i) => (
                 <li key={b.href}>
@@ -55,7 +55,7 @@ export default function ApplicationChildTemplate({ page, nativeContent: content,
           <p className="va-guide-eyebrow">{content.hero.eyebrow}</p>
           <h1 className="va-recipe-title">{content.hero.title}</h1>
           <p className="va-recipe-lead">
-            {content.hero.text}{' '}
+            {content.hero.textHtml ? <span dangerouslySetInnerHTML={{ __html: content.hero.textHtml }} /> : content.hero.text}{' '}
             <UpdatedDate locale={locale} />
           </p>
           <CtaContact cta={content.whereToBuy.cta} />

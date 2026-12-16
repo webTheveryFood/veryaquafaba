@@ -2566,6 +2566,10 @@
             "texto": "Kijk voordat u een blik kikkererwten koopt of er zout of smaakmakers aan zijn toegevoegd. Ga ook na of uw recept uitgelekt kikkererwtenvocht toelaat."
           },
           {
+            "h2": "In welk schap vindt u aquafaba?",
+            "texto": "Kant-en-klare VERY AQUAFABA staat niet in het schap: u bestelt het online. Het {liquid_pack} bevat het vocht voor {pack_whites_liquid} eiwitten, en met het {powder_pack} maakt u er {pack_whites_powder} aan. In Duitsland en Oostenrijk bestelt u bij Amazon; voor Nederland en België <a href=\"/buy-aquafaba/#contact\">stuurt u ons een aanvraag</a> en laten we weten hoe u bestelt.\n\nIn de supermarkt zit de aquafaba die u vandaag kunt meenemen in een blik kikkererwten, in het schap met de peulvruchten. Het vocht dat u eraf giet, is ook aquafaba. Kies een blik zonder toegevoegd zout of smaakmakers."
+          },
+          {
             "h2": "Kunt u ook het vocht uit een blik gebruiken?",
             "texto": "Laat de kikkererwten uitlekken in een zeef boven een kom. Reken op de <a href=\"/resources/reference/aquafaba-per-can/\">gebruikelijke opbrengst van een blik</a> en weeg daarna hoeveel u echt hebt.\n\nVraagt het recept meer dan u hebt opgevangen, of noemt het een bepaald kant-en-klaar product, lees het recept dan goed na voordat u iets vervangt."
           },
@@ -2592,6 +2596,10 @@
           {
             "question": "Kan ik VERY AQUAFABA in de supermarkt kopen?",
             "answer": "VERY AQUAFABA wordt online verkocht, via de verkopers die per land vermeld staan. Hebt u vandaag iets uit de supermarkt nodig, kijk dan of uw recept het uitgelekte vocht van kikkererwten uit blik kan gebruiken."
+          },
+          {
+            "question": "In welk schap ligt aquafaba?",
+            "answer": "VERY AQUAFABA bestelt u online, het ligt niet in het schap. Voor een recept van vandaag neemt u kikkererwten in blik bij de peulvruchten en vangt u het vocht op."
           },
           {
             "question": "Wat koop ik in de supermarkt als ik vandaag aquafaba nodig heb?",
