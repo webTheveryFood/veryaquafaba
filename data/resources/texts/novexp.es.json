@@ -246,24 +246,24 @@
     "audience": "consumer",
     "data": {
       "intro": {
-        "title": "Cómo pedir aquafaba para repostería navideña",
-        "description": "Cómo pedir VERY AQUAFABA para sus recetas navideñas desde su país, qué indicar en la consulta y si le conviene líquido o polvo.",
-        "h1": "Cómo pedir aquafaba para su repostería navideña",
-        "texto": "VERY AQUAFABA se pide con una consulta: <a href=\"/resources/where-to-buy/\">indíquenos su país</a> y le respondemos en dos días hábiles. Para hornear en casa, busque el {liquid_pack} de líquido listo para usar o la {powder_pack} de polvo.\n\nSi planea un fin de semana de repostería, calcule desde la primera receta que vaya a preparar."
+        "title": "Dónde comprar aquafaba para repostería navideña",
+        "description": "Descubra dónde comprar VERY AQUAFABA para sus recetas navideñas, qué revisar antes de pedir y si le conviene líquido o polvo.",
+        "h1": "Dónde comprar aquafaba para su repostería navideña",
+        "texto": "VERY AQUAFABA se vende online. Consulte <a href=\"/resources/where-to-buy/\">qué distribuidor vende en su país</a> antes de elegir un formato. Para hornear en casa, busque el {liquid_pack} de líquido listo para usar o la {powder_pack} de polvo.\n\nSi planea un fin de semana de repostería, calcule desde la primera receta que vaya a preparar."
       },
       "content": {
         "secciones": [
           {
-            "h2": "¿Cómo se pide desde su país?",
-            "texto": "VERY AQUAFABA se pide con una consulta desde su país, para hornear en casa como para un obrador. En el <a href=\"/es/recursos/como-pedir/\">formulario de pedido</a> indique el formato, el {liquid_pack} de líquido o la {powder_pack} de polvo, y la cantidad, y le respondemos en dos días hábiles.\n\nSi hornea para una fecha concreta, dígalo en la consulta: con la respuesta le indicamos cómo hacer su pedido."
+            "h2": "¿Dónde buscar en su país?",
+            "texto": "<table><thead><tr><th>Mercado</th><th>Dónde consultar</th></tr></thead><tbody><tr><td>Estados Unidos</td><td><a href=\"/resources/where-to-buy/united-states/\">Amazon en Estados Unidos</a></td></tr><tr><td>Alemania y Austria</td><td><a href=\"/resources/where-to-buy/germany/\">Amazon en Alemania</a> o <a href=\"/resources/where-to-buy/austria/\">Amazon Alemania para Austria</a></td></tr><tr><td>Francia</td><td><a href=\"/resources/where-to-buy/france/\">InstantChef en Francia</a></td></tr><tr><td>Suiza</td><td><a href=\"/resources/where-to-buy/switzerland/\">Siradis en Suiza</a></td></tr><tr><td>Canadá</td><td><a href=\"/resources/where-to-buy/canada/\">Qualifirst en Canadá</a></td></tr></tbody></table>\n\nRevise el anuncio para comprobar el formato exacto. Por ejemplo, el enlace de Canadá es para el Tetrapak de líquido. Si su país no aparece, use <a href=\"/resources/where-to-buy/\">el directorio de compra por países</a> para consultar la opción de contacto.\n\nEn Austria, consulte el anuncio de Amazon Alemania y compruebe la entrega en su propia dirección. En Suiza y Canadá, revise el anuncio del país antes de asumir que muestra el mismo formato que un vendedor online en Francia."
           },
           {
             "h2": "¿Qué formato se adapta a las recetas de su lista?",
-            "texto": "El líquido está listo para pesar e incorporar a masas o enfriar para montarlo. El polvo le permite preparar una tanda cuando lo necesite, algo práctico si hornea durante fines de semana distintos. Cuando sustituya una clara de huevo, mezcle {powder_white_g} g de polvo con {powder_white_water} ml de agua antes de usarlo.\n\nAnote qué recetas necesitan aquafaba y en qué formato la piden. Una receta de macarons puede indicar un peso de líquido frío, mientras que una receta de bebida puede indicar mililitros. Mantenga esas unidades separadas en su lista.\n\nAntes de pedir un formato, <a href=\"/resources/reference/how-much-aquafaba-for-the-holidays/\">sume las cantidades de sus recetas navideñas</a>. Resulta especialmente útil si necesita suficiente para un postre y regalos hechos en casa."
+            "texto": "El líquido está listo para pesar e incorporar a masas o enfriar para montarlo. El polvo le permite preparar una tanda cuando lo necesite, algo práctico si hornea durante fines de semana distintos. Cuando sustituya una clara de huevo, mezcle {powder_white_g} g de polvo con {powder_white_water} ml de agua antes de usarlo.\n\nAnote qué recetas necesitan aquafaba y en qué formato la piden. Una receta de macarons puede indicar un peso de líquido frío, mientras que una receta de bebida puede indicar mililitros. Mantenga esas unidades separadas en su lista.\n\nAntes de añadir un formato a su cesta, <a href=\"/resources/reference/how-much-aquafaba-for-the-holidays/\">sume las cantidades de sus recetas navideñas</a>. Resulta especialmente útil si necesita suficiente para un postre y regalos hechos en casa."
           },
           {
             "h2": "¿Qué debe comprobar antes de pedir?",
-            "texto": "Indique en la consulta el formato, líquido o polvo, el tamaño del envase y la dirección de entrega. Con la respuesta le confirmamos cómo hacer su pedido.\n\nAmbos formatos se conservan durante al menos {unopened_months} meses sin abrir a temperatura ambiente. Si <a href=\"/resources/where-to-buy/buying-early-for-christmas/\">compra con antelación para Navidad</a>, revise la fecha del envase cuando llegue y manténgalo cerrado hasta que hornee por primera vez."
+            "texto": "Use la estimación de entrega del vendedor para su dirección y su cesta de compra. Compruebe si el anuncio corresponde a líquido o polvo y confirme el tamaño del formato mostrado al finalizar la compra.\n\nAmbos formatos se conservan durante al menos {unopened_months} meses sin abrir a temperatura ambiente. Si <a href=\"/resources/where-to-buy/buying-early-for-christmas/\">compra con antelación para Navidad</a>, revise la fecha del envase cuando llegue y manténgalo cerrado hasta que hornee por primera vez."
           },
           {
             "h2": "Decida qué usará entre días de repostería",
@@ -275,7 +275,7 @@
         "faq": [
           {
             "question": "¿Dónde puedo pedir VERY AQUAFABA en mi país?",
-            "answer": "Con una consulta desde el formulario de pedido: indique su país, el formato y la cantidad, y le respondemos en dos días hábiles."
+            "answer": "Empiece por la guía de compra de su país y consulte existencias, tamaño del formato y entrega con el vendedor."
           },
           {
             "question": "¿Puedo comprar aquafaba antes de decidir qué voy a hornear?",
@@ -1112,7 +1112,7 @@
           },
           {
             "h2": "Prepare su primera tanda",
-            "texto": "<p>Para su primera tanda, mida 150 g de aquafaba fría, equivalente a 5 claras de huevo, y 150 g de azúcar extrafino. Esta cantidad prepara unos 30 merengues pequeños. Puede hacerlo sin ninguno de los dos ácidos opcionales.</p>\n<ul><li>Monte la aquafaba a velocidad alta hasta obtener picos suaves.</li><li>Añada el azúcar 1 cucharada cada vez a velocidad media, dejando que cada incorporación se disuelva.</li><li>Monte hasta que la espuma esté brillante y alcance picos firmes.</li><li>Forme discos de 3 a 4 cm con una manga pastelera.</li><li>Hornee a 90 °C sin ventilador durante 1,5 a 2 horas, hasta que estén completamente secos.</li><li>Deje enfriar los merengues en la bandeja.</li></ul>\n<p>Cuando vaya a hornear, elija un formato para cocina doméstica antes de preparar el bol y el azúcar. El Tetrapak de 1 L sustituye 33 claras de huevo y la <a href=\"/resources/aquafaba-powder/200g-pouch/\">bolsa de 200 g</a> sustituye 100 claras de huevo. Ambos se piden con una consulta desde su país mediante el formulario de contacto, y le respondemos en dos días hábiles.</p>"
+            "texto": "<p>Para su primera tanda, mida 150 g de aquafaba fría, equivalente a 5 claras de huevo, y 150 g de azúcar extrafino. Esta cantidad prepara unos 30 merengues pequeños. Puede hacerlo sin ninguno de los dos ácidos opcionales.</p>\n<ul><li>Monte la aquafaba a velocidad alta hasta obtener picos suaves.</li><li>Añada el azúcar 1 cucharada cada vez a velocidad media, dejando que cada incorporación se disuelva.</li><li>Monte hasta que la espuma esté brillante y alcance picos firmes.</li><li>Forme discos de 3 a 4 cm con una manga pastelera.</li><li>Hornee a 90 °C sin ventilador durante 1,5 a 2 horas, hasta que estén completamente secos.</li><li>Deje enfriar los merengues en la bandeja.</li></ul>\n<p>Cuando vaya a hornear, elija un formato para cocina doméstica antes de preparar el bol y el azúcar. El Tetrapak de 1 L sustituye 33 claras de huevo y la <a href=\"/resources/aquafaba-powder/200g-pouch/\">bolsa de 200 g</a> sustituye 100 claras de huevo. En línea, <a href=\"https://www.amazon.com/dp/B0DH34RT6K?utm_source=veryaquafaba.com&utm_medium=referral&utm_campaign=application-guides\" rel=\"sponsored nofollow noopener\" target=\"_blank\" data-goal=\"amazon-click-us\">Amazon</a> ofrece ambos formatos en <a href=\"/resources/where-to-buy/united-states/\">Estados Unidos</a>, <a href=\"/resources/where-to-buy/germany/\">Alemania</a> y <a href=\"/resources/where-to-buy/austria/\">Austria</a>, <a href=\"https://instantchef.com/products/aquafaba-1l\" rel=\"sponsored nofollow noopener\" target=\"_blank\" data-goal=\"stockist-click-fr\">InstantChef</a> en <a href=\"/resources/where-to-buy/france/\">Francia</a>, <a href=\"https://www.siradis.ch/\" rel=\"sponsored nofollow noopener\" target=\"_blank\" data-goal=\"stockist-click-ch\">Siradis</a> en <a href=\"/resources/where-to-buy/switzerland/\">Suiza</a> y <a href=\"https://www.qualifirst.com/food/preserving_and_balancing_agents/vegan-egg-white-substitute-l-28440\" rel=\"sponsored nofollow noopener\" target=\"_blank\" data-goal=\"stockist-click-ca\">Qualifirst</a> en <a href=\"/resources/where-to-buy/canada/\">Canadá</a>. En cualquier otro lugar, envíe una consulta mediante el formulario de contacto.</p>"
           }
         ]
       },
@@ -1184,7 +1184,7 @@
           },
           {
             "h2": "Pese ambos ingredientes desde el principio",
-            "texto": "<p>Coloque el bol de la batidora sobre la báscula y pese primero la aquafaba fría. Ponga la báscula a cero y pese el azúcar extrafino en un bol aparte. Así mantiene visible el cálculo de pesos iguales y tiene preparada toda la cantidad de azúcar para añadirla poco a poco.</p>\n<p>Anote el tamaño de la tanda antes de empezar. Para la receta base, forme piezas de 3 a 4 cm con la manga pastelera y hornee a 90 °C sin ventilador durante 1,5 a 2 horas, hasta que estén completamente secas. Déjelas enfriar en la bandeja y después guárdelas en un recipiente hermético a temperatura ambiente. Una bolsa desecante puede ayudar si tiene una.</p>\n<p>Para su próxima tanda, decida cuántos merengues necesita y pese la misma cantidad de azúcar extrafino y aquafaba antes de montar. Elija el Tetrapak de 1 L, que sustituye 33 claras de huevo, o la <a href=\"/resources/aquafaba-powder/200g-pouch/\">bolsa de 200 g</a>, que sustituye 100 claras de huevo. Ambos se piden con una consulta desde su país mediante el formulario de contacto, y le respondemos en dos días hábiles.</p>"
+            "texto": "<p>Coloque el bol de la batidora sobre la báscula y pese primero la aquafaba fría. Ponga la báscula a cero y pese el azúcar extrafino en un bol aparte. Así mantiene visible el cálculo de pesos iguales y tiene preparada toda la cantidad de azúcar para añadirla poco a poco.</p>\n<p>Anote el tamaño de la tanda antes de empezar. Para la receta base, forme piezas de 3 a 4 cm con la manga pastelera y hornee a 90 °C sin ventilador durante 1,5 a 2 horas, hasta que estén completamente secas. Déjelas enfriar en la bandeja y después guárdelas en un recipiente hermético a temperatura ambiente. Una bolsa desecante puede ayudar si tiene una.</p>\n<p>Para su próxima tanda, decida cuántos merengues necesita y pese la misma cantidad de azúcar extrafino y aquafaba antes de montar. Elija el Tetrapak de 1 L, que sustituye 33 claras de huevo, o la <a href=\"/resources/aquafaba-powder/200g-pouch/\">bolsa de 200 g</a>, que sustituye 100 claras de huevo. Online, <a href=\"https://www.amazon.com/dp/B0DH34RT6K?utm_source=veryaquafaba.com&utm_medium=referral&utm_campaign=application-guides\" rel=\"sponsored nofollow noopener\" target=\"_blank\" data-goal=\"amazon-click-us\">Amazon</a> ofrece ambos formatos en <a href=\"/resources/where-to-buy/united-states/\">Estados Unidos</a>, <a href=\"/resources/where-to-buy/germany/\">Alemania</a> y <a href=\"/resources/where-to-buy/austria/\">Austria</a>, <a href=\"https://instantchef.com/products/aquafaba-1l\" rel=\"sponsored nofollow noopener\" target=\"_blank\" data-goal=\"stockist-click-fr\">InstantChef</a> en <a href=\"/resources/where-to-buy/france/\">Francia</a>, <a href=\"https://www.siradis.ch/\" rel=\"sponsored nofollow noopener\" target=\"_blank\" data-goal=\"stockist-click-ch\">Siradis</a> en <a href=\"/resources/where-to-buy/switzerland/\">Suiza</a> y <a href=\"https://www.qualifirst.com/food/preserving_and_balancing_agents/vegan-egg-white-substitute-l-28440\" rel=\"sponsored nofollow noopener\" target=\"_blank\" data-goal=\"stockist-click-ca\">Qualifirst</a> en <a href=\"/resources/where-to-buy/canada/\">Canadá</a>. En cualquier otro lugar, envíe una consulta mediante el formulario de contacto.</p>"
           }
         ]
       },
@@ -1582,7 +1582,7 @@
           },
           {
             "h2": "Póngalo en práctica en su próxima mousse",
-            "texto": "<p>Reparta la mousse cuando el chocolate esté integrado de forma uniforme y después enfríela a 4 °C durante al menos 2 horas. Las cantidades de la receta dan para unas 6 porciones. Mantenga cerrada la mousse restante en la nevera y úsela en un plazo de 3 días.</p>\n<p>Si la prepara con antelación, termine de integrar antes de repartir las porciones para no seguir trabajando la espuma. En su próxima tanda, use la misma comprobación de temperatura y de picos antes de cambiar el aromatizante o el tamaño de la porción. Ofrecemos una bolsa de polvo de 200 g, equivalente a 100 claras de huevo, y un Tetrapak de 1 L, equivalente a 33 claras de huevo, para preparar mousse en casa.</p>\n<p>Prepare un termómetro y una espátula antes de fundir el chocolate, después monte la espuma hasta que su pico se mantenga brillante y firme. Incorpore el chocolate enfriado solo hasta que esté integrado y después enfríe las porciones. Para su próxima mousse, pida la <a href=\"/resources/aquafaba-powder/200g-pouch/\">bolsa de 200 g</a> o el Tetrapak de 1 L con una consulta desde su país, mediante el formulario de contacto.</p>"
+            "texto": "<p>Reparta la mousse cuando el chocolate esté integrado de forma uniforme y después enfríela a 4 °C durante al menos 2 horas. Las cantidades de la receta dan para unas 6 porciones. Mantenga cerrada la mousse restante en la nevera y úsela en un plazo de 3 días.</p>\n<p>Si la prepara con antelación, termine de integrar antes de repartir las porciones para no seguir trabajando la espuma. En su próxima tanda, use la misma comprobación de temperatura y de picos antes de cambiar el aromatizante o el tamaño de la porción. Ofrecemos una bolsa de polvo de 200 g, equivalente a 100 claras de huevo, y un Tetrapak de 1 L, equivalente a 33 claras de huevo, para preparar mousse en casa.</p>\n<p>Prepare un termómetro y una espátula antes de fundir el chocolate, después monte la espuma hasta que su pico se mantenga brillante y firme. Incorpore el chocolate enfriado solo hasta que esté integrado y después enfríe las porciones. Para su próxima mousse, pida por internet la <a href=\"/resources/aquafaba-powder/200g-pouch/\">bolsa de 200 g</a> o el Tetrapak de 1 L en <a href=\"https://www.amazon.com/dp/B0DH34RT6K?utm_source=veryaquafaba.com&utm_medium=referral&utm_campaign=application-guides\" rel=\"sponsored nofollow noopener\" target=\"_blank\" data-goal=\"amazon-click-us\">Amazon</a> en <a href=\"/resources/where-to-buy/united-states/\">Estados Unidos</a>, <a href=\"/resources/where-to-buy/germany/\">Alemania</a> y <a href=\"/resources/where-to-buy/austria/\">Austria</a>, en <a href=\"https://instantchef.com/products/aquafaba-1l\" rel=\"sponsored nofollow noopener\" target=\"_blank\" data-goal=\"stockist-click-fr\">InstantChef</a> en <a href=\"/resources/where-to-buy/france/\">Francia</a>, en <a href=\"https://www.siradis.ch/\" rel=\"sponsored nofollow noopener\" target=\"_blank\" data-goal=\"stockist-click-ch\">Siradis</a> en <a href=\"/resources/where-to-buy/switzerland/\">Suiza</a> o en <a href=\"https://www.qualifirst.com/food/preserving_and_balancing_agents/vegan-egg-white-substitute-l-28440\" rel=\"sponsored nofollow noopener\" target=\"_blank\" data-goal=\"stockist-click-ca\">Qualifirst</a> en <a href=\"/resources/where-to-buy/canada/\">Canadá</a>.</p>"
           }
         ]
       },
@@ -2217,7 +2217,7 @@
           },
           {
             "h2": "Sírvala el mismo día",
-            "texto": "<p>Planifique servir la tarta de limón con merengue el día que la prepare. La base se vuelve acuosa durante la noche, por lo que esta cobertura es adecuada para un postre del mismo día, no para una tarta que prepare para el día siguiente. Organice el merengue en torno a la comida o reunión en la que quiera cortar la tarta. Móntelo, extiéndalo hasta los bordes, fíjelo y dórelo durante la fase final del horneado. Ponga la tarta terminada en la mesa ese día, mientras la base conserva la textura para la que la preparó.</p>\n<p>Elija el formato antes de preparar el relleno. El Tetrapak de 1 L contiene el equivalente a 33 claras de huevo, mientras que la bolsa de 200 g contiene el equivalente a 100 claras de huevo. Pida la cantidad que se adapte a la frecuencia con la que hornea. <a href=\"#contact\" data-cta-open=\"contact\" data-cta=\"contact-open\">Envíenos una consulta</a> desde su país mediante el formulario de contacto, y le respondemos en dos días hábiles.</p>"
+            "texto": "<p>Planifique servir la tarta de limón con merengue el día que la prepare. La base se vuelve acuosa durante la noche, por lo que esta cobertura es adecuada para un postre del mismo día, no para una tarta que prepare para el día siguiente. Organice el merengue en torno a la comida o reunión en la que quiera cortar la tarta. Móntelo, extiéndalo hasta los bordes, fíjelo y dórelo durante la fase final del horneado. Ponga la tarta terminada en la mesa ese día, mientras la base conserva la textura para la que la preparó.</p>\n<p>Elija el formato antes de preparar el relleno. El Tetrapak de 1 L contiene el equivalente a 33 claras de huevo, mientras que la bolsa de 200 g contiene el equivalente a 100 claras de huevo. Pida la cantidad que se adapte a la frecuencia con la que hornea. <a href=\"https://www.amazon.com/dp/B0DH34RT6K?utm_source=veryaquafaba.com&utm_medium=referral&utm_campaign=application-guides\" rel=\"sponsored nofollow noopener\" target=\"_blank\" data-goal=\"amazon-click-us\">Amazon</a> ofrece ambos formatos en <a href=\"/resources/where-to-buy/united-states/\">Estados Unidos</a>, <a href=\"/resources/where-to-buy/germany/\">Alemania</a> y <a href=\"/resources/where-to-buy/austria/\">Austria</a>, <a href=\"https://instantchef.com/products/aquafaba-1l\" rel=\"sponsored nofollow noopener\" target=\"_blank\" data-goal=\"stockist-click-fr\">InstantChef</a> en <a href=\"/resources/where-to-buy/france/\">Francia</a>, <a href=\"https://www.siradis.ch/\" rel=\"sponsored nofollow noopener\" target=\"_blank\" data-goal=\"stockist-click-ch\">Siradis</a> en <a href=\"/resources/where-to-buy/switzerland/\">Suiza</a> y <a href=\"https://www.qualifirst.com/food/preserving_and_balancing_agents/vegan-egg-white-substitute-l-28440\" rel=\"sponsored nofollow noopener\" target=\"_blank\" data-goal=\"stockist-click-ca\">Qualifirst</a> en <a href=\"/resources/where-to-buy/canada/\">Canadá</a>. Si está en otro lugar, <a href=\"#contact\" data-cta-open=\"contact\" data-cta=\"contact-open\">envíenos una consulta</a> mediante el formulario de contacto para preguntar dónde comprar.</p>"
           }
         ]
       },
@@ -2345,7 +2345,7 @@
         "title": "¿Se puede comprar aquafaba en el supermercado?",
         "description": "Descubra qué buscar en el supermercado, cuándo sirven los garbanzos en conserva y dónde encontrar VERY AQUAFABA listo para usar.",
         "h1": "¿Se puede comprar aquafaba en el supermercado?",
-        "texto": "VERY AQUAFABA se pide con una consulta: <a href=\"/resources/where-to-buy/\">indíquenos su país</a> y le respondemos con cómo hacer su pedido. Si necesita aquafaba del supermercado hoy y su receta lo permite, compre una lata de garbanzos sin sal ni aromatizantes y use el líquido escurrido.\n\nSi va a hornear hoy, compruebe cuánto necesita la receta antes de comprar los garbanzos. Pese el líquido una vez escurrido, porque la cantidad varía de una lata a otra."
+        "texto": "VERY AQUAFABA se vende online. Consulte <a href=\"/resources/where-to-buy/\">el directorio de compra por país</a> para ver cómo hacer su pedido en su país. Si necesita aquafaba del supermercado hoy y su receta lo permite, compre una lata de garbanzos sin sal ni aromatizantes y use el líquido escurrido.\n\nSi va a hornear hoy, compruebe cuánto necesita la receta antes de comprar los garbanzos. Pese el líquido una vez escurrido, porque la cantidad varía de una lata a otra."
       },
       "content": {
         "secciones": [
@@ -2355,7 +2355,7 @@
           },
           {
             "h2": "¿En qué pasillo está la aquafaba?",
-            "texto": "VERY AQUAFABA lista para usar no está en ningún pasillo: se pide online. El {liquid_pack} contiene líquido para {pack_whites_liquid} claras de huevo, y el {powder_pack} rinde {pack_whites_powder} una vez reconstituida con agua. <a href=\"/buy-aquafaba/#contact\">Envíenos una consulta</a> desde su país, y le indicaremos cómo hacer su pedido.\n\nEn el supermercado, la aquafaba que puede llevarse hoy está en una lata de garbanzos, en el estante de las demás legumbres en conserva. El líquido que escurre también es aquafaba. Elija una lata sin sal ni aromatizantes añadidos."
+            "texto": "VERY AQUAFABA lista para usar no está en ningún pasillo: se pide online. El {liquid_pack} contiene líquido para {pack_whites_liquid} claras de huevo, y el {powder_pack} rinde {pack_whites_powder} una vez reconstituida con agua. En Estados Unidos está en Amazon y en Canadá en Qualifirst. En cualquier otro lugar, <a href=\"/buy-aquafaba/#contact\">envíenos una consulta</a> y le indicaremos cómo hacer su pedido.\n\nEn el supermercado, la aquafaba que puede llevarse hoy está en una lata de garbanzos, en el estante de las demás legumbres en conserva. El líquido que escurre también es aquafaba. Elija una lata sin sal ni aromatizantes añadidos."
           },
           {
             "h2": "¿Puede usar el líquido de una lata en su lugar?",
@@ -2363,7 +2363,7 @@
           },
           {
             "h2": "¿Dónde puede buscar aquafaba lista para usar?",
-            "texto": "<a href=\"/resources/where-to-buy/\">Envíenos una consulta</a> desde su país con el formato y el tamaño del envase, y le respondemos en dos días hábiles. <a href=\"/resources/where-to-buy/ordering-aquafaba-online/\">Compare la aquafaba líquida y la aquafaba en polvo antes de pedir</a> y compruebe dónde guardar el envase cuando llegue."
+            "texto": "Empiece por <a href=\"/resources/where-to-buy/\">el directorio de compra de VERY AQUAFABA</a>. Incluye opciones de pedido por país. Si elige un producto online, compruebe el tamaño del envase y el plazo de entrega para su dirección. <a href=\"/resources/where-to-buy/ordering-aquafaba-online/\">Compare la aquafaba líquida y la aquafaba en polvo antes de pedir</a> y compruebe dónde guardar el envase cuando llegue."
           },
           {
             "h2": "Si la receta es para esta noche, empiece por lo que puede conseguir",
@@ -2371,7 +2371,7 @@
           },
           {
             "h2": "Si puede esperar, consulte cómo hacer el pedido",
-            "texto": "Si es su primera receta, anote cuánta aquafaba preparada necesita realmente. Esto le ayudará a elegir entre un envase de líquido que puede abrir y verter, y polvo que mezclará para una elaboración. Indique en la consulta el día en que piensa cocinar."
+            "texto": "Si es su primera receta, anote cuánta aquafaba preparada necesita realmente. Esto le ayudará a elegir entre un envase de líquido que puede abrir y verter, y polvo que mezclará para una elaboración. Consulte el plazo de entrega del vendedor antes de decidir qué día cocinar."
           },
           {
             "h2": "Elija una lata según la cantidad que necesita",
@@ -2383,7 +2383,7 @@
         "faq": [
           {
             "question": "¿Puedo comprar VERY AQUAFABA en mi supermercado?",
-            "answer": "No: VERY AQUAFABA se pide con una consulta desde su país. Si necesita una opción de supermercado hoy, compruebe si su receta puede usar el líquido escurrido de garbanzos en conserva."
+            "answer": "VERY AQUAFABA se vende online a través de los comercios indicados para cada país. Si necesita una opción de supermercado hoy, compruebe si su receta puede usar el líquido escurrido de garbanzos en conserva."
           },
           {
             "question": "¿En qué pasillo encuentro la aquafaba?",
@@ -2545,7 +2545,7 @@
           },
           {
             "h2": "¿Cómo se conserva el resto de la bolsa?",
-            "texto": "Conserve el polvo abierto seco y cerrado hasta la fecha de consumo preferente indicada en la bolsa. Prepare solo la cantidad que pida la receta. Si duda entre una bolsa y la aquafaba líquida, consulte la <a href=\"/resources/where-to-buy/ordering-aquafaba-online/\">guía para pedir aquafaba</a>."
+            "texto": "Conserve el polvo abierto seco y cerrado hasta la fecha de consumo preferente indicada en la bolsa. Prepare solo la cantidad que pida la receta. Si duda entre una bolsa y la aquafaba líquida, consulte las opciones en la <a href=\"/resources/where-to-buy/ordering-aquafaba-online/\">guía de compra online</a>."
           },
           {
             "h2": "Mantenga separados el polvo, el agua y el peso reconstituido",
@@ -2981,16 +2981,16 @@
     "audience": "consumer",
     "data": {
       "intro": {
-        "title": "Pedir aquafaba: qué indicar en su consulta",
-        "description": "Qué indicar en su consulta para pedir VERY AQUAFABA, líquida o en polvo, y qué hacer cuando el envase llega a su cocina.",
-        "h1": "Pedir aquafaba: qué indicar en la consulta y cómo conservarla",
-        "texto": "VERY AQUAFABA se pide con una consulta: indique si la quiere líquida o en polvo, el tamaño del envase y su país, y le respondemos en dos días hábiles. La aquafaba líquida y en polvo sin abrir se conserva al menos {unopened_months} meses a temperatura ambiente. Guarde la aquafaba líquida abierta en la nevera entre {opened_temp} °C y úsela en un plazo de {opened_days} días."
+        "title": "Pedir aquafaba online: qué debe revisar",
+        "description": "Revise el formato, el tamaño del envase y la entrega antes de pedir VERY AQUAFABA. Sepa qué hacer al recibir aquafaba líquida o en polvo.",
+        "h1": "Pedir aquafaba online: qué llega y cómo conservarla",
+        "texto": "Antes de pedir VERY AQUAFABA online, revise si el anuncio corresponde a aquafaba líquida o en polvo, el tamaño del envase y la previsión de entrega del vendedor para su dirección. La aquafaba líquida y en polvo sin abrir se conserva al menos {unopened_months} meses a temperatura ambiente. Guarde la aquafaba líquida abierta en la nevera entre {opened_temp} °C y úsela en un plazo de {opened_days} días."
       },
       "content": {
         "secciones": [
           {
-            "h2": "¿Qué indicar en la consulta?",
-            "texto": "Envíe la consulta desde el <a href=\"/resources/where-to-buy/\">formulario de pedido</a> con el formato y el tamaño del envase que quiere. La aquafaba líquida está lista para medir y la aquafaba en polvo necesita agua primero, así que elija según cómo va a cocinar.\n\nSi necesita aquafaba hoy, <a href=\"/resources/where-to-buy/supermarket/\">compruebe si puede usar el líquido escurrido de los garbanzos</a>.\n\nSi todavía tiene un envase en casa, revise su formato y fecha antes de hacer el pedido. Puede que ya tenga suficiente para la primera receta."
+            "h2": "¿Qué debe revisar en el anuncio?",
+            "texto": "Empiece por <a href=\"/resources/where-to-buy/\">la guía de compra para su país</a> y abra el anuncio de la tienda. Revise la imagen y los detalles del producto para comprobar el formato y el tamaño del envase. La aquafaba líquida está lista para medir y la aquafaba en polvo necesita agua primero.\n\nSi necesita aquafaba hoy, <a href=\"/resources/where-to-buy/supermarket/\">compruebe si puede usar el líquido escurrido de los garbanzos</a>.\n\nSi todavía tiene un envase en casa, revise su formato y fecha antes de hacer el pedido. Puede que ya tenga suficiente para la primera receta."
           },
           {
             "h2": "¿Qué debe hacer cuando llegue?",
@@ -3001,12 +3001,12 @@
             "texto": "Si solo tiene prevista una receta esta semana, una bolsa le permite reconstituir únicamente la cantidad que necesita. Un Tetrapak de aquafaba líquida resulta práctico si ya tiene varios usos previstos con poca diferencia de tiempo.\n\nUse la <a href=\"/resources/aquafaba-powder/egg-replacer-powder/\">guía de preparación de la aquafaba en polvo</a> para mezclarla, o la <a href=\"/aquafaba-recipes/how-to-store-and-freeze-aquafaba/\">guía de conservación de la aquafaba</a> si le va a sobrar aquafaba líquida."
           },
           {
-            "h2": "Ajuste el envase a la receta antes de pedir",
-            "texto": "Lea primero la receta que piensa preparar. Para una receta con aquafaba líquida, revise la cantidad que necesita y qué hará con el resto del Tetrapak.\n\nIndique en la consulta cuántos envases necesita, uno solo o más de uno, según las recetas que piensa preparar."
+            "h2": "Ajuste el envase a la receta antes de pagar",
+            "texto": "Lea primero la receta que piensa preparar. Para una receta con aquafaba líquida, revise la cantidad que necesita y qué hará con el resto del Tetrapak.\n\nBusque el nombre del producto en el anuncio y lea la descripción completa. Compruebe si incluye un solo envase o más de uno. Esto resulta especialmente útil si compara distintos vendedores o anuncios con imágenes similares."
           },
           {
             "h2": "Planifique cuándo debe llegar el pedido",
-            "texto": "Tome como punto de partida la fecha en la que va a cocinar. Si se trata de un postre que debe cuajar o prepararse con antelación, revise cuándo necesita empezar realmente. Indique esa fecha en la consulta, junto con su dirección de entrega, y con la respuesta le indicamos cómo hacer su pedido."
+            "texto": "Tome como punto de partida la fecha en la que va a cocinar. Si se trata de un postre que debe cuajar o prepararse con antelación, revise cuándo necesita empezar realmente. Elija la opción de entrega del vendedor después de indicar su dirección. Use su previsión para comprobar que el envase llega antes de esa fecha."
           },
           {
             "h2": "¿Cuándo debe poner el envase en la encimera?",
@@ -3021,8 +3021,8 @@
             "answer": "VERY AQUAFABA sin abrir se puede conservar a temperatura ambiente. Revise las instrucciones del envase cuando llegue."
           },
           {
-            "question": "¿Dónde consulto la entrega a mi dirección?",
-            "answer": "En la misma consulta: indique su dirección y la fecha en la que va a cocinar, y le respondemos en dos días hábiles."
+            "question": "¿Dónde puedo consultar la entrega a mi dirección?",
+            "answer": "Use la cesta o el proceso de compra de la tienda para consultar su zona de entrega y la previsión."
           },
           {
             "question": "¿Puedo comprarla antes de necesitarla?",
@@ -3033,7 +3033,7 @@
             "answer": "Mantenga la aquafaba en polvo abierta seca y cerrada hasta la fecha de consumo preferente indicada en la bolsa."
           },
           {
-            "question": "¿Cómo elijo entre dos tamaños de envase?",
+            "question": "¿Cómo comparo dos anuncios con distintos tamaños de envase?",
             "answer": "Revise la cantidad y el formato, después compare lo que requieren las recetas que piensa preparar y cuándo usaría el envase abierto."
           }
         ],
@@ -3856,7 +3856,7 @@
           },
           {
             "h2": "¿Qué conviene comprobar antes de pedir?",
-            "texto": "Pida el formato con una <a href=\"/resources/where-to-buy/\">consulta desde su país</a>, y le respondemos en dos días hábiles. Anote el número de bandejas y los pesos para comparar el envase con lo que realmente necesita. Deje tiempo para enfriar el líquido antes de montarlo y tenga listo un recipiente hermético para los merengues ya fríos."
+            "texto": "Abra la <a href=\"/resources/where-to-buy/\">guía de compra de su país</a> y compruebe qué formato ofrece el vendedor. Anote el número de bandejas y los pesos para comparar el envase con lo que realmente necesita. Deje tiempo para enfriar el líquido antes de montarlo y tenga listo un recipiente hermético para los merengues ya fríos."
           },
           {
             "h2": "Tenga en cuenta la cercanía entre los días de horneado",
@@ -4010,7 +4010,7 @@
           },
           {
             "h2": "Qué comprobar en la ficha del producto",
-            "texto": "Elija el tamaño del envase según el número de tandas que quiere preparar. Si compra aquafaba líquida y no va a usar el resto en los {opened_days} días posteriores a la apertura, <a href=\"/aquafaba-recipes/how-to-store-and-freeze-aquafaba/\">consulte el método de congelación y descongelación</a> antes de decidir qué hacer con ella."
+            "texto": "Compruebe qué tamaño ofrece el vendedor. Compárelo con el número de tandas que quiere preparar. Si compra aquafaba líquida y no va a usar el resto en los {opened_days} días posteriores a la apertura, <a href=\"/aquafaba-recipes/how-to-store-and-freeze-aquafaba/\">consulte el método de congelación y descongelación</a> antes de decidir qué hacer con ella."
           }
         ]
       },
@@ -4079,7 +4079,7 @@
           },
           {
             "h2": "¿Dónde puede consultar los formatos que puede pedir?",
-            "texto": "<a href=\"/resources/where-to-buy/\">Pida VERY AQUAFABA con una consulta desde su país</a>. Si quiere dar un segundo uso a la aquafaba, empiece por las <a href=\"/resources/reference/easy-aquafaba-recipes/\">recetas fáciles con aquafaba</a> que puede preparar con el equipamiento que ya tiene."
+            "texto": "Consulte <a href=\"/resources/where-to-buy/\">las opciones de compra en su país</a> y confirme lo que ofrece el vendedor. Si quiere dar un segundo uso a la aquafaba, empiece por las <a href=\"/resources/reference/easy-aquafaba-recipes/\">recetas fáciles con aquafaba</a> que puede preparar con el equipamiento que ya tiene."
           },
           {
             "h2": "Use la receta para entender el tamaño del formato",
@@ -7165,7 +7165,7 @@
         "secciones": [
           {
             "h2": "¿Cómo funciona el suministro entre países?",
-            "texto": "<p>Una solicitud de grupo no significa que los productos sigan una única ruta internacional. Utilizamos el distribuidor que cubre cada país, por lo que la distribución país por país forma parte de la consulta desde el principio.</p>\n<p>Envíe los datos de cada local, con su país, en la misma consulta, también si para uno de ellos solo necesita un <a href=\"/resources/liquid-aquafaba/1l-tetrapak/\">Tetrapak de 1 L</a> o una <a href=\"/resources/aquafaba-powder/200g-pouch/\">bolsa de 200 g</a>. Le respondemos en dos días hábiles con la forma de suministro de cada país.</p>"
+            "texto": "<p>Una solicitud de grupo no significa que los productos sigan una única ruta internacional. Utilizamos el distribuidor que cubre cada país, por lo que la distribución país por país forma parte de la consulta desde el principio.</p>\n<p>Para locales en <a href=\"/resources/where-to-buy/united-states/\">Estados Unidos</a>, <a href=\"/resources/where-to-buy/germany/\">Alemania</a> y <a href=\"/resources/where-to-buy/austria/\">Austria</a>, <a href=\"https://www.amazon.com/dp/B0DH34RT6K?utm_source=veryaquafaba.com&utm_medium=referral&utm_campaign=application-guides\" rel=\"sponsored nofollow noopener\" target=\"_blank\" data-goal=\"amazon-click-us\">Amazon</a> dispone del <a href=\"/resources/liquid-aquafaba/1l-tetrapak/\">Tetrapak de 1 L</a> y la <a href=\"/resources/aquafaba-powder/200g-pouch/\">bolsa de 200 g</a>. <a href=\"https://instantchef.com/products/aquafaba-1l\" rel=\"sponsored nofollow noopener\" target=\"_blank\" data-goal=\"stockist-click-fr\">InstantChef</a> hace lo mismo en <a href=\"/resources/where-to-buy/france/\">Francia</a>, <a href=\"https://www.siradis.ch/\" rel=\"sponsored nofollow noopener\" target=\"_blank\" data-goal=\"stockist-click-ch\">Siradis</a> en <a href=\"/resources/where-to-buy/switzerland/\">Suiza</a> y <a href=\"https://www.qualifirst.com/food/preserving_and_balancing_agents/vegan-egg-white-substitute-l-28440\" rel=\"sponsored nofollow noopener\" target=\"_blank\" data-goal=\"stockist-click-ca\">Qualifirst</a> en <a href=\"/resources/where-to-buy/canada/\">Canadá</a>. Para otros países, envíe los datos del local mediante el formulario de contacto. Esto mantiene separada una referencia de tienda online de un plan de suministro para grupos cuando sus locales tienen necesidades operativas diferentes.</p>"
           },
           {
             "h2": "¿Qué incluye en una consulta de grupo?",
@@ -7201,7 +7201,7 @@
           },
           {
             "question": "¿Dónde puedo comprar aquafaba de 1 L o 200 g para uno de mis locales?",
-            "answer": "En la misma consulta de grupo: indique el país del local y el formato, y le respondemos en dos días hábiles con el distribuidor que cubre ese país."
+            "answer": "Amazon dispone del Tetrapak de 1 L y la bolsa de 200 g en Estados Unidos, Alemania y Austria. InstantChef atiende Francia, Siradis atiende Suiza y Qualifirst atiende Canadá, mientras que los locales de otros lugares pueden enviar una consulta."
           }
         ],
         "anchors": [
@@ -8113,7 +8113,7 @@
         "title": "¿Se puede comprar aquafaba sola?",
         "description": "¿Puede comprar aquafaba sola? Compare los formatos líquido y en polvo, las opciones por país y su conservación tras abrirla para bar, cocina y repostería.",
         "h1": "¿Se puede comprar aquafaba sola?",
-        "texto": "<p>Sí. Vendemos VERY AQUAFABA líquida o en polvo, para que pueda comprar la aquafaba sin tener que cocinar ni escurrir garbanzos.</p>\n<p>Escurrir una lata para un servicio deja un bol de garbanzos que luego debe usar. La aquafaba lista para usar le permite elegir la cantidad y el formato que mejor se adaptan al trabajo que tiene delante, tanto si prepara sours en coctelera, usa manga pastelera para hacer <a href=\"/aquafaba-recipes/meringues/\">merengue</a>, mezcla <a href=\"/aquafaba-recipes/chocolate-mousse/\">mousse</a> o prepara tandas de repostería. Es agua de cocción de garbanzos, filtrada, refinada y estandarizada para ofrecer el mismo resultado de un lote a otro. <strong>Un <a href=\"/resources/liquid-aquafaba/1l-tetrapak/\">Tetrapak de 1 L</a> sustituye 33 claras de huevo.</strong> Elija la líquida si quiere un formato listo para verter. Elija la versión en polvo si le conviene almacenarla en seco y preparar su propia cantidad. Los formatos pequeños y los grandes se piden con una consulta desde su país.</p>"
+        "texto": "<p>Sí. Vendemos VERY AQUAFABA líquida o en polvo, para que pueda comprar la aquafaba sin tener que cocinar ni escurrir garbanzos.</p>\n<p>Escurrir una lata para un servicio deja un bol de garbanzos que luego debe usar. La aquafaba lista para usar le permite elegir la cantidad y el formato que mejor se adaptan al trabajo que tiene delante, tanto si prepara sours en coctelera, usa manga pastelera para hacer <a href=\"/aquafaba-recipes/meringues/\">merengue</a>, mezcla <a href=\"/aquafaba-recipes/chocolate-mousse/\">mousse</a> o prepara tandas de repostería. Es agua de cocción de garbanzos, filtrada, refinada y estandarizada para ofrecer el mismo resultado de un lote a otro. <strong>Un <a href=\"/resources/liquid-aquafaba/1l-tetrapak/\">Tetrapak de 1 L</a> sustituye 33 claras de huevo.</strong> Elija la líquida si quiere un formato listo para verter. Elija la versión en polvo si le conviene almacenarla en seco y preparar su propia cantidad. Puede comprar formatos pequeños en tiendas online seleccionadas y consultarnos sobre formatos más grandes o disponibilidad en otros países.</p>"
       },
       "content": {
         "secciones": [
@@ -8127,7 +8127,7 @@
           },
           {
             "h2": "¿Dónde puede comprarla en su país?",
-            "texto": "<p><a href=\"#contact\" data-cta-open=\"contact\" data-cta=\"contact-open\">Envíenos una consulta</a> mediante el formulario de contacto. Trabajamos en todos los países a través de distribuidores y respondemos en un plazo de dos días laborables. Los formatos grandes se presupuestan para su proyecto con la ficha técnica, el pedido mínimo y el plazo de entrega. Esto se aplica al bag-in-box de 10 L, el IBC de 1 T y la bolsa de polvo de 3 kg.</p>"
+            "texto": "<p>Las opciones de venta dependen de su país. <a href=\"https://www.amazon.com/dp/B0DH34RT6K?utm_source=veryaquafaba.com&utm_medium=referral&utm_campaign=application-guides\" rel=\"sponsored nofollow noopener\" target=\"_blank\" data-goal=\"amazon-click-us\">Amazon</a> ofrece el Tetrapak de 1 L y la bolsa de 200 g en <a href=\"/resources/where-to-buy/united-states/\">Estados Unidos</a>, <a href=\"/resources/where-to-buy/germany/\">Alemania</a> y <a href=\"/resources/where-to-buy/austria/\">Austria</a>. <a href=\"https://instantchef.com/products/aquafaba-1l\" rel=\"sponsored nofollow noopener\" target=\"_blank\" data-goal=\"stockist-click-fr\">InstantChef</a> ofrece estos formatos en <a href=\"/resources/where-to-buy/france/\">Francia</a>, <a href=\"https://www.siradis.ch/\" rel=\"sponsored nofollow noopener\" target=\"_blank\" data-goal=\"stockist-click-ch\">Siradis</a> en <a href=\"/resources/where-to-buy/switzerland/\">Suiza</a>, y <a href=\"https://www.qualifirst.com/food/preserving_and_balancing_agents/vegan-egg-white-substitute-l-28440\" rel=\"sponsored nofollow noopener\" target=\"_blank\" data-goal=\"stockist-click-ca\">Qualifirst</a> en <a href=\"/resources/where-to-buy/canada/\">Canadá</a>.</p>\n<p>Si trabaja en otro lugar, <a href=\"#contact\" data-cta-open=\"contact\" data-cta=\"contact-open\">envíenos una consulta</a> mediante el formulario de contacto. Trabajamos en todos los países a través de distribuidores y respondemos en un plazo de dos días laborables. Los formatos grandes se presupuestan para su proyecto con la ficha técnica, el pedido mínimo y el plazo de entrega. Esto se aplica al bag-in-box de 10 L, el IBC de 1 T y la bolsa de polvo de 3 kg.</p>"
           },
           {
             "h2": "¿Cuánto tiempo se conserva?",
@@ -8146,12 +8146,12 @@
             "answer": "El Tetrapak de 1 L sustituye 33 claras de huevo, mientras que la bolsa de 200 g sustituye 100 claras de huevo. El líquido está listo para verter, mientras que el polvo se mezcla con agua antes de usarlo."
           },
           {
-            "question": "¿Puedo pedir aquafaba sola por internet?",
-            "answer": "Sí, con una consulta desde el formulario de contacto. Indique su país, el formato y la cantidad que necesita."
+            "question": "¿Puedo comprar aquafaba online en Estados Unidos?",
+            "answer": "Sí. Amazon ofrece el Tetrapak de 1 L y la bolsa de 200 g en Estados Unidos. Los mismos formatos también están disponibles a través de Amazon en Alemania y Austria."
           },
           {
-            "question": "¿Desde qué países puedo pedirla?",
-            "answer": "Desde cualquier país: trabajamos en todos a través de distribuidores. Envíenos una consulta mediante el formulario de contacto y le respondemos en un plazo de dos días laborables."
+            "question": "Estoy fuera de los países indicados, ¿cómo puedo pedir aquafaba?",
+            "answer": "Envíenos una consulta mediante el formulario de contacto. Trabajamos en todos los países a través de distribuidores y respondemos en un plazo de dos días laborables."
           },
           {
             "question": "¿Cuánto tiempo puedo conservar la aquafaba líquida abierta?",

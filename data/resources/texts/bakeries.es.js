@@ -32,7 +32,7 @@ export default {
       {
         "id": "buy",
         "title": "¿Dónde puede comprar el Tetrapak de 1 L?",
-        "html": "<p>El {liquid_1l_label} se pide con una <a href=\"{where_to_buy_href}\">consulta de compra</a>: indique su país y lo que prepara, y le respondemos en dos días hábiles.</p>"
+        "html": "<p>Puede comprar el {liquid_1l_label} en Amazon en Estados Unidos, Alemania y Austria, en InstantChef en Francia y en Qualifirst en Canadá. Para otros países, <a href=\"{where_to_buy_href}\">envíe una consulta de compra</a> con su ubicación y lo que prepara.</p>"
       }
     ],
     "faq": [
@@ -58,7 +58,7 @@ export default {
       },
       {
         "q": "¿Dónde puedo comprar el Tetrapak de 1 L?",
-        "a": "Con una consulta desde su país. Cuéntenos lo que prepara y le respondemos en dos días hábiles."
+        "a": "Amazon lo vende en Estados Unidos, Alemania y Austria, InstantChef en Francia y Qualifirst en Canadá. Para otros países, envíe una consulta con su país y lo que prepara."
       }
     ],
     "links": [
@@ -658,7 +658,7 @@ export default {
       {
         "id": "buy",
         "title": "¿Dónde puede comprar el envase?",
-        "html": "<p>El {liquid_1l_label} y la bolsa de {medium_pouch_g} g se piden con una consulta desde su país. El {liquid_10l_label}, el {liquid_1t_label} y la bolsa de {large_pouch_kg} kg se preparan con presupuesto para su proyecto. <a href=\"{where_to_buy_href}\">Envíe su consulta</a> cuando sepa qué formato quiere probar, y le respondemos en dos días hábiles.</p>"
+        "html": "<p>El {liquid_1l_label} y la bolsa de {medium_pouch_g} g se venden online a través de Amazon en Estados Unidos, Alemania y Austria, InstantChef en Francia, Siradis en Suiza y Qualifirst en Canadá. El {liquid_10l_label}, el {liquid_1t_label} y la bolsa de {large_pouch_kg} kg se preparan con presupuesto para su proyecto. <a href=\"{where_to_buy_href}\">Consulte la vía de compra para su país</a> cuando sepa qué formato quiere probar.</p>"
       }
     ],
     "faq": [
@@ -1005,7 +1005,7 @@ export default {
       {
         "id": "enquiry",
         "title": "¿Qué debe enviar en una consulta mayorista?",
-        "html": "<p>Envíe su país, lo que elabora, el formato que está considerando, su volumen mensual estimado y cualquier duda sobre manipulación o dosificación de su proceso de producción, mediante la opción para empresas de la ventana de compra que aparece a continuación. Respondemos con el presupuesto, la ficha técnica, el pedido mínimo y el plazo de entrega para su mercado.</p>\n<p>Para las pruebas iniciales, el {liquid_1l_label} y la bolsa de {medium_pouch_g} g se piden con la misma consulta: <a href=\"{where_to_buy_href}\">envíela desde su país</a> y le respondemos en dos días hábiles.</p>"
+        "html": "<p>Envíe su país, lo que elabora, el formato que está considerando, su volumen mensual estimado y cualquier duda sobre manipulación o dosificación de su proceso de producción, mediante la opción para empresas de la ventana de compra que aparece a continuación. Respondemos con el presupuesto, la ficha técnica, el pedido mínimo y el plazo de entrega para su mercado.</p>\n<p>Para las pruebas iniciales, el {liquid_1l_label} y la bolsa de {medium_pouch_g} g se venden online en Amazon en Estados Unidos, Alemania y Austria, InstantChef en Francia, Siradis en Suiza y Qualifirst en Canadá. <a href=\"{where_to_buy_href}\">Consulte la opción para su país</a>.</p>"
       }
     ],
     "faq": [
@@ -1684,7 +1684,7 @@ export default {
     "crumb": "Aquafaba líquida",
     "eyebrow": "Aquafaba líquida y formatos",
     "description": "Cómo usar aquafaba líquida en merengues, bizcochos y elaboraciones sin huevo, qué cantidad sustituye al huevo, qué formato elegir y dónde comprarla.",
-    "lead": "Tiene merengue el lunes, mousse el martes y un pastel sin huevo más adelante en la semana. Si el mismo envase abierto puede cubrir las tres elaboraciones sin quedarse parado, la aquafaba líquida encaja de forma natural en ese ritmo de producción. VERY AQUAFABA está lista para pesar directamente del envase: {white_liquid} g por una clara, o {egg_liquid} g por un huevo entero cuando necesita unión y humedad. Una vez abierta, consérvela entre {opened_temp} °C y úsela en un plazo de {opened_days} días. Ese plazo determina si la aquafaba líquida encaja en su producción habitual. El formato {liquid_1l_label} se pide con una consulta desde su país, y los formatos más grandes se presupuestan para su proyecto.",
+    "lead": "Tiene merengue el lunes, mousse el martes y un pastel sin huevo más adelante en la semana. Si el mismo envase abierto puede cubrir las tres elaboraciones sin quedarse parado, la aquafaba líquida encaja de forma natural en ese ritmo de producción. VERY AQUAFABA está lista para pesar directamente del envase: {white_liquid} g por una clara, o {egg_liquid} g por un huevo entero cuando necesita unión y humedad. Una vez abierta, consérvela entre {opened_temp} °C y úsela en un plazo de {opened_days} días. Ese plazo determina si la aquafaba líquida encaja en su producción habitual. Online, el formato {liquid_1l_label} está en Amazon en Estados Unidos, Alemania y Austria, y en InstantChef en Francia. Los formatos más grandes se presupuestan para su proyecto.",
     "sections": [
       {
         "id": "figures",
@@ -1714,7 +1714,7 @@ export default {
       {
         "id": "buy",
         "title": "¿Dónde puede comprar aquafaba líquida VERY AQUAFABA?",
-        "html": "<p>El formato {liquid_1l_label} se pide con una consulta: <a href=\"{where_to_buy_href}\">indíquenos su país y lo que elabora</a>, y le respondemos en dos días hábiles.</p>\n<p>Para volúmenes profesionales, incluido el formato {liquid_10l_label}, envíe una consulta con su país, lo que produce y su volumen mensual estimado mediante la opción para empresas en la ventana de compra de abajo. Le responderemos con el formato disponible, la ficha técnica, el pedido mínimo y el plazo de entrega para su mercado.</p>"
+        "html": "<p>El formato {liquid_1l_label} se vende online a través de Amazon en Estados Unidos, Alemania y Austria, InstantChef en Francia y Qualifirst en Canadá. <a href=\"{where_to_buy_href}\">Consulte la vía de compra para su país</a> antes de hacer el pedido.</p>\n<p>Para volúmenes profesionales, incluido el formato {liquid_10l_label}, envíe una consulta con su país, lo que produce y su volumen mensual estimado mediante la opción para empresas en la ventana de compra de abajo. Le responderemos con el formato disponible, la ficha técnica, el pedido mínimo y el plazo de entrega para su mercado.</p>"
       }
     ],
     "faq": [
@@ -1740,7 +1740,7 @@ export default {
       },
       {
         "q": "¿Dónde puede comprar una panadería VERY AQUAFABA líquida?",
-        "a": "Con una consulta, para el formato {liquid_1l_label} como para el {liquid_10l_label} y los demás formatos profesionales: indique su país, su aplicación y su volumen mensual, y le respondemos en dos días hábiles."
+        "a": "El formato {liquid_1l_label} se vende a través de Amazon en Estados Unidos, Alemania y Austria, InstantChef en Francia y Qualifirst en Canadá. Desde otro país, o para el formato {liquid_10l_label} y otros formatos profesionales, envíe una consulta con su país, aplicación y volumen mensual."
       }
     ],
     "links": [
@@ -1777,7 +1777,7 @@ export default {
       {
         "id": "liquid",
         "title": "Cuándo el formato líquido resulta más sencillo",
-        "html": "<p>El polvo elimina el plazo tras abrir el envase, pero añade un paso de preparación. Si su obrador puede terminar un {liquid_1l_label} en los {opened_days} días posteriores a abrirlo, el formato <a href=\"{liquid_href}\">líquido</a> es directo: consérvelo entre {opened_temp} °C y vierta la cantidad que necesita la receta.</p>\n<p>Si las recetas con clara de huevo solo aparecen unas pocas veces por semana, el polvo es más fácil de conservar. Reconstituya lo que necesite el día, después cierre la bolsa y vuelva a guardarla en el almacén seco. Si se mantiene seca y cerrada, se conserva hasta la fecha de consumo preferente. Sin abrir, ambos formatos se conservan al menos {unopened_months} meses a temperatura ambiente. <a href=\"{storage_href}\">Consulte cómo conservar la aquafaba abierta</a> al comparar los dos formatos.</p>\n<p>Las bolsas de {small_pouch_g} g, {medium_pouch_g} g y {large_pouch_kg} kg se piden con una consulta: <a href=\"{where_to_buy_href}\">indíquenos su país</a> y el formato que necesita en la ventana de compra de abajo, y le respondemos en dos días hábiles.</p>"
+        "html": "<p>El polvo elimina el plazo tras abrir el envase, pero añade un paso de preparación. Si su obrador puede terminar un {liquid_1l_label} en los {opened_days} días posteriores a abrirlo, el formato <a href=\"{liquid_href}\">líquido</a> es directo: consérvelo entre {opened_temp} °C y vierta la cantidad que necesita la receta.</p>\n<p>Si las recetas con clara de huevo solo aparecen unas pocas veces por semana, el polvo es más fácil de conservar. Reconstituya lo que necesite el día, después cierre la bolsa y vuelva a guardarla en el almacén seco. Si se mantiene seca y cerrada, se conserva hasta la fecha de consumo preferente. Sin abrir, ambos formatos se conservan al menos {unopened_months} meses a temperatura ambiente. <a href=\"{storage_href}\">Consulte cómo conservar la aquafaba abierta</a> al comparar los dos formatos.</p>\n<p>La bolsa de {medium_pouch_g} g se vende online en Amazon en Alemania, que también sirve a Austria, en InstantChef en Francia y a través de Siradis en Suiza. <a href=\"{where_to_buy_href}\">Consulte la vía para su país</a>. Para las bolsas de {small_pouch_g} g y {large_pouch_kg} kg, o desde otro país, indíquenos qué formato necesita mediante la opción para empresas en la ventana de compra de abajo.</p>"
       }
     ],
     "faq": [
@@ -1845,7 +1845,7 @@ export default {
       {
         "id": "buy",
         "title": "¿Dónde puede conseguir la bolsa de {small_pouch_g} g?",
-        "html": "<p>La bolsa de {small_pouch_g} g, como el formato {liquid_1l_label} y la bolsa de {medium_pouch_g} g, se pide con una consulta: <a href=\"{where_to_buy_href}\">envíela</a> indicando su país y lo que desea probar, mediante la opción para negocios de la ventana de compra de abajo.</p>\n<p>Calcule cuántas claras de huevo sustituiría normalmente en una semana. Si usa {powder_30g_whites} en una o dos semanas, <a href=\"{pouch_href}\">compare esa cantidad con la bolsa de {medium_pouch_g} g</a> antes de elegir su siguiente formato.</p>"
+        "html": "<p>Los distribuidores online ofrecen el formato {liquid_1l_label} y la bolsa de {medium_pouch_g} g. <a href=\"{where_to_buy_href}\">Consulte la opción disponible en su país</a>. Para la bolsa de {small_pouch_g} g, envíe una consulta indicando su país y lo que desea probar, mediante la opción para negocios de la ventana de compra de abajo.</p>\n<p>Calcule cuántas claras de huevo sustituiría normalmente en una semana. Si usa {powder_30g_whites} en una o dos semanas, <a href=\"{pouch_href}\">compare esa cantidad con la bolsa de {medium_pouch_g} g</a> antes de elegir su siguiente formato.</p>"
       }
     ],
     "faq": [
@@ -1867,7 +1867,7 @@ export default {
       },
       {
         "q": "¿Dónde puedo comprar la bolsa de {small_pouch_g} g?",
-        "a": "Con una consulta: indique su país y lo que desea probar, y le respondemos en dos días hábiles."
+        "a": "Los distribuidores online ofrecen el formato {liquid_1l_label} y la bolsa de {medium_pouch_g} g. Para la bolsa de {small_pouch_g} g, envíe una consulta indicando su país y lo que desea preparar."
       }
     ],
     "links": [
@@ -1907,7 +1907,7 @@ export default {
       {
         "id": "order",
         "title": "¿Cómo se pide la bolsa de {large_pouch_kg} kg?",
-        "html": "<p>La bolsa de {large_pouch_kg} kg es un formato profesional: en todos los países la presupuestamos para su proyecto. Envíe una consulta con su país, lo que prepara y la cantidad aproximada de aquafaba que piensa usar, y le confirmamos las condiciones del pedido y la ficha técnica para su mercado.</p>\n<p>Fíjese en lo rápido que repone la bolsa de {medium_pouch_g} g en su producción normal. Si las abre una tras otra, <a href=\"{products_href}\">compare los formatos</a> y use la opción para negocios de la ventana de compra de abajo antes del próximo pedido.</p>"
+        "html": "<p>La bolsa de {large_pouch_kg} kg es un formato profesional: en todos los países la presupuestamos para su proyecto, no se vende como envase estándar online. Envíe una consulta con su país, lo que prepara y la cantidad aproximada de aquafaba que piensa usar, y le confirmamos las condiciones del pedido y la ficha técnica para su mercado.</p>\n<p>Fíjese en lo rápido que repone la bolsa de {medium_pouch_g} g en su producción normal. Si las abre una tras otra, <a href=\"{products_href}\">compare los formatos</a> y use la opción para negocios de la ventana de compra de abajo antes del próximo pedido.</p>"
       }
     ],
     "faq": [
@@ -1974,7 +1974,7 @@ export default {
       {
         "id": "buy",
         "title": "¿Dónde puede comprar la bolsa de {medium_pouch_g} g?",
-        "html": "<p>La bolsa de {medium_pouch_g} g se pide con una consulta: <a href=\"{where_to_buy_href}\">indíquenos su país</a> y lo que prepara en la ventana de compra de abajo, y le respondemos en dos días hábiles.</p>\n<p>Fíjese en lo rápido que gasta una bolsa en su producción normal. Si abre una tras otra, compare su consumo con la bolsa de {large_pouch_kg} kg antes del próximo pedido.</p>"
+        "html": "<p>Online, la bolsa de {medium_pouch_g} g se vende en Amazon en Alemania, que también sirve a Austria, en InstantChef en Francia y a través de Siradis en Suiza. <a href=\"{where_to_buy_href}\">Consulte la opción para su país</a>. En el resto de países, envíe una consulta con su país y lo que prepara mediante la opción para negocios de la ventana de compra de abajo.</p>\n<p>Fíjese en lo rápido que gasta una bolsa en su producción normal. Si abre una tras otra, compare su consumo con la bolsa de {large_pouch_kg} kg antes del próximo pedido.</p>"
       }
     ],
     "faq": [
@@ -2000,7 +2000,7 @@ export default {
       },
       {
         "q": "¿Dónde puedo comprar la bolsa de {medium_pouch_g} g?",
-        "a": "Con una consulta: indique su país y lo que prepara, y le respondemos en dos días hábiles."
+        "a": "Online, en Amazon en Alemania y Austria, en InstantChef en Francia y a través de Siradis en Suiza. Para otros países, envíe una consulta con su país y lo que prepara."
       }
     ],
     "links": [
@@ -2104,7 +2104,7 @@ export default {
       {
         "id": "order",
         "title": "¿Cómo pide la cantidad que necesita?",
-        "html": "<p>El {liquid_1l_label} y la bolsa de {medium_pouch_g} g se piden con una consulta: <a href=\"{where_to_buy_href}\">envíela desde su país</a> y le respondemos en dos días hábiles. El {liquid_10l_label}, el {liquid_1t_label} y la bolsa de {large_pouch_kg} kg se presupuestan para su proyecto.</p>\n<p>Para una consulta profesional, indique su país, las aplicaciones que prepara y el volumen previsto mediante la opción para negocios de la ventana de compra de abajo. Le respondemos con el presupuesto, la ficha técnica, el pedido mínimo y el plazo de entrega para su mercado.</p>"
+        "html": "<p>El {liquid_1l_label} y la bolsa de {medium_pouch_g} g se venden online en Amazon en Estados Unidos, Alemania y Austria, en InstantChef en Francia, en Siradis en Suiza y en Qualifirst en Canadá. <a href=\"{where_to_buy_href}\">Consulte la opción para su país</a>. El {liquid_10l_label}, el {liquid_1t_label} y la bolsa de {large_pouch_kg} kg se presupuestan para su proyecto.</p>\n<p>Para una consulta profesional, indique su país, las aplicaciones que prepara y el volumen previsto mediante la opción para negocios de la ventana de compra de abajo. Le respondemos con el presupuesto, la ficha técnica, el pedido mínimo y el plazo de entrega para su mercado.</p>"
       }
     ],
     "faq": [
@@ -2610,7 +2610,7 @@ export default {
       {
         "id": "formats",
         "title": "¿Qué formatos puede pedir?",
-        "html": "<p>Yumgo Blanc viene en {yumgo_formats}, y la bolsa indica {yumgo_unopened} meses sin abrir.</p>\n<p>VERY AQUAFABA líquida viene en {liquid_1l_label}, {liquid_10l_label} e {liquid_1t_label}, y el polvo en bolsas de {small_pouch_g} g, {medium_pouch_g} g y {large_pouch_kg} kg. Sin abrir, los dos formatos se conservan al menos {unopened_months} meses a temperatura ambiente.</p>\n<p>El Tetrapak de 1 L y la bolsa de 200 g son los formatos estándar. Para el bag-in-box de 10 L, el IBC de 1 T y la bolsa de 3 kg, presupuestamos el proyecto con la ficha técnica, el pedido mínimo y el plazo de entrega. Si está eligiendo para una producción de panadería regular, <a href=\"{wholesale_href}\">compare los formatos profesionales</a> con el número de claras que sustituye en una semana normal.</p>"
+        "html": "<p>Yumgo Blanc viene en {yumgo_formats}, y la bolsa indica {yumgo_unopened} meses sin abrir.</p>\n<p>VERY AQUAFABA líquida viene en {liquid_1l_label}, {liquid_10l_label} e {liquid_1t_label}, y el polvo en bolsas de {small_pouch_g} g, {medium_pouch_g} g y {large_pouch_kg} kg. Sin abrir, los dos formatos se conservan al menos {unopened_months} meses a temperatura ambiente.</p>\n<p>El Tetrapak de 1 L y la bolsa de 200 g son los formatos estándar online. Para el bag-in-box de 10 L, el IBC de 1 T y la bolsa de 3 kg, presupuestamos el proyecto con la ficha técnica, el pedido mínimo y el plazo de entrega. Si está eligiendo para una producción de panadería regular, <a href=\"{wholesale_href}\">compare los formatos profesionales</a> con el número de claras que sustituye en una semana normal.</p>"
       }
     ],
     "faq": [
@@ -2631,8 +2631,8 @@ export default {
         "a": "Los dos, en cuanto al producto: cada etiqueta indica que no contiene ninguno de los {eu_allergens} alérgenos de la UE. El postre terminado lleva los alérgenos de sus otros ingredientes."
       },
       {
-        "q": "¿Puedo pedir VERY AQUAFABA desde mi país?",
-        "a": "Sí, con una consulta: indique su país, la aplicación y la cantidad que necesita, del Tetrapak de 1 L y la bolsa de 200 g a los formatos más grandes."
+        "q": "¿Puedo comprar VERY AQUAFABA en Francia?",
+        "a": "Sí. El Tetrapak de 1 L y la bolsa de 200 g se venden en InstantChef en Francia. Desde otro país, o para formatos más grandes, [envíe una consulta]({contact_href}) con su país, la aplicación y la cantidad que necesita."
       },
       {
         "q": "¿Cómo elijo entre los dos?",
@@ -2677,8 +2677,8 @@ export default {
       },
       {
         "id": "buy",
-        "title": "¿Cómo pide VERY AQUAFABA?",
-        "html": "<p>El {liquid_1l_label} y la bolsa de {medium_pouch_g} g se piden con una consulta desde su país, y le respondemos en dos días hábiles. Para el bag-in-box de 10 L, el IBC de 1 T y la bolsa de 3 kg, envíe una consulta con el formato y el volumen que necesita, y se los presupuestamos con la ficha técnica, el pedido mínimo y el plazo de entrega.</p>\n<p>Use la dosis indicada para el producto que elija en lugar de trasladar el método del sobre, y pruébelo en la preparación que hace de verdad. Si todavía está decidiendo si la aquafaba encaja en la fórmula que usa ahora, <a href=\"{versus_href}\">compare la aquafaba con la clara de huevo</a> antes de cambiar el pedido.</p>"
+        "title": "¿Dónde puede comprar VERY AQUAFABA en Alemania?",
+        "html": "<p>En Alemania y Austria, el {liquid_1l_label} y la bolsa de {medium_pouch_g} g se venden en Amazon Alemania, así que el primer pedido llega como cualquier otro producto de almacén. Para el bag-in-box de 10 L, el IBC de 1 T y la bolsa de 3 kg, envíe una consulta con el formato y el volumen que necesita, y se los presupuestamos con la ficha técnica, el pedido mínimo y el plazo de entrega.</p>\n<p>Use la dosis indicada para el producto que elija en lugar de trasladar el método del sobre, y pruébelo en la preparación que hace de verdad. Si todavía está decidiendo si la aquafaba encaja en la fórmula que usa ahora, <a href=\"{versus_href}\">compare la aquafaba con la clara de huevo</a> antes de cambiar el pedido.</p>"
       }
     ],
     "faq": [
@@ -2699,8 +2699,8 @@ export default {
         "a": "Sí. El polvo VERY AQUAFABA viene en bolsas de {small_pouch_g} g, {medium_pouch_g} g y {large_pouch_kg} kg, y se reconstituye con agua sin gas, a razón de {white_powder} g con {white_water} ml por clara."
       },
       {
-        "q": "¿Cómo pido VERY AQUAFABA?",
-        "a": "Con una consulta desde su país, para el Tetrapak de 1 L y la bolsa de 200 g como para los formatos más grandes."
+        "q": "¿Dónde puedo comprar VERY AQUAFABA en Alemania?",
+        "a": "El Tetrapak de 1 L y la bolsa de 200 g, en Amazon Alemania. Desde otro país, o para formatos más grandes, envíe una consulta."
       }
     ],
     "links": [
@@ -2742,7 +2742,7 @@ export default {
       {
         "id": "buy",
         "title": "¿Dónde puede comprar VERY AQUAFABA?",
-        "html": "<p>Envíe una consulta con su país, el formato y la cantidad que necesita. El {liquid_1l_label} y la bolsa de {medium_pouch_g} g sirven para empezar; el bag-in-box de 10 L, el IBC de 1 T y la bolsa de 3 kg se los presupuestamos con la ficha técnica, el pedido mínimo y el plazo de entrega. Si compara varios productos antes de pedir, <a href=\"{choose_href}\">use las preguntas de compra para comprobar dosis, formato y conservación</a> frente a su forma de trabajar.</p>"
+        "html": "<p>El {liquid_1l_label} y la bolsa de {medium_pouch_g} g se venden en Amazon en Estados Unidos, Alemania y Austria, en InstantChef en Francia y en Qualifirst en Canadá. Siradis, en Suiza, tiene la bolsa de {medium_pouch_g} g. Para el Reino Unido, y para el bag-in-box de 10 L, el IBC de 1 T o la bolsa de 3 kg en cualquier país, envíe una consulta con el formato y la cantidad que necesita, y se los presupuestamos con la ficha técnica, el pedido mínimo y el plazo de entrega. Si compara varios productos antes de pedir, <a href=\"{choose_href}\">use las preguntas de compra para comprobar dosis, formato y conservación</a> frente a su forma de trabajar.</p>"
       }
     ],
     "faq": [

@@ -106,7 +106,7 @@ export default {
         },
         {
           "q": "¿Dónde compro VERY AQUAFABA para mi barra?",
-          "a": "[Pida aquafaba para cócteles]({where_to_buy_page_href}) con una consulta desde su país, y le respondemos en dos días hábiles."
+          "a": "Puede [comprar aquafaba para cócteles]({where_to_buy_page_href}) en Amazon en Estados Unidos y Alemania, en InstantChef en Francia, y mediante el formulario de consulta en el resto de países."
         }
       ]
     },
@@ -185,7 +185,7 @@ export default {
         },
         {
           "q": "¿Dónde compro aquafaba para cócteles?",
-          "a": "[Pida aquafaba para cócteles]({where_to_buy_page_href}) con una consulta desde su país, y le respondemos en dos días hábiles."
+          "a": "Puede [comprar aquafaba para cócteles]({where_to_buy_page_href}) en Amazon en Estados Unidos y Alemania, en InstantChef en Francia, y mediante el formulario de consulta en el resto de países."
         }
       ]
     },
@@ -384,7 +384,7 @@ export default {
         },
         {
           "q": "¿Dónde compro VERY AQUAFABA?",
-          "a": "[Pida aquafaba para cócteles]({where_to_buy_page_href}) con una consulta desde su país, y le respondemos en dos días hábiles."
+          "a": "Puede [comprar aquafaba para cócteles]({where_to_buy_page_href}) en Amazon en Estados Unidos y Alemania, en InstantChef en Francia, y mediante el formulario de consulta en el resto de países."
         }
       ]
     },
@@ -482,7 +482,7 @@ export default {
         },
         {
           "q": "¿Dónde compro VERY AQUAFABA?",
-          "a": "[Pida aquafaba para cócteles]({where_to_buy_page_href}) con una consulta desde su país, y le respondemos en dos días hábiles."
+          "a": "Puede [comprar aquafaba para cócteles]({where_to_buy_page_href}) en Amazon en Estados Unidos y Alemania, en InstantChef en Francia, y mediante el formulario de consulta en el resto de países."
         }
       ]
     },
@@ -533,7 +533,7 @@ export default {
         },
         {
           "q": "¿Dónde compro VERY AQUAFABA?",
-          "a": "[Pida aquafaba para cócteles]({where_to_buy_page_href}) con una consulta desde su país, y le respondemos en dos días hábiles."
+          "a": "Puede [comprar aquafaba para cócteles]({where_to_buy_page_href}) en Amazon en Estados Unidos y Alemania, en InstantChef en Francia, y mediante el formulario de consulta en el resto de países."
         }
       ]
     },
@@ -584,7 +584,7 @@ export default {
         },
         {
           "q": "¿Dónde compro VERY AQUAFABA?",
-          "a": "[Pida aquafaba para cócteles]({where_to_buy_page_href}) con una consulta desde su país, y le respondemos en dos días hábiles."
+          "a": "Puede [comprar aquafaba para cócteles]({where_to_buy_page_href}) en Amazon en Estados Unidos y Alemania, en InstantChef en Francia, y mediante el formulario de consulta en el resto de países."
         }
       ]
     },
@@ -635,7 +635,7 @@ export default {
         },
         {
           "q": "¿Dónde compro VERY AQUAFABA?",
-          "a": "[Pida aquafaba para cócteles]({where_to_buy_page_href}) con una consulta desde su país, y le respondemos en dos días hábiles."
+          "a": "Puede [comprar aquafaba para cócteles]({where_to_buy_page_href}) en Amazon en Estados Unidos y Alemania, en InstantChef en Francia, y mediante el formulario de consulta en el resto de países."
         }
       ]
     }

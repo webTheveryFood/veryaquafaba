@@ -23,7 +23,7 @@ export default {
       {
         "id": "order",
         "title": "Pedidos para una cocina profesional",
-        "html": "<p>El Tetrapak de 1 L y la bolsa de 200 g se piden con una consulta desde su país. El bag-in-box, el IBC y la bolsa de 3 kg se presupuestan por proyecto, en cuatro pasos:</p>\n<ol>\n<li><strong>Exploración:</strong> <a href=\"{contact_href}\">cuéntenos</a> qué prepara, cuánto, en qué país y en qué formato.</li>\n<li><strong>Especificación:</strong> la ficha técnica y el certificado de análisis; enviamos una muestra en respuesta a una consulta cualificada.</li>\n<li><strong>Prueba en su producto:</strong> su receta, su línea, sus criterios.</li>\n<li><strong>Presupuesto y suministro:</strong> tras una prueba validada, a través del distribuidor de su país.</li>\n</ol>\n<p>Las seis <a href=\"{index_href}\">guías de aplicación</a> dan el método, los problemas frecuentes y la dosis por receta en los dos formatos, con una calculadora de cantidades en cada una, para que trabaje con las mismas cifras antes de que llegue la primera entrega.</p>"
+        "html": "<p>El Tetrapak de 1 L y la bolsa de 200 g se venden online en varios de nuestros mercados. El bag-in-box, el IBC y la bolsa de 3 kg se presupuestan por proyecto, en cuatro pasos:</p>\n<ol>\n<li><strong>Exploración:</strong> <a href=\"{contact_href}\">cuéntenos</a> qué prepara, cuánto, en qué país y en qué formato.</li>\n<li><strong>Especificación:</strong> la ficha técnica y el certificado de análisis; enviamos una muestra en respuesta a una consulta cualificada.</li>\n<li><strong>Prueba en su producto:</strong> su receta, su línea, sus criterios.</li>\n<li><strong>Presupuesto y suministro:</strong> tras una prueba validada, a través del distribuidor de su país.</li>\n</ol>\n<p>Las seis <a href=\"{index_href}\">guías de aplicación</a> dan el método, los problemas frecuentes y la dosis por receta en los dos formatos, con una calculadora de cantidades en cada una, para que trabaje con las mismas cifras antes de que llegue la primera entrega.</p>"
       }
     ],
     "faq": [
@@ -45,7 +45,7 @@ export default {
       },
       {
         "q": "¿Cómo pido aquafaba a granel para una pastelería, un bar o una línea de producción?",
-        "a": "El Tetrapak de 1 L y la bolsa de 200 g se piden con una consulta desde su país. Para el bag-in-box, el IBC o la bolsa de 3 kg, describa su actividad y su volumen mensual en nuestro [formulario de contacto]({contact_href}), y le presupuestamos por proyecto tras una prueba validada en su producto."
+        "a": "El Tetrapak de 1 L y la bolsa de 200 g se compran online donde hay tienda. Para el bag-in-box, el IBC o la bolsa de 3 kg, describa su actividad y su volumen mensual en nuestro [formulario de contacto]({contact_href}), y le presupuestamos por proyecto tras una prueba validada en su producto."
       },
       {
         "q": "¿Cómo consigo la ficha técnica?",

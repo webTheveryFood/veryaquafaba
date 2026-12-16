@@ -263,17 +263,20 @@ function placeLinks(htmls, anchors, route) {
 // pack, the six countries with a shop. Our network: the shops of those countries, with the purchase rel and click goal
 // of every shop link (data/applications/tracking.js). Headings and existing links are left alone.
 const SHOP_LINKS = { ...Object.fromEntries(Object.values(COUNTRY_SHOPS).filter((s) => s.name !== 'Amazon').map((s) => [s.name, s.href])) };
-const AMAZON = { en: COUNTRY_SHOPS.US.href, de: COUNTRY_SHOPS.DE.href, fr: COUNTRY_SHOPS.DE.href, nl: COUNTRY_SHOPS.DE.href };
-// English "Amazon" alone is the US shop, except where the copy names the German shop or the page is the Germany or
-// Austria page of any language: Austria orders from Amazon Germany (country-shops.js).
-const AMAZON_DE_NAMES = { 'Amazon Germany': COUNTRY_SHOPS.DE.href, 'Amazon in Germany': COUNTRY_SHOPS.DE.href, 'Amazon.de': COUNTRY_SHOPS.DE.href };
+const AMAZON = { en: COUNTRY_SHOPS.US.href, es: COUNTRY_SHOPS.US.href, de: COUNTRY_SHOPS.DE.href, fr: COUNTRY_SHOPS.DE.href, nl: COUNTRY_SHOPS.DE.href };
+// English and Spanish "Amazon" alone is the US shop, except where the copy names the German shop or the page is the Germany
+// or Austria page of any language: Austria orders from Amazon Germany (country-shops.js).
+const AMAZON_DE_NAMES = {
+  'Amazon Germany': COUNTRY_SHOPS.DE.href, 'Amazon in Germany': COUNTRY_SHOPS.DE.href, 'Amazon.de': COUNTRY_SHOPS.DE.href,
+  'Amazon Alemania': COUNTRY_SHOPS.DE.href, 'Amazon en Alemania': COUNTRY_SHOPS.DE.href,
+};
 const AMAZON_DE_PAGE = /\/(germany|austria|allemagne|autriche|deutschland|oesterreich|duitsland|oostenrijk)\/$/;
 const esRoute = (id) => NOVEXP_I18N.es[id][0];
 const WORD_NAMES = {
-  // Spanish (15 December, full language since 16 December): every name to its Spanish page. No countries and no shops:
-  // the Spanish pages order through their forms (es-routes.js).
+  // Spanish (15 December, full language since 16 December): every name to its Spanish page. No countries (Spanish has no
+  // country pages). Our shops link to the purchase with their click goal, as in the other languages, and the form stays for
+  // every other country (Esteban, 16 December: "lo importante es la venta y el contacto").
   es: {
-    shops: false,
     recipes: {
       'roscón de Reyes': esRoute('ES-08'), 'rosca de Reyes': esRoute('ES-08'), 'roscón': esRoute('ES-08'), roscones: esRoute('ES-08'),
       'San Valentín': esRoute('J-201'), 'aquafaba en polvo': bakeryRoute('es', 'powder'), 'claras de huevo veganas': esRoute('D-204'),

@@ -16,7 +16,7 @@ export const NOVEXP_ES = {
   ],
   "D-104": [
     "/es/recursos/como-pedir/aquafaba-para-reposteria-navidena/",
-    "Cómo pedir aquafaba para su repostería navideña"
+    "Dónde comprar aquafaba para su repostería navideña"
   ],
   "D-105": [
     "/es/recursos/referencia/cuanta-aquafaba-para-navidad/",
@@ -148,7 +148,7 @@ export const NOVEXP_ES = {
   ],
   "D-209": [
     "/es/recursos/como-pedir/pedir-aquafaba-online/",
-    "Pedir aquafaba: qué indicar en la consulta y cómo conservarla"
+    "Pedir aquafaba online: qué llega y cómo conservarla"
   ],
   "D-210": [
     "/es/recursos/sustituto-huevo/sustituto-de-huevo-para-montar/",
