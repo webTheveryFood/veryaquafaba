@@ -21,7 +21,7 @@ import { applicationChildPages } from './resources/children';
 import { topicPages } from './resources/topics';
 import { cocktailPages } from './resources/cocktails';
 import { bakeryPages } from './resources/bakeries';
-import { novexpPages, addWordLinks } from './resources/novexp';
+import { novexpPages, spanishHub, addWordLinks } from './resources/novexp';
 import { addNovexpLinks } from './resources/novexp-links.js';
 
 // Structured native/programmatic pages live here. Existing frozen WordPress
@@ -54,6 +54,7 @@ export const nativePages = {
   ...cocktailPages,
   ...bakeryPages,
   ...novexpPages,
+  ...spanishHub,
 };
 
 // The English pages closest to each November expansion page link it in their Go further list.

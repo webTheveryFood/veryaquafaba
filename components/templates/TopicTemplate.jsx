@@ -22,9 +22,10 @@ import { isProfessionalRoute } from '../../data/applications/routes';
 // Where-to-buy pages carry the stockist list of their country instead of the purchase block.
 export default function TopicTemplate({ page, nativeContent: content, translations }) {
   const locale = content.locale || page.locale || 'en';
-  const chrome = localeChrome(locale);
+  const chrome = localeChrome(locale, content.route);
   const home = content.audience === 'consumer';
-  const cta = home ? homeRecipeProductCta(locale) : recipeProductCta(locale);
+  // No product band on the Spanish pilot: it would link the Products page, and Spanish has no public one.
+  const cta = locale === 'es' ? null : home ? homeRecipeProductCta(locale) : recipeProductCta(locale);
   const modal = (content.whereToBuy || content.stockists)?.cta?.modal;
   const openLabel = modal && (home ? cta.action.label : modal.open);
   const heroImage = content.heroImage === false ? null : content.heroImage || content.seo.image;
@@ -53,7 +54,7 @@ export default function TopicTemplate({ page, nativeContent: content, translatio
         ) : null}
 
         <article className="va-recipe-body">
-          <nav className="va-guide-breadcrumbs" aria-label={{ en: 'Breadcrumb', fr: 'Fil d’Ariane', de: 'Brotkrümelnavigation', nl: 'Kruimelpad' }[locale]}>
+          <nav className="va-guide-breadcrumbs" aria-label={{ en: 'Breadcrumb', fr: 'Fil d’Ariane', de: 'Brotkrümelnavigation', nl: 'Kruimelpad', es: 'Ruta de navegación' }[locale]}>
             <ol>
               {content.breadcrumbs.map((b, i) => (
                 <li key={b.href}>

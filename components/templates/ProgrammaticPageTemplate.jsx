@@ -12,7 +12,7 @@ export default function ProgrammaticPageTemplate({ page, nativeContent, template
   }
 
   const locale = nativeContent.locale || nativeContent.page?.locale || page.locale || 'en';
-  const chrome = localeChrome(locale);
+  const chrome = localeChrome(locale, page.route);
   const current = nativeContent.currentLanguage || nativeContent.page?.currentLanguage || chrome.current;
   const languages = nativeContent.languages || switcherLanguages(locale, translations);
   const navigation = nativeContent.navigation || chrome.navigation;

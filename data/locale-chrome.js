@@ -1,4 +1,5 @@
 import { siteLanguages, footerContent, footerContentEs, footerContentDe, footerContentFr, footerContentNl } from './site';
+import { ES_HUB } from './resources/es-routes.js';
 
 // Header nav + footer + logo target for each locale, so the clean native
 // content pages (recipes, legal, utility) get the same localized site chrome
@@ -63,17 +64,32 @@ const CHROME = {
       { label: 'Contacto', href: '/es/comprar-aquafaba/#contact' },
     ],
   },
+  // The Spanish pilot (/es/recursos/, December 2026): its own chrome, so it never links the hidden Spanish originals.
+  // "Contacto" opens the page's own dialog on the forms (CtaDialog listens to data-cta-open).
+  esPilot: {
+    current: 'ES',
+    logoHref: ES_HUB,
+    footer: { ...footerContentEs, homeHref: ES_HUB, resources: ES_HUB, resourcesLabel: 'Recursos' },
+    navigation: [
+      { label: 'Recursos', href: ES_HUB },
+      { label: 'Contacto', href: '#contact', cta: 'contact-nav' },
+    ],
+  },
 };
 
-export function localeChrome(locale = 'en') {
-  return { languages: siteLanguages, ...(CHROME[(locale||'en').slice(0,2)] || CHROME.en) };
+const ES_LANGUAGE = { code: 'ES', locale: 'es-ES', href: ES_HUB, label: 'Español', flagClass: 'es' };
+
+export function localeChrome(locale = 'en', route = '') {
+  const key = String(route).startsWith(ES_HUB) ? 'esPilot' : (locale || 'en').slice(0, 2);
+  return { languages: siteLanguages, ...(CHROME[key] || CHROME.en) };
 }
 
 // Build the language-switcher options for a page: each language points at the
 // SAME page translated (from the registry's getTranslations), so switching
 // language on a recipe stays on that recipe instead of jumping to the landing.
+// Spanish shows only on a page that has a public Spanish version (the pilot): nowhere else is there one to go to.
 export function switcherLanguages(locale, translations) {
-  const langs = localeChrome(locale).languages;
+  const langs = translations?.es ? [...localeChrome(locale).languages, ES_LANGUAGE] : localeChrome(locale).languages;
   if (!translations || !Object.keys(translations).length) return langs;
   return langs.map((lang) => {
     const href = translations[(lang.code || '').toLowerCase()];

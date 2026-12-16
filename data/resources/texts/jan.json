@@ -1,0 +1,696 @@
+{
+ "en": {
+  "J-101": {
+   "id": 89081,
+   "lote": "session",
+   "model": "session",
+   "audience": "consumer",
+   "data": {
+    "intro": {
+     "title": "Egg-free king cake: a colourful Mardi Gras tradition",
+     "description": "Bring Mardi Gras to your kitchen with an egg-free king cake, cinnamon swirls, colourful icing and an aquafaba pastry wash for your favourite sweet dough.",
+     "h1": "An egg-free king cake for your Mardi Gras table",
+     "texto": "Bring the colours of Mardi Gras to your table with a cinnamon-swirled king cake made from an egg-free sweet dough and finished with purple, green and gold sugar. VERY AQUAFABA gives you a simple way to replace the egg wash before baking, leaving the icing and colourful decorations for the finishing touch.\n\nThere is something irresistible about cutting into a ring of sweet bread and revealing the cinnamon spiral inside. In New Orleans, king cake is a reason to get together throughout Carnival, not just on Mardi Gras Day: in the Carnival calendar of New Orleans & Company, the 2027 season runs from 6 January to Mardi Gras on 9 February. Whether you are hosting friends, bringing something homemade to a party or starting a family tradition of your own, an egg-free version can be every bit as personal as the occasion."
+    },
+    "content": {
+     "secciones": [
+      {
+       "h2": "A little taste of New Orleans",
+       "texto": "Think of a cross between a cinnamon roll and a coffee cake, dressed for a celebration. That is the spirit of New Orleans king cake, as New Orleans & Company describes the tradition. A ring of sweet dough, a fragrant filling and a generous scattering of coloured sugar make it unmistakable.\n\nUnlike a French galette des rois, this is a bread-style bake. The appeal is in the spiral of filling revealed when you cut a slice. Cinnamon is a natural place to start, and you can choose a fruit filling if that is more to your taste. Keep the ring shape and the festive finish to make the cake your own."
+      },
+      {
+       "h2": "Start with a dough you love",
+       "texto": "If you already have an egg-free sweet roll or enriched bread recipe you enjoy, that is the foundation for your king cake. Our egg-free brioche and sweet rolls give you ideas for baking with aquafaba; then use the ingredient proportions and rising times of your chosen dough. You can roll it around a cinnamon sugar filling and join the ends to create the familiar ring.\n\nThe scent of cinnamon as the bread bakes is part of the pleasure. Keep the dough soft by respecting its original formula. If you are adapting a recipe that contains whole eggs, the aquafaba to egg ratio is 45 g per egg in the dough, with the other liquids reduced by 5 to 10%: a different job from brushing the surface."
+      },
+      {
+       "h2": "The finishing touch before the oven",
+       "texto": "A pastry brush and ready-to-use liquid VERY AQUAFABA are all you need for the egg-free wash. Once your shaped dough has risen, brush a thin layer over its surface before it goes into the oven. There is no need to whip the aquafaba or separate an egg just for this step.\n\nThis is the same vegan egg wash you can use on sweet rolls and other festive pastries. A 1L Tetrapak suits a season of baking, and once open it keeps 3 to 4 days at 2 to 6 °C; for a single cake, make up 2 g of powder with 30 ml of water. Save the white icing and coloured sugar until the baked ring has cooled."
+      },
+      {
+       "h2": "Make it the centrepiece of the party",
+       "texto": "Set the king cake on your favourite serving platter and let the icing become a canvas for bands of purple, green and gold. Choose an egg-free icing, then scatter the coloured sugar while it is still tacky. It is an easy decoration to enjoy with family, particularly if everyone gets to choose a colour.\n\nFor a Carnival gathering, serve generous slices with coffee or bring the whole ring to a shared table. New Orleans tradition also involves a little token, and the person who finds it brings the next cake. If you want to join in, keep the token separate from the food, especially when children are sharing it."
+      }
+     ]
+    },
+    "end": {
+     "faq": [
+      {
+       "question": "Can I make a king cake without eggs?",
+       "answer": "Yes. Begin with an established egg-free sweet dough and use egg-free filling and icing. A light brush of liquid aquafaba can replace the egg wash."
+      },
+      {
+       "question": "Can I use my favourite egg-free cinnamon roll dough?",
+       "answer": "Yes, an egg-free enriched dough is a good starting point for a ring-shaped cake. Keep the original dough recipe's proportions and rising instructions."
+      },
+      {
+       "question": "Do I need to whip the aquafaba for king cake?",
+       "answer": "Not for the pastry wash. Brush liquid aquafaba straight onto the shaped dough before baking."
+      },
+      {
+       "question": "Can I use aquafaba powder instead of liquid?",
+       "answer": "Yes. Make up 2 g of powder with 30 ml of water first: that gives 32 g of aquafaba, the same as 32 g of liquid. Brush the made-up aquafaba over the dough."
+      },
+      {
+       "question": "What colours should I use to decorate a Mardi Gras king cake?",
+       "answer": "Purple, green and gold are the recognisable Carnival colours. Add them over your chosen egg-free icing once the cake has cooled."
+      },
+      {
+       "question": "When should I make my Mardi Gras king cake?",
+       "answer": "King cake season starts on 6 January in New Orleans and continues until Mardi Gras. In 2027, Mardi Gras falls on 9 February."
+      }
+     ],
+     "cierre": "Bring a little New Orleans spirit into your kitchen this Carnival. Stock up on VERY AQUAFABA for your king cake, sweet rolls and other egg-free bakes, and discover the pleasure of having a ready-to-use plant-based ingredient on hand whenever inspiration strikes.",
+     "anchors": [
+      {
+       "text": "egg-free brioche",
+       "url": "/resources/egg-substitutes/egg-free-brioche/"
+      },
+      {
+       "text": "aquafaba to egg ratio",
+       "url": "/aquafaba-recipes/egg-ratio/"
+      },
+      {
+       "text": "vegan egg wash",
+       "url": "/resources/egg-substitutes/vegan-egg-wash/"
+      }
+     ]
+    }
+   }
+  },
+  "J-201": {
+   "id": 89082,
+   "lote": "session",
+   "model": "session",
+   "audience": "consumer",
+   "data": {
+    "intro": {
+     "title": "Egg-free Valentine's Day desserts to fall for",
+     "description": "Make Valentine's Day sweeter with egg-free chocolate mousse, delicate macarons, berry pavlova and crisp meringues, all made possible with VERY AQUAFABA.",
+     "h1": "Four egg-free Valentine's Day desserts to fall for",
+     "texto": "A silky chocolate mousse, a box of homemade macarons, a pavlova crowned with berries or little meringue kisses: Valentine's Day desserts can be just as special without eggs. VERY AQUAFABA replaces the egg whites in all four, whipped to the glossy peaks each recipe asks for.\n\nThere is a particular pleasure in making something for someone you love. Perhaps it is their favourite dark chocolate served in a beautiful glass, or a little box of macarons tied with a ribbon. Perhaps it is a dessert you make together, with a bowl of glossy aquafaba foam and fruit waiting on the kitchen counter. However you celebrate 14 February, the idea is not to spend the evening in the kitchen. It is to create a sweet moment that feels personal. Choose your favourite from these four recipes and let the occasion inspire the finishing touches."
+    },
+    "content": {
+     "secciones": [
+      {
+       "h2": "For chocolate lovers: a silky, airy mousse",
+       "texto": "Deep chocolate flavour, a soft spoonful and a few bright raspberries on top. Chocolate mousse is a lovely way to end dinner, especially when the dessert is already waiting in the fridge. Our chocolate mousse folds dark chocolate into whipped aquafaba, with 120 g of chilled liquid VERY AQUAFABA for about 6 portions.\n\nSpoon the mousse into your prettiest glasses and let it set. At the table, add fresh raspberries or a little shaved chocolate for an elegant contrast. If Valentine's dinner turns into an evening with friends, use the chocolate mousse quantity calculator to plan the batch."
+      },
+      {
+       "h2": "A little box of macarons, made with love",
+       "texto": "There is no need to buy a box of chocolates when you can give someone a box of macarons you made yourself. Delicate almond shells and a favourite filling make a beautifully personal gift. Our macarons use 120 g of chilled liquid aquafaba for about 40 filled macarons. Whipped aquafaba forms the base of the shells, ready for you to turn them into something special.\n\nFor a romantic finish, consider a raspberry-coloured filling or a soft pink ribbon around the box. Choose an egg-free filling that you already enjoy and keep the shell recipe unchanged. A handwritten note tucked beside the macarons makes the gift feel even more personal."
+      },
+      {
+       "h2": "A pavlova made for sharing",
+       "texto": "A pavlova belongs in the centre of the table. Think of a delicate meringue shell, a cloud of your favourite topping and a tumble of strawberries or raspberries. Our pavlova starts with 150 g of chilled liquid aquafaba for one 20 cm base, which you whip and shape before baking.\n\nThe fruit is an invitation to make the dessert your own. Choose what looks delicious, or use a combination of berries and a plant-based topping if you are preparing a vegan dessert. Keep the baked base separate until it is time to serve. Then bring the fruit to the table and finish the pavlova together, just before the first slice."
+      },
+      {
+       "h2": "Meringue kisses for the smallest sweet moments",
+       "texto": "Not every Valentine's dessert needs to be a showpiece. A small plate of crisp meringues with coffee, a bowl of strawberries or a few tucked into a gift box can feel just as thoughtful. Our meringues use 150 g of chilled liquid aquafaba for about 30 small meringues. It is a lovely introduction to whipping aquafaba if you have never tried it before.\n\nPipe the meringues into the shapes you enjoy and bake them as the recipe says. Once cool, keep them dry in an airtight container, ready for your Valentine's plans. They can be a dessert in their own right or the finishing touch to a sweet table full of little things to share."
+      }
+     ]
+    },
+    "end": {
+     "faq": [
+      {
+       "question": "What egg-free dessert can I make ahead for Valentine's Day?",
+       "answer": "Chocolate mousse is a wonderful choice because it needs time to chill. Prepare it with our recipe and add the final decorations when you are ready to serve."
+      },
+      {
+       "question": "Which Valentine's dessert should I try if I am new to aquafaba?",
+       "answer": "Small meringues are a useful introduction to whipping aquafaba. You can see the texture of the foam clearly before you pipe it."
+      },
+      {
+       "question": "How much aquafaba do I need for Valentine's desserts?",
+       "answer": "Our mousse and macaron recipes each use 120 g of chilled liquid aquafaba. The pavlova base and small meringues each use 150 g."
+      },
+      {
+       "question": "Can I give homemade egg-free macarons as a gift?",
+       "answer": "Yes. Use our aquafaba macaron shells with an egg-free filling you enjoy, and store the finished macarons as the filling requires."
+      },
+      {
+       "question": "When should I add the fruit to my Valentine's pavlova?",
+       "answer": "Just before serving is a good time to assemble the dessert. Keeping the fruit and topping separate beforehand helps protect the baked meringue from moisture."
+      },
+      {
+       "question": "Can I make these desserts completely vegan?",
+       "answer": "VERY AQUAFABA is plant-based and egg-free. Choose vegan chocolate, fillings, toppings and decorations to suit the complete dessert."
+      }
+     ],
+     "cierre": "Make something worth sharing this Valentine's Day. With ready-to-use liquid VERY AQUAFABA or a pouch of powder in your kitchen, you can explore all four recipes and discover a new favourite together. Find your VERY AQUAFABA format and start planning the sweetest part of your evening.",
+     "anchors": [
+      {
+       "text": "chocolate mousse quantity calculator",
+       "url": "/resources/applications/chocolate-mousse/quantity-calculator/"
+      },
+      {
+       "text": "keep aquafaba meringues crisp",
+       "url": "/resources/reference/keeping-aquafaba-meringues-crisp/"
+      }
+     ]
+    }
+   },
+   "cards": {
+    "title": "Four recipes for Valentine's Day",
+    "items": [
+     {
+      "href": "/aquafaba-recipes/chocolate-mousse/",
+      "image": "/wp-content/uploads/2025/09/AQUAFABA_RECIPES_HD_CHOCOLATE.webp",
+      "alt": "Chocolate mousse made with aquafaba",
+      "title": "Chocolate mousse",
+      "text": "Silky chocolate and fresh berries"
+     },
+     {
+      "href": "/aquafaba-recipes/macarons/",
+      "image": "/wp-content/uploads/2025/09/AQUAFABA_RECIPES_HD_MACARON.webp",
+      "alt": "Macarons made with aquafaba",
+      "title": "Macarons",
+      "text": "A handmade gift in a little box"
+     },
+     {
+      "href": "/aquafaba-recipes/pavlova/",
+      "image": "/wp-content/uploads/2025/09/AQUAFABA_RECIPE_HDPLUS_PAVLOVA_UPSCALE.webp",
+      "alt": "Pavlova made with aquafaba",
+      "title": "Pavlova",
+      "text": "A beautiful dessert to share"
+     },
+     {
+      "href": "/aquafaba-recipes/meringues/",
+      "image": "/wp-content/uploads/2025/09/AQUAFABA_RECIPES_HD_LEMON-PIE.webp",
+      "alt": "Meringues made with aquafaba",
+      "title": "Meringues",
+      "text": "A sweet bite with coffee"
+     }
+    ]
+   }
+  }
+ },
+ "fr": {
+  "J-102": {
+   "id": 89083,
+   "lote": "session",
+   "model": "session",
+   "audience": "consumer",
+   "data": {
+    "intro": {
+     "title": "Galette des rois sans œufs : partagez la gourmandise",
+     "description": "Retrouvez le plaisir de la galette des rois sans œufs : feuilletage croustillant, garniture aux amandes et dorure végétale à l’aquafaba pour l’Épiphanie.",
+     "h1": "Une galette des rois sans œufs à partager",
+     "texto": "Une pâte feuilletée croustillante, une garniture généreuse aux amandes et le plaisir de tirer les rois : la galette de janvier se prépare aussi sans œufs. Avec VERY AQUAFABA, vous pouvez notamment remplacer l’œuf utilisé pour badigeonner le dessus avant la cuisson, en choisissant une pâte et une garniture déjà adaptées.\n\nLe 6 janvier marque l’Épiphanie, mais le plaisir de partager une galette se prolonge volontiers au fil du mois. Le parfum des amandes qui s’échappe du four, la couronne posée sur la table, les premières parts distribuées encore tièdes : c’est tout le charme de ce rendez-vous. Pour recevoir des amis ou faire découvrir la pâtisserie végétale à votre famille, rien ne vous oblige à y renoncer. Ce guide vous accompagne de la garniture aux amandes à la dorure, jusqu’au partage de la galette."
+    },
+    "content": {
+     "secciones": [
+      {
+       "h2": "Le plaisir du feuilletage et des amandes",
+       "texto": "C’est le contraste entre les couches fines de pâte et le cœur moelleux qui donne à la galette son charme. Vegan Pratique propose une galette végétale à la frangipane, construite sans œufs autour de ce duo gourmand.\n\nChoisissez une pâte feuilletée sans œufs et une garniture dont la recette est déjà prévue pour cet usage. Vous pouvez ajouter une touche de vanille ou accompagner la galette de poires servies à côté, selon vos envies. La couronne et le partage des parts feront le reste."
+      },
+      {
+       "h2": "Une garniture qui mérite toute votre attention",
+       "texto": "La frangipane classique contient souvent des œufs. Pour retrouver une garniture aux amandes sans improviser les proportions, partez d’une recette végétale éprouvée. L’aquafaba utilisé pour la dorure ne remplace pas automatiquement les œufs qui structurent le cœur de la galette.\n\nÉtalez la garniture en laissant le bord de la pâte disponible pour la fermeture, puis recouvrez avec la pâte du dessus, selon la méthode choisie. Vous pourrez ensuite dessiner de jolies arabesques sur le feuilletage. C’est une étape à faire avec soin, presque aussi plaisante que la décoration d’un gâteau."
+      },
+      {
+       "h2": "La dorure végétale, un geste tout simple",
+       "texto": "Avant d’enfourner, prenez un pinceau et un peu de VERY AQUAFABA liquide. Appliquez une fine couche sur le dessus, sans détremper la pâte ni faire couler de liquide sur les bords du feuilletage. Ce geste remplace le badigeonnage à l’œuf ; il ne nécessite pas de monter l’aquafaba en neige.\n\nLa même <a href=\"/fr/ressources/substitut-oeuf/dorure-vegetale-a-laquafaba/\">dorure végétale à l’aquafaba</a> convient aussi aux <a href=\"/fr/ressources/substitut-oeuf/brioche-de-noel-sans-oeufs/\">brioches sans œufs</a> et autres viennoiseries. Avec la poudre, reconstituez d’abord 2 g dans 30 ml d’eau : vous obtenez 32 g d’aquafaba, autant que 32 g de liquide. Gardez les indications de cuisson de votre recette de galette."
+      },
+      {
+       "h2": "Une couronne pour les gourmands de janvier",
+       "texto": "Servez la galette sur un joli plat, avec une couronne en papier et, pourquoi pas, quelques fruits frais à côté. Pour un goûter en famille, laissez chacun choisir sa part. Vous pouvez aussi apporter la galette entière chez des amis plutôt qu’un dessert déjà découpé : le moment du partage fait partie de la fête.\n\nLa tradition de la fève est bien connue. Pour éviter qu’un objet dur ne soit avalé, proposez de tirer au sort la couronne à part, en particulier en présence d’enfants. Une galette maison est aussi une belle occasion de découvrir nos autres <a href=\"/fr/aquafaba-recettes/\">recettes à l’aquafaba</a>."
+      }
+     ]
+    },
+    "end": {
+     "faq": [
+      {
+       "question": "Peut-on faire une galette des rois sans œufs ?",
+       "answer": "Oui, choisissez une pâte feuilletée et une garniture conçues sans œufs. Une fine couche d’aquafaba liquide peut servir à badigeonner le dessus."
+      },
+      {
+       "question": "Faut-il fouetter l’aquafaba pour la dorure ?",
+       "answer": "Non. Pour badigeonner la pâte, utilisez-le liquide, directement au pinceau."
+      },
+      {
+       "question": "Puis-je remplacer les œufs de la frangipane par l’aquafaba ?",
+       "answer": "Ne faites pas une substitution automatique. Préférez une garniture végétale dont les proportions ont été établies pour cet usage."
+      },
+      {
+       "question": "La galette sans œufs est-elle forcément vegan ?",
+       "answer": "Non. Vérifiez notamment le beurre de la pâte, la garniture et les autres ingrédients."
+      },
+      {
+       "question": "Puis-je utiliser l’aquafaba en poudre ?",
+       "answer": "Oui, après reconstitution : 2 g de poudre dans 30 ml d’eau donnent 32 g d’aquafaba. Appliquez ensuite une fine couche au pinceau."
+      },
+      {
+       "question": "Quand déguster la galette des rois ?",
+       "answer": "L’Épiphanie est le 6 janvier. La galette se prête aussi aux goûters et réunions de famille pendant le mois de janvier."
+      }
+     ],
+     "cierre": "Faites de votre prochaine galette un rendez-vous gourmand. Retrouvez VERY AQUAFABA liquide ou en poudre pour vos dorures et vos envies de pâtisserie sans œufs, puis découvrez nos autres idées de desserts à partager.",
+     "anchors": []
+    }
+   }
+  },
+  "J-201": {
+   "id": 89086,
+   "lote": "session",
+   "model": "session",
+   "audience": "consumer",
+   "data": {
+    "intro": {
+     "title": "Desserts de Saint-Valentin sans œufs à partager",
+     "description": "Pour la Saint-Valentin, préparez une mousse au chocolat, des macarons, une pavlova ou de petites meringues sans œufs à partager avec VERY AQUAFABA.",
+     "h1": "Quatre desserts de Saint-Valentin sans œufs à partager",
+     "texto": "Une mousse au chocolat soyeuse, des macarons à offrir, une pavlova parsemée de fruits rouges ou de petites meringues à croquer : la Saint-Valentin se fête aussi sans œufs. Avec VERY AQUAFABA, vous pouvez préparer ces desserts en remplaçant les blancs d’œufs par une mousse végétale.\n\nLe 14 février, le plus beau cadeau est parfois celui que vous avez préparé vous-même. Un dessert au chocolat qui attend au frais pendant le dîner, une boîte de macarons entourée d’un ruban ou une pavlova que vous décorez ensemble : à chacun sa façon de célébrer. Vous n’avez pas besoin d’un grand menu pour créer un moment gourmand. Choisissez parmi nos recettes celle qui fera plaisir à la personne avec qui vous partagez la soirée, puis personnalisez la présentation. Et si vous n’arrivez pas à choisir, rien ne vous empêche de préparer une petite sélection de douceurs."
+    },
+    "content": {
+     "secciones": [
+      {
+       "h2": "Une mousse au chocolat pour les amoureux du cacao",
+       "texto": "Le plaisir commence à la première cuillerée : une texture aérienne, le goût du chocolat et quelques framboises pour apporter de la fraîcheur. Notre mousse au chocolat utilise 120 g d’aquafaba liquide froid, pour environ 6 portions. Le chocolat est incorporé à la mousse montée.\n\nPrésentez votre dessert dans de jolies verrines et laissez-le prendre au frais selon la recette. Au moment de servir, ajoutez quelques fruits ou des copeaux de chocolat. Si vous recevez des amis, adaptez la préparation au nombre de convives avec notre <a href=\"/fr/ressources/applications/mousse-au-chocolat/calculateur-quantites/\">calculateur de quantités</a>."
+      },
+      {
+       "h2": "Des macarons à glisser dans une jolie boîte",
+       "texto": "Des coques délicates, un cœur gourmand et un joli ruban : les macarons ont tout d’un cadeau fait avec attention. Notre recette de macarons à l’aquafaba prévoit 120 g d’aquafaba liquide froid pour environ 40 macarons garnis. Elle vous permet de retrouver le plaisir de cette pâtisserie sans avoir à séparer des œufs.\n\nPour apporter une note romantique, choisissez une garniture sans œufs à la framboise ou une autre saveur que votre destinataire affectionne. Conservez les proportions de la recette des coques. Rangez ensuite les macarons selon les exigences de la garniture choisie et ajoutez une petite carte au moment de les offrir."
+      },
+      {
+       "h2": "Une pavlova à terminer à deux",
+       "texto": "La pavlova est un dessert qui se dévoile à table. Une base de meringue, un nuage de garniture et des fruits rouges suffisent à créer une présentation pleine de charme. Notre pavlova utilise 150 g d’aquafaba liquide froid pour une base de 20 cm. Montez-le et façonnez la base en suivant la recette.\n\nPour une touche de couleur, pensez aux fraises ou aux framboises. Vous pouvez aussi choisir une garniture végétale pour obtenir un dessert vegan, à condition que les autres ingrédients le soient également. Gardez la base cuite à part de la garniture et assemblez le dessert juste avant de le partager."
+      },
+      {
+       "h2": "De petites meringues pour de grands moments",
+       "texto": "Il suffit parfois de quelques meringues croquantes avec le café pour terminer la soirée sur une note sucrée. Dans notre recette, environ 30 petites meringues se préparent avec 150 g d’aquafaba liquide froid. C’est une belle occasion de découvrir le plaisir de voir l’aquafaba se transformer en mousse.\n\nChoisissez la forme qui vous plaît, puis respectez les étapes de cuisson de la recette. Une fois les meringues refroidies, conservez-les au sec dans une boîte hermétique. Elles accompagneront les fruits, agrémenteront une assiette de dessert ou se glisseront dans un sachet à offrir. Un petit geste gourmand qui fait toujours plaisir."
+      }
+     ]
+    },
+    "end": {
+     "faq": [
+      {
+       "question": "Quel dessert sans œufs préparer à l’avance ?",
+       "answer": "La mousse au chocolat est une belle option, car elle doit prendre au frais. Suivez sa recette et ajoutez les décorations au moment de servir."
+      },
+      {
+       "question": "Quel dessert choisir pour découvrir l’aquafaba ?",
+       "answer": "Les petites meringues permettent d’observer la texture de la mousse avant de la pocher. Suivez notre recette pour la cuisson."
+      },
+      {
+       "question": "Quelle quantité d’aquafaba prévoir ?",
+       "answer": "Nos recettes de mousse et de macarons utilisent chacune 120 g d’aquafaba liquide froid. La pavlova et les petites meringues utilisent chacune 150 g."
+      },
+      {
+       "question": "Puis-je offrir des macarons sans œufs ?",
+       "answer": "Oui, préparez les coques selon notre recette et choisissez une garniture sans œufs. Adaptez la conservation à cette garniture."
+      },
+      {
+       "question": "Quand garnir la pavlova ?",
+       "answer": "Juste avant de servir. Garder la base cuite à part limite le contact prolongé avec l’humidité de la garniture."
+      },
+      {
+       "question": "Ces desserts sont-ils tous vegan ?",
+       "answer": "VERY AQUAFABA est végétal et sans œufs. Vérifiez aussi le chocolat, les garnitures et les décorations."
+      }
+     ],
+     "cierre": "Pour la Saint-Valentin, offrez un peu de gourmandise faite maison. Découvrez VERY AQUAFABA liquide ou en poudre et choisissez la recette qui vous inspire le plus. De la première mousse aux macarons à offrir, laissez votre prochaine création raconter quelque chose de vous.",
+     "anchors": [
+      {
+       "text": "Garder les meringues croquantes",
+       "url": "/fr/ressources/reference/garder-meringues-aquafaba-croquantes/"
+      }
+     ]
+    }
+   },
+   "cards": {
+    "title": "Quatre recettes pour la Saint-Valentin",
+    "items": [
+     {
+      "href": "/fr/aquafaba-recettes/mousse-au-chocolat/",
+      "image": "/wp-content/uploads/2025/09/AQUAFABA_RECIPES_HD_CHOCOLATE.webp",
+      "alt": "Mousse au chocolat à l’aquafaba",
+      "title": "Mousse au chocolat",
+      "text": "Chocolat soyeux et fruits rouges"
+     },
+     {
+      "href": "/fr/aquafaba-recettes/macarons/",
+      "image": "/wp-content/uploads/2025/09/AQUAFABA_RECIPES_HD_MACARON.webp",
+      "alt": "Macarons à l’aquafaba",
+      "title": "Macarons",
+      "text": "Un cadeau gourmand fait maison"
+     },
+     {
+      "href": "/fr/aquafaba-recettes/pavlova/",
+      "image": "/wp-content/uploads/2025/09/AQUAFABA_RECIPE_HDPLUS_PAVLOVA_UPSCALE.webp",
+      "alt": "Pavlova à l’aquafaba",
+      "title": "Pavlova",
+      "text": "Un dessert à partager"
+     },
+     {
+      "href": "/fr/aquafaba-recettes/meringues/",
+      "image": "/wp-content/uploads/2025/09/AQUAFABA_RECIPES_HD_LEMON-PIE.webp",
+      "alt": "Meringues à l’aquafaba",
+      "title": "Meringues",
+      "text": "Une petite douceur avec le café"
+     }
+    ]
+   }
+  }
+ },
+ "de": {
+  "J-103": {
+   "id": 89084,
+   "lote": "session",
+   "model": "session",
+   "audience": "consumer",
+   "data": {
+    "intro": {
+     "title": "Dreikönigskuchen ohne Ei: ein Stück Schweizer Tradition",
+     "description": "Backen Sie zum Dreikönigstag einen süssen Hefekranz ohne Ei. Entdecken Sie, wie Sie das Gebäck mit Aquafaba bestreichen und gemeinsam geniessen können.",
+     "h1": "Dreikönigskuchen ohne Ei für den 6. Januar",
+     "texto": "Ein Schweizer Dreikönigskuchen ohne Ei beginnt mit einem süssen Hefeteig, dessen Rezept bereits ohne Eier auskommt. Aus dem Teig formen Sie die typischen Brötchen rund um die Mitte. Mit flüssigem VERY AQUAFABA können Sie das Gebäck vor dem Backen bestreichen, statt dafür ein Ei aufzuschlagen.\n\nAm 6. Januar gehört der Dreikönigskuchen in vielen Schweizer Familien auf den Tisch. Der Duft von frisch gebackenem Hefeteig, die goldene Krone und die Spannung beim Verteilen der Brötchen machen das Gebäck zu einem besonderen Frühstück. Wer im neuen Jahr öfter pflanzlich backen möchte, findet hier einen schönen Anlass, Bekanntes neu zu entdecken. Die vertraute Form bleibt, ebenso die Freude am Teilen. Wählen Sie Ihren liebsten eifreien Hefeteig und machen Sie das Gebäck mit einem pflanzlichen Anstrich und einer persönlichen Note zum Mittelpunkt des Frühstücks."
+    },
+    "content": {
+     "secciones": [
+      {
+       "h2": "Ein Königskuchen, den man auseinanderzupfen kann",
+       "texto": "Der Schweizer Dreikönigskuchen ist kein Blätterteigkuchen wie die französische Galette. Seine runden Teigstücke ergeben ein gemeinsames Gebäck, von dem sich jeder ein Brötchen nehmen kann. Die Vegane Gesellschaft Schweiz zeigt in ihrem Rezept für veganen Dreikönigskuchen eine pflanzliche Variante dieser Tradition.\n\nDie Krone darf natürlich nicht fehlen. Stellen Sie den Kuchen in die Mitte des Tisches und servieren Sie Konfitüre oder andere Lieblingsaufstriche dazu. So entsteht aus einem Hefeteig ein Frühstück, bei dem die ganze Familie gerne etwas länger sitzen bleibt."
+      },
+      {
+       "h2": "Ein süsser Hefeteig als Grundlage",
+       "texto": "Wählen Sie ein erprobtes Rezept für süssen Hefeteig ohne Ei. Anregungen für ähnliche Gebäcke finden Sie bei unserer <a href=\"/de/ressourcen/ei-ersatz/brioche-ohne-eier/\">Brioche ohne Eier</a>. Bleiben Sie bei den Mengen und Gehzeiten Ihres gewählten Teigrezepts, denn Eier im Teig erfüllen andere Aufgaben als ein Ei zum Bestreichen.\n\nOb Sie Rosinen mögen oder das Gebäck lieber schlicht geniessen, können Sie bei der Wahl des Rezepts entscheiden. Formen Sie die einzelnen Teigstücke und setzen Sie sie entsprechend der Anleitung zusammen. Die typische Kranzform macht den Kuchen auch ohne aufwendige Dekoration festlich."
+      },
+      {
+       "h2": "Mit Aquafaba kommt der Kuchen in den Ofen",
+       "texto": "Für die Oberfläche brauchen Sie kein aufgeschlagenes Ei. Bestreichen Sie die aufgegangenen Teigstücke mit einer dünnen Schicht flüssigem VERY AQUAFABA. Ein Backpinsel reicht; die Flüssigkeit muss dafür nicht aufgeschlagen werden. Achten Sie darauf, dass sich in den Zwischenräumen keine Flüssigkeit sammelt.\n\nMit demselben Handgriff können Sie auch anderes <a href=\"/de/ressourcen/ei-ersatz/gebaeck-ohne-ei-bestreichen/\">Gebäck ohne Ei bestreichen</a>, etwa andere Hefeteiggebäcke. Wenn Sie lieber Aquafaba-Pulver vorrätig haben, rühren Sie zuerst 2 g Pulver mit 30 ml Wasser an: Das ergibt 32 g Aquafaba, so viel wie 32 g flüssiges. Backen Sie anschliessend nach Ihrem gewählten Teigrezept."
+      },
+      {
+       "h2": "Machen Sie aus dem Frühstück ein kleines Fest",
+       "texto": "Eine Papierkrone, eine Kanne Kaffee und ein noch leicht warmer Kuchen reichen für einen besonderen Morgen. Wer den Brauch mit einem versteckten König kennt, kann die Krone auch ausserhalb des Gebäcks verlosen. Das ist vor allem beim Essen mit Kindern eine gute Alternative zu einem harten Gegenstand im Teig.\n\nLegen Sie die Krone neben den Kuchen und lassen Sie alle selbst ein Stück wählen. Vielleicht wird daraus auch eine kleine Backtradition für den Januar: süsse Brötchen am Wochenende, Brioche zum Sonntagsfrühstück und neue <a href=\"/de/rezepte/\">Aquafaba-Rezepte</a>."
+      }
+     ]
+    },
+    "end": {
+     "faq": [
+      {
+       "question": "Kann ich Dreikönigskuchen ohne Ei backen?",
+       "answer": "Ja, wählen Sie einen eifreien süssen Hefeteig. Flüssiges Aquafaba eignet sich als pflanzlicher Anstrich vor dem Backen."
+      },
+      {
+       "question": "Muss ich Aquafaba zum Bestreichen aufschlagen?",
+       "answer": "Nein. Tragen Sie eine dünne Schicht flüssiges Aquafaba mit einem Backpinsel auf."
+      },
+      {
+       "question": "Kann ich Eier im Hefeteig einfach ersetzen?",
+       "answer": "Nicht pauschal. Verwenden Sie ein erprobtes eifreies Teigrezept, da Eier im Teig mehrere Funktionen erfüllen."
+      },
+      {
+       "question": "Ist ein Dreikönigskuchen ohne Ei vegan?",
+       "answer": "Nur wenn auch Milch, Butter und alle übrigen Zutaten pflanzlich sind. Prüfen Sie die Zutaten Ihres Rezepts."
+      },
+      {
+       "question": "Kann ich Aquafaba-Pulver verwenden?",
+       "answer": "Ja. Rühren Sie 2 g Pulver mit 30 ml Wasser an und bestreichen Sie das Gebäck mit dem angerührten Aquafaba."
+      },
+      {
+       "question": "Wann wird der Schweizer Dreikönigskuchen gegessen?",
+       "answer": "Traditionell am 6. Januar. Das süsse Hefegebäck passt auch zu anderen gemeinsamen Frühstücken."
+      }
+     ],
+     "cierre": "Holen Sie sich ein Stück Schweizer Backtradition nach Hause. Entdecken Sie VERY AQUAFABA als flüssiges Produkt oder Pulver für Ihre nächsten eifreien Backideen, vom Dreikönigskuchen bis zur Brioche. So haben Sie eine pflanzliche Alternative für den nächsten gemütlichen Backmorgen griffbereit.",
+     "anchors": []
+    }
+   }
+  },
+  "J-201": {
+   "id": 89087,
+   "lote": "session",
+   "model": "session",
+   "audience": "consumer",
+   "data": {
+    "intro": {
+     "title": "Valentinstag: Desserts ohne Ei zum Verlieben",
+     "description": "Überraschen Sie zum Valentinstag mit Schokoladenmousse, Macarons, Pavlova oder kleinen Baisers ohne Ei. Entdecken Sie süße Rezeptideen mit VERY AQUAFABA.",
+     "h1": "Vier Desserts ohne Ei zum Verlieben am Valentinstag",
+     "texto": "Eine luftige Schokoladenmousse, selbst gebackene Macarons, eine Pavlova mit Beeren oder kleine Baisers: Mit VERY AQUAFABA können Sie diese Desserts auch ohne Eiklar zubereiten. Die pflanzliche Alternative lässt sich für unsere Rezepte aufschlagen und eröffnet Ihnen viele Möglichkeiten für einen süßen Valentinstag.\n\nAm 14. Februar muss es nicht unbedingt ein großer Blumenstrauß sein. Vielleicht freut sich Ihr Lieblingsmensch über eine kleine Schachtel mit Macarons oder ein Glas Schokoladenmousse, das nach dem Essen schon auf Sie wartet. Auch gemeinsames Backen kann ein schönes Geschenk sein. Stellen Sie die Zutaten bereit, suchen Sie sich ein Rezept aus und überlegen Sie, mit welchen Früchten oder welcher Füllung Sie dem Dessert eine persönliche Note geben. Ob Sie einen Abend zu zweit planen oder Freunde einladen, bei diesen vier Ideen steht die Freude am Genuss im Mittelpunkt."
+    },
+    "content": {
+     "secciones": [
+      {
+       "h2": "Schokoladenmousse für einen gemütlichen Abend",
+       "texto": "Intensiver Schokoladengeschmack, eine luftige Textur und ein paar frische Himbeeren machen aus einer Mousse ein Dessert, das ganz ohne große Dekoration auskommt. Unsere Schokoladenmousse braucht 120 g gekühltes flüssiges Aquafaba für etwa 6 Portionen. Die aufgeschlagene Masse wird mit Schokolade verbunden.\n\nFüllen Sie die Mousse in schöne Dessertgläser und lassen Sie sie nach Rezept kalt werden. Vor dem Servieren können Sie Schokoladenraspel oder Beeren hinzufügen. Wenn Sie für mehrere Gäste planen, rechnen Sie die Mengen mit dem <a href=\"/de/ressourcen/anwendungen/schokoladenmousse/mengenrechner/\">Mengenrechner für Schokoladenmousse</a> aus."
+      },
+      {
+       "h2": "Macarons als kleines Geschenk aus der Küche",
+       "texto": "Eine Schachtel selbst gebackener Macarons ist ein Geschenk mit persönlicher Note. Die feinen Mandelschalen lassen viel Raum für eine Lieblingsfüllung. Unser Macaron-Rezept verwendet 120 g gekühltes flüssiges Aquafaba für etwa 40 gefüllte Macarons. Aufgeschlagen bildet es die Grundlage für die Schalen.\n\nEine Füllung mit Himbeeren oder eine hübsche Schleife um die Schachtel bringt Farbe in den Valentinstag. Wählen Sie eine eifreie Füllung, die Sie mögen, und lassen Sie das Rezept für die Schalen unverändert. Bewahren Sie die fertigen Macarons passend zur Füllung auf und legen Sie beim Verschenken eine kleine persönliche Nachricht dazu."
+      },
+      {
+       "h2": "Pavlova mit Beeren zum gemeinsamen Genießen",
+       "texto": "Eine Pavlova darf in der Mitte des Tisches stehen. Auf den gebackenen Baiserboden kommen eine cremige Garnitur und Früchte, die Sie besonders mögen. Für einen Pavlovaboden von 20 cm braucht unser Rezept 150 g gekühltes flüssiges Aquafaba. Schlagen und formen Sie die Masse nach der Anleitung.\n\nErdbeeren und Himbeeren sorgen für eine schöne Farbe. Wer das Dessert vegan zubereiten möchte, wählt auch die Garnitur und alle weiteren Zutaten pflanzlich. Stellen Sie den gebackenen Boden zunächst ohne Belag bereit. Kurz vor dem Essen können Sie die Pavlova gemeinsam dekorieren und dann direkt das erste Stück genießen."
+      },
+      {
+       "h2": "Kleine Baisers für süße Augenblicke",
+       "texto": "Manchmal ist ein kleines Gebäck genau das Richtige zum Abschluss eines schönen Abends. Servieren Sie Baisers zum Kaffee, neben einer Schale Beeren oder in einer Schachtel zum Mitnehmen. Für etwa 30 kleine Baisers verwendet unser Rezept 150 g gekühltes flüssiges Aquafaba. Dabei lässt sich besonders schön beobachten, wie aus der Flüssigkeit ein aufgeschlagener Schaum entsteht.\n\nSpritzen Sie die Masse in Ihre Lieblingsformen und backen Sie die Baisers nach Rezept. Nach dem Abkühlen gehören sie in einen trockenen, luftdichten Behälter. So haben Sie eine kleine Aufmerksamkeit für den Valentinstag oder eine Ergänzung für Ihren gemeinsamen Dessertteller vorbereitet."
+      }
+     ]
+    },
+    "end": {
+     "faq": [
+      {
+       "question": "Welches Dessert ohne Ei kann ich vorbereiten?",
+       "answer": "Schokoladenmousse ist eine schöne Wahl, weil sie im Kühlschrank fest werden muss. Halten Sie sich an das Rezept und dekorieren Sie sie erst zum Servieren."
+      },
+      {
+       "question": "Welches Rezept eignet sich zum Einstieg mit Aquafaba?",
+       "answer": "Kleine Baisers zeigen gut, wie sich Aquafaba aufschlagen lässt. Folgen Sie beim Backen dem Rezept."
+      },
+      {
+       "question": "Wie viel Aquafaba brauche ich für die Desserts?",
+       "answer": "Unsere Rezepte für Mousse und Macarons verwenden je 120 g gekühltes flüssiges Aquafaba. Pavlovaboden und kleine Baisers benötigen je 150 g."
+      },
+      {
+       "question": "Kann ich Macarons ohne Ei verschenken?",
+       "answer": "Ja. Backen Sie die Schalen nach unserem Rezept und wählen Sie eine eifreie Füllung. Richten Sie die Aufbewahrung nach der Füllung."
+      },
+      {
+       "question": "Wann sollte ich meine Pavlova belegen?",
+       "answer": "Am besten kurz vor dem Servieren. So kommt der gebackene Boden nicht unnötig lange mit Feuchtigkeit in Kontakt."
+      },
+      {
+       "question": "Sind die Desserts auch vegan?",
+       "answer": "VERY AQUAFABA ist pflanzlich und eifrei. Achten Sie außerdem auf die Zutaten der Schokolade, Füllungen und Garnituren."
+      }
+     ],
+     "cierre": "Verschenken Sie zum Valentinstag etwas Selbstgemachtes. Entdecken Sie flüssiges VERY AQUAFABA oder die Pulvervariante, wählen Sie Ihr Lieblingsrezept und bereiten Sie einen süßen Moment zum Teilen vor. Vielleicht wird daraus sogar ein neues Lieblingsdessert für viele weitere gemeinsame Abende.",
+     "anchors": [
+      {
+       "text": "Aquafaba-Baisers knusprig halten",
+       "url": "/de/ressourcen/wissen/aquafaba-baisers-knusprig-halten/"
+      }
+     ]
+    }
+   },
+   "cards": {
+    "title": "Vier Rezepte für den Valentinstag",
+    "items": [
+     {
+      "href": "/de/rezepte/schokoladenmousse/",
+      "image": "/wp-content/uploads/2025/09/AQUAFABA_RECIPES_HD_CHOCOLATE.webp",
+      "alt": "Schokoladenmousse mit Aquafaba",
+      "title": "Schokoladenmousse",
+      "text": "Luftige Schokolade mit Beeren"
+     },
+     {
+      "href": "/de/rezepte/macarons/",
+      "image": "/wp-content/uploads/2025/09/AQUAFABA_RECIPES_HD_MACARON.webp",
+      "alt": "Macarons mit Aquafaba",
+      "title": "Macarons",
+      "text": "Ein selbst gebackenes Geschenk"
+     },
+     {
+      "href": "/de/rezepte/pavlova/",
+      "image": "/wp-content/uploads/2025/09/AQUAFABA_RECIPE_HDPLUS_PAVLOVA_UPSCALE.webp",
+      "alt": "Pavlova mit Aquafaba",
+      "title": "Pavlova",
+      "text": "Ein Dessert zum Teilen"
+     },
+     {
+      "href": "/de/rezepte/baiser/",
+      "image": "/wp-content/uploads/2025/09/AQUAFABA_RECIPES_HD_LEMON-PIE.webp",
+      "alt": "Baisers mit Aquafaba",
+      "title": "Baisers",
+      "text": "Eine kleine Süßigkeit zum Kaffee"
+     }
+    ]
+   }
+  }
+ },
+ "nl": {
+  "J-104": {
+   "id": 89085,
+   "lote": "session",
+   "model": "session",
+   "audience": "consumer",
+   "data": {
+    "intro": {
+     "title": "Driekoningentaart zonder ei: feestelijk en krokant",
+     "description": "Vier Driekoningen met een taart zonder ei: krokant bladerdeeg, een heerlijke amandelvulling en een plantaardige afwerking met aquafaba voor het feest.",
+     "h1": "Een feestelijke driekoningentaart zonder ei",
+     "texto": "Een krokante driekoningentaart met een zachte amandelvulling hoeft geen ei te bevatten. Kies een eivrij bladerdeeg en een beproefde vulling zonder ei, en gebruik vloeibare VERY AQUAFABA om de bovenkant vóór het bakken lichtjes te bestrijken.\n\nOp 6 januari is de driekoningentaart in Vlaanderen een mooie reden om nog eens samen rond de tafel te zitten. De geur van amandelen uit de oven, een papieren kroon en het eerste stuk dat wordt aangesneden: het zijn kleine dingen die van een gewone namiddag een feest maken. Wie vaker plantaardig wil bakken, kan bij die vertrouwde traditie beginnen. De taart hoeft er niet anders uit te zien om zonder ei op tafel te komen. Met een goede basis en een paar mooie afwerkingen maakt u er een gebak van dat past bij een gezellige koffietafel of een bezoek aan vrienden."
+    },
+    "content": {
+     "secciones": [
+      {
+       "h2": "De Vlaamse klassieker op uw eigen tafel",
+       "texto": "Dagelijkse kost van VRT beschrijft de driekoningentaart als een traditioneel gebak voor 6 januari, met bladerdeeg en een amandelachtige vulling. Dat zijn de kenmerken die het gebak herkenbaar maken. De klassieke bereiding bevat ei; voor uw eivrije versie kiest u daarom een andere, passende vulling.\n\nHet mooie aan deze taart is dat u aan de buitenkant maar weinig hoeft te veranderen. Een ronde vorm, een mooi patroon in het deeg en een kroon naast het gebak maken meteen duidelijk welke gelegenheid u viert. Serveer er koffie of thee bij."
+      },
+      {
+       "h2": "De zachte amandelvulling onder het bladerdeeg",
+       "texto": "Ga op zoek naar een recept voor frangipane of amandelcrème zonder ei dat voor bladerdeeg is bedoeld. De plantaardige galette van Vegan Pratique is een voorbeeld van zo'n bereiding. Gebruik de verhoudingen van het gekozen recept in plaats van de eieren in een klassieke vulling zomaar weg te laten.\n\nVerdeel de vulling over de bodem en houd de randen vrij, zodat u het bovenste vel deeg goed kunt sluiten. Wie van amandelen houdt, hoeft niet veel extra's te bedenken. Een paar mooie lijnen in het bladerdeeg geven de taart al een feestelijke uitstraling."
+      },
+      {
+       "h2": "Een plantaardige afwerking met aquafaba",
+       "texto": "Voor het bestrijken van het deeg hoeft u geen ei open te breken. Breng met een bakkwast een dun laagje vloeibare VERY AQUAFABA aan op de bovenkant van de taart. Laat het vocht niet langs de zijkanten van het bladerdeeg lopen. Aquafaba opkloppen is voor deze toepassing niet nodig.\n\nOp dezelfde manier kunt u ook ander <a href=\"/nl/bronnen/ei-vervanger/gebak-bestrijken-met-aquafaba/\">gebak bestrijken met aquafaba</a>. Hebt u liever aquafabapoeder in de voorraadkast? Maak dan eerst 2 g poeder aan met 30 ml water: dat geeft 32 g aquafaba, evenveel als 32 g vloeibare. Volg voor het bakken de instructies van uw gekozen taartrecept."
+      },
+      {
+       "h2": "Wie krijgt vandaag de kroon?",
+       "texto": "Breng de hele taart naar de koffietafel in plaats van de stukken vooraf te verdelen. Een papieren kroon naast het gebak zorgt voor de herkenbare driekoningensfeer. U kunt de koning of koningin buiten de taart om loten, zeker wanneer er kinderen mee-eten. Zo hoeft er geen hard voorwerp in het gebak te zitten.\n\nEen zelfgebakken driekoningentaart is ook een fijn cadeau wanneer u bij familie op bezoek gaat. En als u nog aquafaba in huis hebt, vindt u in onze <a href=\"/nl/aquafaba-recepten/\">aquafabarecepten</a> volop inspiratie voor de volgende baknamiddag, van meringues tot andere feestelijke gebakjes."
+      }
+     ]
+    },
+    "end": {
+     "faq": [
+      {
+       "question": "Kan ik driekoningentaart zonder ei maken?",
+       "answer": "Ja, met eivrij bladerdeeg en een vulling die zonder ei is ontwikkeld. Vloeibare aquafaba kan dienen als plantaardige bestrijking."
+      },
+      {
+       "question": "Moet ik aquafaba opkloppen om de taart te bestrijken?",
+       "answer": "Nee. U kunt een dun laagje vloeibare aquafaba gebruiken om het deeg te bestrijken."
+      },
+      {
+       "question": "Kan ik alle eieren in de amandelvulling vervangen door aquafaba?",
+       "answer": "Gebruik liever een beproefde eivrije vulling. De functie van ei in de vulling verschilt van die van het ei waarmee u de bovenkant bestrijkt."
+      },
+      {
+       "question": "Is driekoningentaart zonder ei altijd vegan?",
+       "answer": "Nee, controleer ook boter en eventuele andere dierlijke ingrediënten in het deeg en de vulling."
+      },
+      {
+       "question": "Kan ik aquafabapoeder gebruiken?",
+       "answer": "Ja, maak eerst 2 g poeder aan met 30 ml water. Gebruik die aquafaba om het gebak te bestrijken."
+      },
+      {
+       "question": "Wanneer eten we driekoningentaart?",
+       "answer": "Traditioneel op 6 januari. De taart is ook een feestelijke keuze voor een winterse koffietafel."
+      }
+     ],
+     "cierre": "Zet deze Driekoningen iets bijzonders op tafel. Ontdek de vloeibare VERY AQUAFABA of de poedervariant voor uw eivrije bakplannen en laat u inspireren door onze andere recepten. Van de eerste taart tot de volgende koffietafel: er valt nog zoveel lekkers te ontdekken.",
+     "anchors": [
+      {
+       "text": "Brioche zonder ei",
+       "url": "/nl/bronnen/ei-vervanger/brioche-zonder-ei/"
+      }
+     ]
+    }
+   }
+  },
+  "J-201": {
+   "id": 89088,
+   "lote": "session",
+   "model": "session",
+   "audience": "consumer",
+   "data": {
+    "intro": {
+     "title": "Valentijnsdesserts zonder ei om verliefd op te worden",
+     "description": "Verras uw geliefde met chocolademousse, zelfgemaakte macarons, een pavlova vol rood fruit of kleine meringues zonder ei. Bak iets bijzonders met VERY AQUAFABA.",
+     "h1": "Vier valentijnsdesserts zonder ei om samen van te genieten",
+     "texto": "Een luchtige chocolademousse, een doosje zelfgemaakte macarons, een pavlova met rood fruit of kleine meringues: ook zonder ei maakt u van Valentijnsdag een heerlijk moment. Met VERY AQUAFABA kunt u het opgeklopte eiwit in deze recepten vervangen door een plantaardig schuim.\n\nOp 14 februari hoeft u niet ver te zoeken naar een persoonlijk cadeau. Misschien verrast u iemand met een chocoladedessert, serveert u een dessert in de mooiste glazen die u in huis hebt of bakt u samen iets nieuws. Het plezier zit net zo goed in de voorbereiding als in de eerste hap. Kies uit onze vier recepten en bedenk hoe u het dessert uw eigen stijl geeft. Een paar frambozen, een mooi bord of een handgeschreven kaartje kunnen al genoeg zijn om van iets lekkers een bijzonder gebaar te maken."
+    },
+    "content": {
+     "secciones": [
+      {
+       "h2": "Een chocolademousse voor liefhebbers van chocolade",
+       "texto": "Een zachte lepel chocolademousse met een paar frisse frambozen is een fijne afsluiter van een etentje. Voor onze chocolademousse gebruikt u 120 g gekoelde vloeibare aquafaba, goed voor ongeveer 6 porties. De opgeklopte aquafaba vormt samen met chocolade de mousse.\n\nVerdeel de mousse over mooie glazen en laat ze volgens het recept opstijven in de koelkast. Vlak voor het serveren kunt u wat geschaafde chocolade of rood fruit toevoegen. Maakt u ook een dessert voor vrienden? Met de <a href=\"/nl/bronnen/toepassingen/chocolademousse/hoeveelheden-berekenen/\">hoeveelhedencalculator voor chocolademousse</a> stemt u de ingrediënten af op uw gezelschap."
+      },
+      {
+       "h2": "Een doosje macarons met een persoonlijk tintje",
+       "texto": "Met hun fijne schelpen van amandelmeel en een heerlijke vulling zijn macarons een mooi cadeau om zelf te maken. Voor ongeveer 40 gevulde macarons gebruikt ons recept 120 g gekoelde vloeibare aquafaba. Het opgeklopte schuim vormt de basis, waarna u het recept volgt voor de verdere bereiding.\n\nKies bijvoorbeeld een eivrije frambozenvulling of de smaak waar uw geliefde het meest van houdt. Een roze lint om het doosje geeft het cadeau meteen een feestelijk karakter, zonder dat u de samenstelling van het beslag hoeft aan te passen. Bewaar de macarons volgens de aanwijzingen voor de gekozen vulling en voeg bij het geven een persoonlijke boodschap toe."
+      },
+      {
+       "h2": "Pavlova om samen af te werken",
+       "texto": "Een pavlova nodigt uit om samen aan tafel te genieten. Denk aan een krokante meringuebodem met een romige topping en een handvol aardbeien of frambozen. Voor een bodem van 20 cm gebruikt u 150 g gekoelde vloeibare aquafaba. Volg de bereiding voor het opkloppen, vormen en bakken.\n\nKies een topping die bij uw smaak past. Voor een volledig vegan dessert kiest u ook de topping en alle andere ingrediënten plantaardig. Houd de gebakken bodem apart tot het dessert op tafel komt. Dan kunt u samen het fruit verdelen en de pavlova aansnijden. Zo wordt zelfs de afwerking onderdeel van het etentje."
+      },
+      {
+       "h2": "Kleine meringues voor een groot gebaar",
+       "texto": "Een paar meringues bij de koffie of naast een schaaltje aardbeien kunnen net zo feestelijk zijn als een grote taart. Voor ongeveer 30 kleine meringues gebruikt ons recept 150 g gekoelde vloeibare aquafaba. Het is een mooie kennismaking met aquafaba, omdat u tijdens het opkloppen het schuim ziet ontstaan.\n\nSpuit de meringues in vormen die u mooi vindt en houd de bakaanwijzingen van het recept aan. Laat ze volledig afkoelen en bewaar ze droog in een luchtdichte doos. Serveer ze op een klein dessertbord of verpak ze als cadeautje. Een zoete verrassing hoeft immers niet groot te zijn."
+      }
+     ]
+    },
+    "end": {
+     "faq": [
+      {
+       "question": "Welk valentijnsdessert kan ik vooraf maken?",
+       "answer": "Chocolademousse is een fijne keuze omdat ze moet opstijven in de koelkast. Volg het recept en voeg de decoratie vlak voor het serveren toe."
+      },
+      {
+       "question": "Met welk recept kan ik aquafaba leren gebruiken?",
+       "answer": "Kleine meringues laten goed zien hoe aquafaba schuimt bij het opkloppen. Volg de bakinstructies van het recept."
+      },
+      {
+       "question": "Hoeveel aquafaba heb ik nodig?",
+       "answer": "Onze recepten voor chocolademousse en macarons gebruiken elk 120 g gekoelde vloeibare aquafaba. De pavlovabodem en kleine meringues gebruiken elk 150 g."
+      },
+      {
+       "question": "Kan ik macarons zonder ei cadeau geven?",
+       "answer": "Ja, gebruik onze schelpen en kies een eivrije vulling. Bewaar de afgewerkte macarons volgens de aanwijzingen voor de vulling."
+      },
+      {
+       "question": "Wanneer kan ik mijn pavlova het beste afwerken?",
+       "answer": "Vlak voor het serveren. Zo komt de gebakken meringue niet onnodig lang in contact met vocht uit fruit of topping."
+      },
+      {
+       "question": "Zijn deze desserts ook vegan?",
+       "answer": "VERY AQUAFABA is plantaardig en bevat geen ei. Kies daarnaast passende chocolade, vullingen, toppings en decoraties."
+      }
+     ],
+     "cierre": "Maak deze Valentijnsdag iets lekkers om te delen. Ontdek vloeibare VERY AQUAFABA of aquafabapoeder en kies het recept waar u het meeste zin in hebt. Van een eerste chocolademousse tot een doosje macarons: geef uw volgende dessert een persoonlijk tintje.",
+     "anchors": [
+      {
+       "text": "Meringues knapperig houden",
+       "url": "/nl/bronnen/kennis/meringues-met-aquafaba-knapperig-houden/"
+      }
+     ]
+    }
+   },
+   "cards": {
+    "title": "Vier recepten voor Valentijnsdag",
+    "items": [
+     {
+      "href": "/nl/aquafaba-recepten/chocolademousse/",
+      "image": "/wp-content/uploads/2025/09/AQUAFABA_RECIPES_HD_CHOCOLATE.webp",
+      "alt": "Chocolademousse met aquafaba",
+      "title": "Chocolademousse",
+      "text": "Luchtige chocolade met rood fruit"
+     },
+     {
+      "href": "/nl/aquafaba-recepten/macarons/",
+      "image": "/wp-content/uploads/2025/09/AQUAFABA_RECIPES_HD_MACARON.webp",
+      "alt": "Macarons met aquafaba",
+      "title": "Macarons",
+      "text": "Een zelfgemaakt cadeautje"
+     },
+     {
+      "href": "/nl/aquafaba-recepten/pavlova/",
+      "image": "/wp-content/uploads/2025/09/AQUAFABA_RECIPE_HDPLUS_PAVLOVA_UPSCALE.webp",
+      "alt": "Pavlova met aquafaba",
+      "title": "Pavlova",
+      "text": "Een dessert om te delen"
+     },
+     {
+      "href": "/nl/aquafaba-recepten/aquafaba-meringues/",
+      "image": "/wp-content/uploads/2025/09/AQUAFABA_RECIPES_HD_LEMON-PIE.webp",
+      "alt": "Meringues met aquafaba",
+      "title": "Meringues",
+      "text": "Iets zoets bij de koffie"
+     }
+    ]
+   }
+  }
+ }
+}

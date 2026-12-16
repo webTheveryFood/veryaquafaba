@@ -1037,10 +1037,12 @@
 .va-cocktail-cards strong { display: block; font-family: din-condensed, sans-serif; font-weight: 400; font-size: 24px; letter-spacing: .04em; text-transform: uppercase; }
 .va-cocktail-cards span { display: block; font-size: 16px; line-height: 1.35; }
 .va-cocktail-cards a:hover strong { color: #e0531f; }
+/* Four cards (the Valentine's recipes) sit on one row. */
+.va-cocktail-cards ul:has(> li:nth-child(4):last-child) { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .va-guide-related ul:has(> li:nth-child(9)) { columns: 2; column-gap: 32px; }
 .va-guide-related ul:has(> li:nth-child(9)) li { break-inside: avoid; }
 @media (max-width: 620px) {
-  .va-cocktail-cards ul { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .va-cocktail-cards ul, .va-cocktail-cards ul:has(> li:nth-child(4):last-child) { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
   .va-cocktail-cards strong { font-size: 20px; }
   .va-guide-related ul:has(> li:nth-child(9)) { columns: 1; }
 }

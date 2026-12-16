@@ -94,6 +94,21 @@ const FEST_IN = {
 };
 for (const [route, ids] of Object.entries(FEST_IN)) IN[route] = [...(IN[route] || []), ...ids];
 
+// January and February (10 December 2026): king cake has one id per language, so each donor lists the four and shows the
+// one of its own language; Valentine's desserts from the four recipe guides.
+const KING_CAKE = ['J-101', 'J-102', 'J-103', 'J-104'];
+const JAN_IN = {
+  '/resources/applications/baking/': KING_CAKE,
+  '/resources/egg-substitutes/whole-egg/': KING_CAKE,
+  '/resources/egg-substitutes/vegan-egg-wash/': KING_CAKE,
+  '/resources/egg-substitutes/egg-free-brioche/': KING_CAKE,
+  '/resources/applications/meringue/': ['J-201'],
+  '/resources/applications/chocolate-mousse/': ['J-201'],
+  '/resources/applications/macarons/': ['J-201'],
+  '/resources/applications/pavlova/': ['J-201'],
+};
+for (const [route, ids] of Object.entries(JAN_IN)) IN[route] = [...(IN[route] || []), ...ids];
+
 // The hub links that close a Go further list; the new pages go in before them.
 const GENERIC = new Set(['/buy-aquafaba/', '/aquafaba-recipes/', RESOURCES_ROOTS.en, APPLICATION_ROOTS.en, TOOLS_ROOTS.en, ...Object.values(SECTION_ROOTS).map((s) => s.en)]);
 
