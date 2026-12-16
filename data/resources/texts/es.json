@@ -6,12 +6,16 @@
   "data": {
    "intro": {
     "title": "Comprar aquafaba: cómo pedir VERY AQUAFABA",
-    "description": "VERY AQUAFABA, líquida o en polvo, se pide con una consulta para su casa, bar, restaurante u obrador. Indique su país y le respondemos en dos días hábiles.",
+    "description": "VERY AQUAFABA se compra online en seis países y se pide con una consulta desde cualquier otro, para su casa, bar u obrador. Respuesta en dos días hábiles.",
     "h1": "¿Dónde comprar VERY AQUAFABA en España?",
-    "texto": "VERY AQUAFABA se pide con una consulta en el formulario de abajo: indique su país y le respondemos en <strong>dos días hábiles</strong>, tanto si cocina en casa como si compra para un bar, restaurante u obrador.\n\nVERY AQUAFABA es aquafaba de cocción de garbanzo filtrada y estandarizada, lista para usar en formato líquido o en polvo. El líquido de 1 L equivale a 33 claras de huevo. Esta guía explica cómo enviarnos su consulta, qué datos conviene incluir, qué formato puede encajar según el transporte y cómo conservar el producto cuando lo reciba."
+    "texto": "En Estados Unidos, Alemania, Austria, Francia, Suiza y Canadá, VERY AQUAFABA se compra online, en la tienda que la vende en su país. Desde cualquier otro país, se pide con una consulta en el formulario de abajo: indique su país y le respondemos en <strong>dos días hábiles</strong>, tanto si cocina en casa como si compra para un bar, restaurante u obrador.\n\nVERY AQUAFABA es aquafaba de cocción de garbanzo filtrada y estandarizada, lista para usar en formato líquido o en polvo. El líquido de 1 L equivale a 33 claras de huevo. Esta guía explica cómo enviarnos su consulta, qué datos conviene incluir, qué formato puede encajar según el transporte y cómo conservar el producto cuando lo reciba."
    },
    "content": {
     "secciones": [
+     {
+      "h2": "¿Hay una tienda online en su país?",
+      "texto": "En seis países, VERY AQUAFABA se compra online: el Tetrapak de 1 L de la líquida y la bolsa de 200 g del polvo. Pulse la tienda de su país para comprarla. Desde cualquier otro país, o para los formatos grandes, envíe su consulta con el formulario de abajo.\n\n<table class=\"va-guide-grid va-guide-grid--wrap\">\n<thead><tr><th scope=\"col\">País</th><th scope=\"col\">Dónde comprar</th></tr></thead>\n<tbody><tr><td data-label=\"País\">Estados Unidos</td><td data-label=\"Dónde comprar\">Amazon</td></tr>\n<tr><td data-label=\"País\">Alemania y Austria</td><td data-label=\"Dónde comprar\">Amazon Alemania</td></tr>\n<tr><td data-label=\"País\">Francia</td><td data-label=\"Dónde comprar\">InstantChef</td></tr>\n<tr><td data-label=\"País\">Suiza</td><td data-label=\"Dónde comprar\">Siradis</td></tr>\n<tr><td data-label=\"País\">Canadá</td><td data-label=\"Dónde comprar\">Qualifirst</td></tr>\n<tr><td data-label=\"País\">Cualquier otro país</td><td data-label=\"Dónde comprar\"><a href=\"#enquiry-form\">El formulario de consulta de abajo</a></td></tr></tbody>\n</table>"
+     },
      {
       "h2": "¿Qué formulario le corresponde?",
       "texto": "Atendemos cada pedido a partir de una consulta. Si compra para su cocina en casa o tiene una consulta general, puede usar el formulario de contacto de abajo.\n\nSi necesita VERY AQUAFABA para un bar, restaurante u obrador, use el formulario de consulta profesional. Indique el uso que va a darle para que podamos orientarle sobre el formato disponible. Puede conocer el proceso para <a href=\"/es/recursos/profesionales/probar-y-pedir/\">probar y pedir VERY AQUAFABA para su producción</a> antes de enviar los datos.\n\nLe responderemos en dos días hábiles. Los formatos grandes se cotizan para su proyecto, con la ficha técnica, el pedido mínimo y el plazo de entrega."
@@ -34,7 +38,11 @@
     "faq": [
      {
       "question": "¿Puedo pedir VERY AQUAFABA desde mi país?",
-      "answer": "Envíe su consulta con el formulario de abajo y díganos desde qué país la pide: le respondemos con la forma de hacérsela llegar."
+      "answer": "Sí. En Estados Unidos, Alemania, Austria, Francia, Suiza y Canadá puede comprarla online. Desde cualquier otro país, envíe su consulta con el formulario de abajo y díganos desde dónde la pide: le respondemos con la forma de hacérsela llegar."
+     },
+     {
+      "question": "¿Dónde compro VERY AQUAFABA online?",
+      "answer": "En Amazon en Estados Unidos, en Amazon Alemania desde Alemania y Austria, en InstantChef en Francia, en Siradis en Suiza y en Qualifirst en Canadá. Las tiendas venden el Tetrapak de 1 L y la bolsa de 200 g; los formatos grandes se piden con una consulta."
      },
      {
       "question": "¿Cuánto tardan en responder a mi consulta?",

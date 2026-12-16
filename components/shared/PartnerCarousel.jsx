@@ -100,9 +100,7 @@ export default function PartnerCarousel({ partners }) {
     <div className="carousel-wrapper">
       <div className="my-carousel" ref={carouselRef}>
         {partners.map((partner) => {
-          // A logo with a page of the site behind it (the Spanish home: the contact form) is not a shop.
-          const own = partner.href.startsWith('/');
-          const { href, external } = partner.label === 'Amazon' && !own ? amazonLink(partner, country) : { href: partner.href, external: !own };
+          const { href, external } = partner.label === 'Amazon' ? amazonLink(partner, country) : { href: partner.href, external: true };
           return (
             <div className="item" key={partner.label}>
               <a href={purchaseHref(href, null)} target={external ? '_blank' : undefined} rel={external ? 'noreferrer' : undefined} data-goal={purchaseGoal(href) || undefined}>

@@ -172,6 +172,82 @@ export const buyEs = {
       "href": "#contact"
     }
   },
+  "howToBuy": {
+    "title": "CÓMO COMPRAR",
+    "subtitle": "Encuentre VERY AQUAFABA a través de nuestros distribuidores",
+    "partners": [
+      {
+        "label": "Amazon",
+        "href": "https://www.amazon.de/-/en/stores/theVERYfoodco/page/1B4E41E4-41CA-407B-9161-184E81D46374?is_byline_deeplink=true&deeplink=1B4E41E4-41CA-407B-9161-184E81D46374&redirect_store_id=1B4E41E4-41CA-407B-9161-184E81D46374&lp_asin=B0FL2TKK34&ref_=ast_bln",
+        "image": "/wp-content/uploads/2025/09/Logo_amazon.webp"
+      },
+      {
+        "label": "Ankorstore",
+        "href": "https://fr.ankorstore.com/login?previous=/brand/the-very-food-48843/extrait-de-pois-chiche-pour-remplacer-le-blanc-doeuf-very-aquafaba-1l-tba-5429281",
+        "image": "/wp-content/uploads/2025/09/Logo_Ankorstore.webp"
+      },
+      {
+        "label": "Instantchef",
+        "href": "https://instantchef.com/products/aquafaba-1l",
+        "image": "/wp-content/uploads/2025/09/Logo_Instant-Chef.webp"
+      },
+      {
+        "label": "Maison-Medelys",
+        "href": "https://pro.medelys.fr/products/aquafaba-1l",
+        "image": "/wp-content/uploads/2025/09/Logo_Maison-Medelys_2.webp"
+      },
+      {
+        "label": "The-cocktailist",
+        "href": "https://thecocktailist.fr/produits/aquafaba-cocktails/",
+        "image": "/wp-content/uploads/2025/09/Logo_The-cocktailist-.webp"
+      },
+      {
+        "label": "JMillet",
+        "href": "https://milliet.fr/ProduitRecherche.aspx?Google=44519#",
+        "image": "/wp-content/uploads/2025/09/Logo_JMillet_2.webp"
+      },
+      {
+        "label": "Qualifirst",
+        "href": "https://www.qualifirst.com/fr_CA/food/preserving_and_balancing_agents/vegan-egg-white-substitute-l-28440?srsltid=AfmBOoqkjbQkuL8frin-nPji0vkm0og6AzX7JiB3XSt-9Pl4d69vNC_A#attr=",
+        "image": "/wp-content/uploads/2025/09/Logo_Qualityfirst_2.webp"
+      },
+      {
+        "label": "Horeca-Totaal",
+        "href": "https://bestellen.horeca-totaal.be/",
+        "image": "/wp-content/uploads/2025/09/Logo_Horeca-Totaal.webp"
+      },
+      {
+        "label": "Baba-Gourmet",
+        "href": "https://www.babagourmet.de/Baba-Gourmet",
+        "image": "/wp-content/uploads/2025/09/Logo_Baba-gourmet.webp"
+      },
+      {
+        "label": "Chokladhuset",
+        "href": "https://www.chokladhusetlimhamn.se/product/aquafaba-1l?srsltid=AfmBOorFLc8SRDlMHdhLEMf5PR1ftqoatELMYzr2t_nirqznS9Icqr8u",
+        "image": "/wp-content/uploads/2025/09/Logo_Chokladhuset.webp"
+      },
+      {
+        "label": "Vitodistribution",
+        "href": "https://www.vitodistribution.fr/",
+        "image": "/wp-content/uploads/2025/09/Logo_Maison-Vito.webp"
+      },
+      {
+        "label": "Botanica",
+        "href": "https://botanicaspices.be/en/collections/aquafaba/products/very-aquafaba-vloeibaar-1l",
+        "image": "/wp-content/uploads/2025/09/Logo_Botanica.webp"
+      },
+      {
+        "label": "Provencale",
+        "href": "https://webshop.provencale.lu/a/10039300/aquafaba-vegetale-1-l",
+        "image": "/wp-content/uploads/2025/09/Aquafaba_Logo_Provencale.webp"
+      },
+      {
+        "label": "Apromo",
+        "href": "https://apromotrading.com.au/item.php?code=AQUA1L",
+        "image": "/wp-content/uploads/2025/09/Aquafaba_logo_Apromo.webp"
+      }
+    ]
+  },
   "faq": {
     "title": "Preguntas frecuentes",
     "items": [

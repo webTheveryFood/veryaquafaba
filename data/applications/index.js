@@ -225,7 +225,6 @@ export function whereToBuy(locale, key, contact, route, label) {
 // 2026: Arnaud answers from the form), on every Spanish page since Spanish became a full language (16 December).
 export function ctaDialog(locale, { key = null, label = '', route }) {
   const m = CTA_MODAL[locale];
-  const spanish = locale === 'es';
   if (!m) return null;
   const shop = (href, name) => ({ href: purchaseHref(href), name, label: m.buy.replace('{shop}', name), goal: purchaseGoal(href), rel: PURCHASE_REL });
   const cocktails = key === 'cocktails';
@@ -233,12 +232,11 @@ export function ctaDialog(locale, { key = null, label = '', route }) {
   const link = (href, text) => ({ href, label: text, goal: purchaseGoal(href), rel: PURCHASE_REL });
   return {
     modal: { ...m, contact: UI[locale].enquiryGenLink },
-    contactOnly: spanish,
     countries: CTA_COUNTRIES[locale],
     country: { en: 'US', de: 'DE', fr: 'FR', nl: 'NL' }[locale],
-    shops: spanish ? {} : Object.fromEntries(Object.entries(COUNTRY_SHOPS).map(([c, s]) => [c, shop((c === 'US' && cocktails && WHERE_TO_BUY.en.overrides.cocktails) || s.href, s.name)])),
-    whisky: cocktails && !spanish ? { label: m.whisky.label, links: [link(liquid.href, m.whisky.liquid), link(powder.href, m.whisky.powder)] } : null,
-    medelys: spanish ? null : link('https://pro.medelys.fr/', m.medelys),
+    shops: Object.fromEntries(Object.entries(COUNTRY_SHOPS).map(([c, s]) => [c, shop((c === 'US' && cocktails && WHERE_TO_BUY.en.overrides.cocktails) || s.href, s.name)])),
+    whisky: cocktails ? { label: m.whisky.label, links: [link(liquid.href, m.whisky.liquid), link(powder.href, m.whisky.powder)] } : null,
+    medelys: link('https://pro.medelys.fr/', m.medelys),
     contact: `${findRoute(locale, 'buy')}#contact`,
     enquiry: { form: ENQUIRY_FORM[locale], locale: LOCALE_TAGS[locale], application: key ? APP_NAMES[locale][key] : label, sourcePath: route },
   };
