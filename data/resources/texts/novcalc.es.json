@@ -1,0 +1,119 @@
+{
+  "toolTitle": {
+    "egg-white": "Conversor de claras",
+    "whole-egg": "Conversor de huevos enteros",
+    "powder": "Calculadora de polvo",
+    "recipe": "Conversor de recetas",
+    "opened-date": "Calculadora de fecha de apertura",
+    "event": "Calculadora para eventos",
+    "reorder": "Pedido semanal",
+    "transport": "Peso de transporte",
+    "pastry-month": "Planificador mensual de obrador"
+  },
+  "switch": {
+    "recipeGives": "Su receta da",
+    "startFrom": "Parta de"
+  },
+  "option": {
+    "eggWhites": "Claras de huevo",
+    "gramsOfEggWhite": "Gramos de clara de huevo",
+    "madeUp": "Aquafaba reconstituida"
+  },
+  "field": {
+    "eggWhites": "Claras de huevo",
+    "eggWhite": "Clara de huevo",
+    "wholeEggs": "Huevos enteros",
+    "extraWhites": "Claras de huevo adicionales",
+    "extraYolks": "Yemas adicionales",
+    "madeUp": "Aquafaba reconstituida",
+    "openedOn": "Abierto el",
+    "foamedExpected": "Cócteles con espuma previstos",
+    "bars": "Bares o locales",
+    "foamedLastWeek": "Bebidas con espuma de la semana pasada",
+    "cartonsInStock": "Tetrapaks sin abrir en stock",
+    "whitesPerMonth": "Claras de huevo que sustituye al mes",
+    "meringueWeek": "Tandas de merengue por semana",
+    "mousseWeek": "Tandas de mousse de chocolate por semana",
+    "macaronWeek": "Tandas de macarons por semana",
+    "pavlovaWeek": "Bases de pavlova por semana",
+    "weeks": "Semanas del mes"
+  },
+  "unit": {
+    "eggWhites": "claras de huevo",
+    "eggs": "huevos",
+    "whites": "claras",
+    "yolks": "yemas",
+    "drinks": "bebidas",
+    "bars": "bares",
+    "cartons": "Tetrapaks",
+    "batches": "tandas",
+    "shells": "bases",
+    "weeks": "semanas"
+  },
+  "title": {
+    "yourAquafaba": "Su aquafaba",
+    "powderAndWater": "Polvo y agua",
+    "lastDay": "Su último día",
+    "event": "Aquafaba para el evento",
+    "weekOrder": "Pedido de esta semana",
+    "move": "Lo que transporta",
+    "month": "Su mes de aquafaba"
+  },
+  "empty": {
+    "eggWhite": "Introduzca las claras de huevo de su receta, como número o en gramos.",
+    "wholeEgg": "Introduzca los huevos enteros de su receta.",
+    "powder": "Introduzca las claras de huevo que sustituye o la aquafaba reconstituida que necesita en gramos.",
+    "recipe": "Introduzca los huevos enteros, las claras adicionales y las yemas adicionales de su lista de ingredientes.",
+    "opened": "Introduzca la fecha en que abrió el Tetrapak.",
+    "event": "Introduzca los cócteles con espuma previstos y el número de bares.",
+    "reorder": "Introduzca las bebidas con espuma que vendió la semana pasada.",
+    "transport": "Introduzca las claras de huevo que sustituye al mes.",
+    "pastry": "Introduzca las tandas que prepara cada semana."
+  },
+  "row": {
+    "liquid": "VERY AQUAFABA líquida",
+    "orPowder": "O en polvo",
+    "withWater": "Con agua",
+    "madeUpWeight": "Peso reconstituido",
+    "powder": "Polvo",
+    "water": "Agua",
+    "madeUp": "Aquafaba reconstituida",
+    "pouch": "Bolsa que lo cubre",
+    "oil": "Aceite para las yemas adicionales",
+    "pouchPowder": "Bolsa que cubre el polvo",
+    "finishBy": "Prevea terminarla el",
+    "latest": "Como máximo",
+    "inAll": "Aquafaba total",
+    "perBar": "Por bar",
+    "tetrapaksPerBar": "{pack} por bar",
+    "tetrapaksToBring": "{pack} para llevar",
+    "forWeek": "Aquafaba para la semana",
+    "tetrapaksToOrder": "{pack} para pedir",
+    "cartonLasts": "Un Tetrapak abierto dura",
+    "asLiquid": "En líquido",
+    "asPowder": "En polvo",
+    "perWeek": "Aquafaba por semana",
+    "inMonth": "Aquafaba en el mes",
+    "whitesReplaced": "Claras de huevo que sustituye",
+    "asTetrapaks": "Como {pack}",
+    "asPouches": "O como {pouch}"
+  },
+  "pack": {
+    "tetrapaks": "Tetrapaks de 1 L",
+    "pouches200": "Bolsas de 200 g",
+    "pouch30": "Bolsa de 30 g",
+    "pouch200": "Bolsa de 200 g",
+    "pouch3kg": "Bolsa de 3 kg"
+  },
+  "note": {
+    "wholeEgg": "Empiece reduciendo los demás líquidos de la receta entre un {a} y un {b}%.",
+    "powder": "Enfríela como la líquida antes de montarla. Para el merengue, {temp} °C.",
+    "recipe": "Sustituye huevos enteros. Empiece reduciendo los demás líquidos de la receta entre un {a} y un {b}%.",
+    "opened": "La aquafaba líquida abierta se conserva entre {d1} y {d2} días entre {t1} y {t2} °C. Sin abrir, se conserva al menos {months} meses a temperatura ambiente.",
+    "event": "Cada bar abre sus propios Tetrapaks. La aquafaba líquida abierta se conserva entre {d1} y {d2} días entre {t1} y {t2} °C.",
+    "transport": "Solo peso del producto, no incluye el envase. El polvo es más económico de transportar que el líquido.",
+    "pastry": "Una tanda: merengue {meringue}, mousse {mousse}, macarons {macarons}, pavlova {pavlova} de aquafaba. Un Tetrapak abierto se conserva entre {d1} y {d2} días: compruebe lo que utiliza entre dos días de apertura.",
+    "cartonWithin": "unos {n} días: se utiliza dentro de sus {d1} a {d2} días",
+    "cartonLonger": "unos {n} días: más de sus {d1} a {d2} días, por lo que el polvo conviene para los días tranquilos"
+  }
+}

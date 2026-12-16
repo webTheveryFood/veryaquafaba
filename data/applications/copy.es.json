@@ -1,0 +1,38 @@
+{
+  "meringue": {
+    "seo": {
+      "description": "Merengue de aquafaba: líquida o en polvo según el ritmo de bandejas y la conservación del envase abierto. Para obradores, panaderías y líneas de merengue."
+    },
+    "relatedLabel": "Nuestra receta de merengue de aquafaba"
+  },
+  "chocolate-mousse": {
+    "seo": {
+      "description": "¿Aquafaba líquida o en polvo para mousse de chocolate? Deciden la rotación y la cadena de frío, no el volumen. Para obradores, restaurantes y líneas de frío."
+    },
+    "relatedLabel": "Lea la receta de mousse de chocolate con aquafaba"
+  },
+  "mayonnaise": {
+    "seo": {
+      "description": "Mayonesa vegana: líquida si un envase abierto rota rápido, en polvo si no. Para cocinas, producción central y líneas industriales."
+    },
+    "relatedLabel": "Vea la receta de mayonesa vegana con aquafaba"
+  },
+  "baking": {
+    "seo": {
+      "description": "¿Aquafaba líquida o en polvo para hornear? Deciden la rotación de la línea sin huevo y el espacio refrigerado, no el tamaño de la tanda. Para panaderías, foodservice e industria."
+    },
+    "relatedLabel": "Cómo usar aquafaba para hornear"
+  },
+  "cocktails": {
+    "seo": {
+      "description": "Espumas para cócteles con aquafaba: líquida si el bar sirve sours en cada servicio, en polvo si la rotación es lenta. Para bares, grupos hoteleros y productores de bebidas."
+    },
+    "relatedLabel": "Whiskey sour con aquafaba: la receta"
+  },
+  "macarons": {
+    "seo": {
+      "description": "Macarons de aquafaba: líquida si forma las conchas con manga toda la semana, en polvo si hornea bajo pedido. Para obradores y líneas de pastelería."
+    },
+    "relatedLabel": "Macarons con aquafaba: la receta completa"
+  }
+}

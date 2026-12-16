@@ -1386,14 +1386,22 @@ export default {
       },
       {
         "id": "wrong",
-        "title": "Que vérifier si la mousse présente un défaut ?",
-        "html": "<table class=\"va-guide-grid va-guide-grid--wrap\">\n<thead><tr><th scope=\"col\">Ce que vous constatez</th><th scope=\"col\">La cause</th><th scope=\"col\">La solution</th></tr></thead>\n<tbody><tr><td data-label=\"Ce que vous constatez\">La mousse n’atteint pas son plein volume</td><td data-label=\"La cause\">Traces de gras sur le bol ou le fouet</td><td data-label=\"La solution\">Utilisez du matériel propre et dégraissé</td></tr>\n<tr><td data-label=\"Ce que vous constatez\">La mousse monte lentement et manque de tenue</td><td data-label=\"La cause\">Aquafaba trop chaud</td><td data-label=\"La solution\">Réfrigérez-le avant de le monter</td></tr>\n<tr><td data-label=\"Ce que vous constatez\">Des perles de sirop apparaissent sur les meringues</td><td data-label=\"La cause\">Sucre ajouté plus vite qu’il ne pouvait se dissoudre</td><td data-label=\"La solution\">Ajoutez-le progressivement à vitesse moyenne</td></tr>\n<tr><td data-label=\"Ce que vous constatez\">Le volume baisse avant le dressage ou l’incorporation</td><td data-label=\"La cause\">Mousse terminée laissée en attente</td><td data-label=\"La solution\">Préparez l’étape suivante avant de monter l’aquafaba</td></tr>\n<tr><td data-label=\"Ce que vous constatez\">La poudre ne mousse pas</td><td data-label=\"La cause\">Elle a été utilisée sèche</td><td data-label=\"La solution\">Reconstituez-la avec de l’eau avant de la monter</td></tr></tbody>\n</table>"
+        "title": "Pourquoi votre aquafaba ne monte-t-il pas ?",
+        "html": "<p>L’aquafaba monte parce que l’eau de cuisson des pois chiches contient des protéines solubles et des polysaccharides. Le fouet fait entrer l’air dans le liquide et ces molécules le retiennent : c’est pour cela que l’aquafaba se comporte comme le blanc d’œuf dans le bol. Si la mousse reste plate, quelque chose les en a empêchées : du gras, un aquafaba pas assez froid, un liquide trop fluide ou une poudre utilisée sèche.</p>\n<table class=\"va-guide-grid va-guide-grid--wrap\">\n<thead><tr><th scope=\"col\">Ce que vous constatez</th><th scope=\"col\">La cause</th><th scope=\"col\">La solution</th></tr></thead>\n<tbody><tr><td data-label=\"Ce que vous constatez\">La mousse n’atteint pas son plein volume</td><td data-label=\"La cause\">Traces de gras sur le bol ou le fouet</td><td data-label=\"La solution\">Utilisez du matériel propre et dégraissé</td></tr>\n<tr><td data-label=\"Ce que vous constatez\">La mousse monte lentement et manque de tenue</td><td data-label=\"La cause\">Aquafaba trop chaud</td><td data-label=\"La solution\">Réfrigérez-le avant de le monter</td></tr>\n<tr><td data-label=\"Ce que vous constatez\">Des perles de sirop apparaissent sur les meringues</td><td data-label=\"La cause\">Sucre ajouté plus vite qu’il ne pouvait se dissoudre</td><td data-label=\"La solution\">Ajoutez-le progressivement à vitesse moyenne</td></tr>\n<tr><td data-label=\"Ce que vous constatez\">Le volume baisse avant le dressage ou l’incorporation</td><td data-label=\"La cause\">Mousse terminée laissée en attente</td><td data-label=\"La solution\">Préparez l’étape suivante avant de monter l’aquafaba</td></tr>\n<tr><td data-label=\"Ce que vous constatez\">La poudre ne mousse pas</td><td data-label=\"La cause\">Elle a été utilisée sèche</td><td data-label=\"La solution\">Reconstituez-la avec de l’eau avant de la monter</td></tr>\n<tr><td data-label=\"Ce que vous constatez\">La mousse reste molle et liquide</td><td data-label=\"La cause\">Le liquide égoutté d’une boîte est trop fluide</td><td data-label=\"La solution\">Faites-le réduire doucement, puis pesez-le de nouveau</td></tr></tbody>\n</table>"
       }
     ],
     "faq": [
       {
         "q": "Combien de temps faut-il pour monter l’aquafaba ?",
         "a": "Pour les meringues, {meringue_dose} g réfrigérés à {meringue_chill} °C atteignent les pics souples en environ {meringue_whip} minutes à grande vitesse."
+      },
+      {
+        "q": "Pourquoi mon aquafaba ne monte pas ?",
+        "a": "Vérifiez d’abord qu’il n’y a pas de gras sur le bol ou le fouet, puis la température : réfrigérez l’aquafaba à {meringue_chill} °C avant de le monter. Le liquide égoutté d’une boîte peut aussi être trop fluide : faites-le réduire doucement avant de le peser."
+      },
+      {
+        "q": "Pourquoi l’aquafaba monte-t-il en neige ?",
+        "a": "Il contient des protéines solubles et des polysaccharides issus de la cuisson des pois chiches, qui retiennent l’air que le fouet fait entrer."
       },
       {
         "q": "Ai-je besoin de crème de tartre ?",
@@ -1429,7 +1437,7 @@ export default {
       {
         "id": "dose",
         "title": "Quelle quantité d’aquafaba remplace un œuf entier ?",
-        "html": "<p>Comptez {egg_liquid} g d’aquafaba liquide par œuf entier, en le pesant. Avec la poudre, reconstituez d’abord {white_powder} g pour {white_water} ml d’eau, puis pesez les mêmes {egg_liquid} g d’aquafaba reconstitué. Une recette à trois œufs nécessite {eggs_3_liquid} g. Le dosage du blanc est différent : {white_liquid} g par blanc, à monter si le blanc était monté.</p>\n<p>Déterminez donc d’abord le rôle de l’œuf. Si la recette séparait les œufs et montait les blancs, traitez les blancs séparément. Si les œufs s’incorporaient entiers, comme dans la plupart des gâteaux, cookies et muffins, appliquez la règle ci-dessous.</p>"
+        "html": "<p>Comptez {egg_liquid} g d’aquafaba liquide par œuf entier, en le pesant. Avec la poudre, reconstituez d’abord {white_powder} g pour {white_water} ml d’eau, puis pesez les mêmes {egg_liquid} g d’aquafaba reconstitué. Le dosage du blanc est différent : {white_liquid} g par blanc, à monter si le blanc était monté.</p>\n<p>Pesez-le selon le nombre d’œufs de votre recette, entiers ou blancs seuls :</p>\n<table class=\"va-guide-grid va-guide-grid--wrap\">\n<thead><tr><th scope=\"col\">Œufs dans la recette</th><th scope=\"col\">Œufs entiers</th><th scope=\"col\">Blancs seuls</th></tr></thead>\n<tbody><tr><td data-label=\"Œufs dans la recette\">1</td><td data-label=\"Œufs entiers\">{egg_liquid} g</td><td data-label=\"Blancs seuls\">{white_liquid} g</td></tr>\n<tr><td data-label=\"Œufs dans la recette\">2</td><td data-label=\"Œufs entiers\">{eggs_2_liquid} g</td><td data-label=\"Blancs seuls\">{whites_2_liquid} g</td></tr>\n<tr><td data-label=\"Œufs dans la recette\">3</td><td data-label=\"Œufs entiers\">{eggs_3_liquid} g</td><td data-label=\"Blancs seuls\">{whites_3_liquid} g</td></tr>\n<tr><td data-label=\"Œufs dans la recette\">4</td><td data-label=\"Œufs entiers\">{eggs_4_liquid} g</td><td data-label=\"Blancs seuls\">{whites_4_liquid} g</td></tr></tbody>\n</table>\n<p>Déterminez donc d’abord le rôle de l’œuf. Si la recette séparait les œufs et montait les blancs, traitez les blancs séparément. Si les œufs s’incorporaient entiers, comme dans la plupart des gâteaux, cookies et muffins, appliquez la règle ci-dessous.</p>"
       },
       {
         "id": "bakes",
@@ -1451,6 +1459,10 @@ export default {
       {
         "q": "Quelle quantité d’aquafaba équivaut à un œuf ?",
         "a": "{egg_liquid} g d’aquafaba liquide pour un œuf entier et {white_liquid} g pour un blanc. Deux œufs entiers correspondent à {eggs_2_liquid} g."
+      },
+      {
+        "q": "Combien d’aquafaba pour 3 œufs ?",
+        "a": "{eggs_3_liquid} g d’aquafaba liquide pour trois œufs entiers, ou {whites_3_liquid} g si la recette n’utilise que les blancs. Avec des œufs entiers, réduisez les autres liquides de {reduce_liquids} pour cent."
       },
       {
         "q": "Dois-je monter l’aquafaba pour remplacer des œufs entiers ?",

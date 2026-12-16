@@ -18,10 +18,14 @@ import referenceEn from './reference.en.js';
 import referenceDe from './reference.de.js';
 import referenceFr from './reference.fr.js';
 import referenceNl from './reference.nl.js';
+// Spanish (16 December 2026): no where-to-buy pages, the ordering page and the pages under it replace them.
+import professionalEs from './professional.es.js';
+import eggSubstitutesEs from './egg-substitutes.es.js';
+import referenceEs from './reference.es.js';
 
 export const TOPIC_TEXTS = {
-  professional: { en: professionalEn, de: professionalDe, fr: professionalFr, nl: professionalNl },
-  reference: { en: referenceEn, de: referenceDe, fr: referenceFr, nl: referenceNl },
-  'egg-substitutes': { en: eggSubstitutesEn, de: eggSubstitutesDe, fr: eggSubstitutesFr, nl: eggSubstitutesNl },
+  professional: { en: professionalEn, de: professionalDe, fr: professionalFr, nl: professionalNl, es: professionalEs },
+  reference: { en: referenceEn, de: referenceDe, fr: referenceFr, nl: referenceNl, es: referenceEs },
+  'egg-substitutes': { en: eggSubstitutesEn, de: eggSubstitutesDe, fr: eggSubstitutesFr, nl: eggSubstitutesNl, es: eggSubstitutesEs },
   'where-to-buy': { en: whereToBuyEn, de: whereToBuyDe, fr: whereToBuyFr, nl: whereToBuyNl },
 };

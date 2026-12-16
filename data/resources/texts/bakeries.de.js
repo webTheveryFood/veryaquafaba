@@ -1386,14 +1386,22 @@ export default {
       },
       {
         "id": "wrong",
-        "title": "Was prüfen Sie, wenn der Schaum nicht gelingt?",
-        "html": "<table class=\"va-guide-grid va-guide-grid--wrap\">\n<thead><tr><th scope=\"col\">Was Sie sehen</th><th scope=\"col\">Ursache</th><th scope=\"col\">Lösung</th></tr></thead>\n<tbody><tr><td data-label=\"Was Sie sehen\">Der Schaum erreicht nicht sein volles Volumen</td><td data-label=\"Ursache\">Fett an Schüssel oder Schneebesen</td><td data-label=\"Lösung\">Saubere, fettfreie Geräte verwenden</td></tr>\n<tr><td data-label=\"Was Sie sehen\">Der Schaum bildet sich langsam und bleibt schwach</td><td data-label=\"Ursache\">Aquafaba ist zu warm</td><td data-label=\"Lösung\">Vor dem Aufschlagen kühlen</td></tr>\n<tr><td data-label=\"Was Sie sehen\">Siruptröpfchen auf Baisers</td><td data-label=\"Ursache\">Zucker wurde schneller zugegeben, als er sich auflösen konnte</td><td data-label=\"Lösung\">Bei mittlerer Geschwindigkeit nach und nach zugeben</td></tr>\n<tr><td data-label=\"Was Sie sehen\">Volumenverlust vor dem Aufspritzen oder Unterheben</td><td data-label=\"Ursache\">Der fertige Schaum stand zu lange</td><td data-label=\"Lösung\">Den nächsten Schritt vor dem Aufschlagen vorbereiten</td></tr>\n<tr><td data-label=\"Was Sie sehen\">Pulver schäumt nicht</td><td data-label=\"Ursache\">Es wurde trocken verwendet</td><td data-label=\"Lösung\">Vor dem Aufschlagen mit Wasser anrühren</td></tr></tbody>\n</table>"
+        "title": "Warum wird Ihr Aquafaba nicht steif?",
+        "html": "<p>Aquafaba lässt sich aufschlagen, weil das Kochwasser der Kichererbsen lösliche Proteine und Polysaccharide enthält. Der Schneebesen schlägt Luft in die Flüssigkeit, und diese Stoffe halten sie fest. Deshalb verhält sich Aquafaba in der Schüssel ähnlich wie Eiweiß. Bleibt der Schaum flach, hat etwas sie daran gehindert: Fett, zu warmes Aquafaba, eine zu dünne Flüssigkeit oder Pulver, das trocken verwendet wurde.</p>\n<table class=\"va-guide-grid va-guide-grid--wrap\">\n<thead><tr><th scope=\"col\">Was Sie sehen</th><th scope=\"col\">Ursache</th><th scope=\"col\">Lösung</th></tr></thead>\n<tbody><tr><td data-label=\"Was Sie sehen\">Der Schaum erreicht nicht sein volles Volumen</td><td data-label=\"Ursache\">Fett an Schüssel oder Schneebesen</td><td data-label=\"Lösung\">Saubere, fettfreie Geräte verwenden</td></tr>\n<tr><td data-label=\"Was Sie sehen\">Der Schaum bildet sich langsam und bleibt schwach</td><td data-label=\"Ursache\">Aquafaba ist zu warm</td><td data-label=\"Lösung\">Vor dem Aufschlagen kühlen</td></tr>\n<tr><td data-label=\"Was Sie sehen\">Siruptröpfchen auf Baisers</td><td data-label=\"Ursache\">Zucker wurde schneller zugegeben, als er sich auflösen konnte</td><td data-label=\"Lösung\">Bei mittlerer Geschwindigkeit nach und nach zugeben</td></tr>\n<tr><td data-label=\"Was Sie sehen\">Volumenverlust vor dem Aufspritzen oder Unterheben</td><td data-label=\"Ursache\">Der fertige Schaum stand zu lange</td><td data-label=\"Lösung\">Den nächsten Schritt vor dem Aufschlagen vorbereiten</td></tr>\n<tr><td data-label=\"Was Sie sehen\">Pulver schäumt nicht</td><td data-label=\"Ursache\">Es wurde trocken verwendet</td><td data-label=\"Lösung\">Vor dem Aufschlagen mit Wasser anrühren</td></tr>\n<tr><td data-label=\"Was Sie sehen\">Der Schaum bleibt locker und wässrig</td><td data-label=\"Ursache\">Das Wasser aus der Dose ist zu dünn</td><td data-label=\"Lösung\">Behutsam einkochen, dann neu abwiegen</td></tr></tbody>\n</table>"
       }
     ],
     "faq": [
       {
         "q": "Wie lange brauche ich zum Aufschlagen von Aquafaba?",
         "a": "Bei der Baiser-Methode erreichen {meringue_dose} g, auf {meringue_chill} °C gekühlt, nach etwa {meringue_whip} Minuten bei hoher Geschwindigkeit weiche Spitzen."
+      },
+      {
+        "q": "Warum wird mein Aquafaba nicht steif?",
+        "a": "Prüfen Sie zuerst Schüssel und Schneebesen auf Fett, dann die Temperatur: Kühlen Sie das Aquafaba vor dem Aufschlagen auf {meringue_chill} °C. Auch das Wasser aus der Dose kann zu dünn sein; kochen Sie es dann behutsam ein, bevor Sie es abwiegen."
+      },
+      {
+        "q": "Warum schäumt Aquafaba?",
+        "a": "Es enthält lösliche Proteine und Polysaccharide aus dem Kochen der Kichererbsen, und diese halten die Luft fest, die der Schneebesen hineinschlägt."
       },
       {
         "q": "Brauche ich Weinstein?",
@@ -1429,7 +1437,7 @@ export default {
       {
         "id": "dose",
         "title": "Wie viel Aquafaba ersetzt ein ganzes Ei?",
-        "html": "<p>Verwenden Sie pro ganzem Ei {egg_liquid} g flüssiges Aquafaba, abgewogen. Pulver rühren Sie zuerst mit {white_powder} g pro {white_water} ml Wasser an und rechnen ebenfalls mit {egg_liquid} g angerührtem Aquafaba. Ein Rezept mit drei Eiern benötigt {eggs_3_liquid} g. Für Eiweiß gilt eine andere Regel: {white_liquid} g pro Eiweiß, aufgeschlagen, wenn das Eiweiß aufgeschlagen wurde.</p>\n<p>Klären Sie also zuerst, welche Aufgabe das Ei im Rezept hatte. Wurden die Eier getrennt und die Eiweiß aufgeschlagen, behandeln Sie die Eiweiß entsprechend. Kamen die Eier im Ganzen hinein, wie bei den meisten Kuchen, Cookies und Muffins, verwenden Sie die folgende Regel für ganze Eier.</p>"
+        "html": "<p>Verwenden Sie pro ganzem Ei {egg_liquid} g flüssiges Aquafaba, abgewogen. Pulver rühren Sie zuerst mit {white_powder} g pro {white_water} ml Wasser an und rechnen ebenfalls mit {egg_liquid} g angerührtem Aquafaba. Für Eiweiß gilt eine andere Regel: {white_liquid} g pro Eiweiß, aufgeschlagen, wenn das Eiweiß aufgeschlagen wurde.</p>\n<p>Wiegen Sie nach der Zahl der Eier in Ihrem Rezept ab, ganz oder nur das Eiweiß:</p>\n<table class=\"va-guide-grid va-guide-grid--wrap\">\n<thead><tr><th scope=\"col\">Eier im Rezept</th><th scope=\"col\">Ganze Eier</th><th scope=\"col\">Nur Eiweiß</th></tr></thead>\n<tbody><tr><td data-label=\"Eier im Rezept\">1</td><td data-label=\"Ganze Eier\">{egg_liquid} g</td><td data-label=\"Nur Eiweiß\">{white_liquid} g</td></tr>\n<tr><td data-label=\"Eier im Rezept\">2</td><td data-label=\"Ganze Eier\">{eggs_2_liquid} g</td><td data-label=\"Nur Eiweiß\">{whites_2_liquid} g</td></tr>\n<tr><td data-label=\"Eier im Rezept\">3</td><td data-label=\"Ganze Eier\">{eggs_3_liquid} g</td><td data-label=\"Nur Eiweiß\">{whites_3_liquid} g</td></tr>\n<tr><td data-label=\"Eier im Rezept\">4</td><td data-label=\"Ganze Eier\">{eggs_4_liquid} g</td><td data-label=\"Nur Eiweiß\">{whites_4_liquid} g</td></tr></tbody>\n</table>\n<p>Klären Sie also zuerst, welche Aufgabe das Ei im Rezept hatte. Wurden die Eier getrennt und die Eiweiß aufgeschlagen, behandeln Sie die Eiweiß entsprechend. Kamen die Eier im Ganzen hinein, wie bei den meisten Kuchen, Cookies und Muffins, verwenden Sie die folgende Regel für ganze Eier.</p>"
       },
       {
         "id": "bakes",
@@ -1451,6 +1459,10 @@ export default {
       {
         "q": "Wie viel Aquafaba entspricht einem Ei?",
         "a": "{egg_liquid} g flüssiges Aquafaba für ein ganzes Ei und {white_liquid} g für ein Eiweiß. Zwei ganze Eier entsprechen {eggs_2_liquid} g."
+      },
+      {
+        "q": "Wie viel Aquafaba brauche ich für 3 Eier?",
+        "a": "{eggs_3_liquid} g flüssiges Aquafaba für drei ganze Eier oder {whites_3_liquid} g, wenn das Rezept nur das Eiweiß verwendet. Bei ganzen Eiern reduzieren Sie die übrigen Flüssigkeiten um {reduce_liquids} Prozent."
       },
       {
         "q": "Muss ich Aquafaba beim Ersatz ganzer Eier aufschlagen?",

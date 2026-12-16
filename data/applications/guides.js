@@ -6,6 +6,7 @@
 import guidesDe from './guides.de.js';
 import guidesFr from './guides.fr.js';
 import guidesNl from './guides.nl.js';
+import guidesEs from './guides.es.js';
 
 const grid = (heads, rows, cls = '') => `<table class="va-guide-grid${cls ? ` ${cls}` : ''}">
 <thead><tr>${heads.map((h) => `<th scope="col">${h}</th>`).join('')}</tr></thead>
@@ -455,4 +456,5 @@ ${grid(PICK, [
   de: guidesDe,
   fr: guidesFr,
   nl: guidesNl,
+  es: guidesEs,
 };

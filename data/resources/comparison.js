@@ -8,6 +8,16 @@ import { bakeryRoute } from './bakeries-routes.js';
 // other brand's values come from facts.json and bakeries-facts.json; what its sources leave
 // out reads "Not stated", never a guess. Sources are named, never linked.
 const COPY = {
+  // Spanish (16 December 2026).
+  es: {
+    head: 'Qué revisar', made: 'Ingredientes', format: 'Formato', dose: 'Dosis', shelf: 'Conservación', allergens: 'Alérgenos', packs: 'Formatos', alcohol: 'Alcohol', source: 'Fuente',
+    veryFormat: 'Líquida o en polvo',
+    perWhite: '{liquid} g de líquida, o {powder} g de polvo con {water} ml de agua, por clara de huevo',
+    perDrink: '{dose} ml por bebida, o {powder} g de polvo con {water} ml de agua',
+    veryShelf: 'Cerrada: al menos {months} meses a temperatura ambiente. Líquida abierta: {days} días entre {temp} °C. Polvo abierto: seco y cerrado hasta su fecha de consumo preferente',
+    veryPacks: 'Líquida: {l1}, {l10} y {t1}. Polvo: bolsas de {p30} g, {p200} g y {p3} kg',
+    composition: 'Qué lleva VERY AQUAFABA', storage: 'y la guía de conservación', unopened: 'Sin abrir: {n} meses.', wholeEgg: 'ml por huevo entero',
+  },
   en: {
     head: 'What you check', made: 'Made from', format: 'Format', dose: 'Dose', shelf: 'Shelf life', allergens: 'Allergens', packs: 'Packs', alcohol: 'Alcohol', source: 'Source',
     veryFormat: 'Liquid or powder',

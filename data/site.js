@@ -13,9 +13,8 @@ export const siteLanguages = [
   { code: 'DE', locale: 'de-DE', href: '/de/was-ist-aquafaba/', label: 'Deutsch', flagClass: 'de' },
   { code: 'FR', locale: 'fr-FR', href: '/fr/qu-est-ce-que-laquafaba/', label: 'Français', flagClass: 'fr' },
   { code: 'NL', locale: 'nl-NL', href: '/nl/wat-is-aquafaba/', label: 'Nederlands', flagClass: 'nl' },
-  // ponytail: Spanish access hidden for now — the /es/ pages still exist in Next,
-  // just unlinked. Uncomment to re-expose the Spanish switcher option.
-  // { code: 'ES', locale: 'es-ES', href: '/es/', label: 'Español', flagClass: 'es' },
+  // Spanish, full language since 16 December 2026.
+  { code: 'ES', locale: 'es-ES', href: '/es/', label: 'Español', flagClass: 'es' },
 ];
 
 export const footerContent = {
@@ -52,8 +51,8 @@ export const footerContentEs = {
   privacy: '/es/politica-de-privacidad/',
   termsLabel: 'Términos de uso',
   privacyLabel: 'Política de privacidad',
-  resources: null,
-  resourcesLabel: null,
+  resources: RESOURCES_ROOTS.es,
+  resourcesLabel: 'Recursos',
   madeWithLabel: 'Hecho con',
   creditConnector: 'por',
 };

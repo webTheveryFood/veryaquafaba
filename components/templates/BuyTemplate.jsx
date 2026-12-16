@@ -43,7 +43,8 @@ export default function BuyTemplate({ nativeContent }) {
         <EggComparison content={nativeContent.comparison} />
         <ProductFormats content={nativeContent.formats} />
         <IndustrialManufacturers content={nativeContent.industrial} />
-        <HowToBuy content={nativeContent.howToBuy} />
+        {/* Spanish has no shop: its Products page has no partner logos (16 December 2026). */}
+        {nativeContent.howToBuy ? <HowToBuy content={nativeContent.howToBuy} /> : null}
         <ProductFaq content={nativeContent.faq} />
         <ContactSection content={nativeContent.contact} />
       </main>

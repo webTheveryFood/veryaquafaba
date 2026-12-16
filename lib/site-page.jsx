@@ -13,6 +13,7 @@ import { getNativePage } from '../data/native-pages';
 import { contentSeoTitles, contentSeoDescriptions, descriptionFromContent } from '../data/content-seo';
 import { getPageModel, getStaticRouteParams, getTranslations, normalizeRoute } from './page-registry';
 import { getSnapshot } from './snapshot';
+import { basicPageJsonLd, jsonLdHtml } from './application-jsonld';
 
 // The catch-all page of every language. Each language has its own route under app/(<lang>),
 // because the root layout that sets <html lang> can only differ per route group.
@@ -103,12 +104,23 @@ export async function renderRoute(route) {
 
   if (nativeContent) {
     const Template = templates[page.type] || StandardTemplate;
+    // Pages whose template writes no WebPage get a dated one here (the guide, topic and child templates write theirs).
+    const own = [ApplicationTemplate, ApplicationChildTemplate, TopicTemplate].includes(Template) || nativeContent.jsonLd || ['legal', 'utility'].includes(page.type);
+    const meta = await metadataFor(route);
+    const ld = own ? null : basicPageJsonLd({
+      route, locale: nativeContent.locale || page.locale, home: page.type === 'home',
+      title: typeof meta.title === 'string' ? meta.title : undefined, description: meta.description,
+      image: nativeContent.seo?.image || nativeContent.heroImage,
+    });
     return (
-      <Template
-        page={page}
-        nativeContent={nativeContent}
-        translations={translations}
-      />
+      <>
+        {ld ? <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdHtml(ld) }} /> : null}
+        <Template
+          page={page}
+          nativeContent={nativeContent}
+          translations={translations}
+        />
+      </>
     );
   }
 

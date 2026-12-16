@@ -1,94 +1,231 @@
-import { homeEn } from './home.en';
-import { siteLanguages, footerContentEs } from '../site';
+// Home (/es/): Spanish (full language, 16 December 2026). Written by seo/es-tr/import.mjs from the translated pieces;
+// fix a sentence in seo/es-tr/local/ or fixed.json and run the import again, never here.
+import { localeChrome } from '../locale-chrome';
+
+const { languages, navigation, footer } = localeChrome('es');
 
 export const homeEs = {
-  ...homeEn,
-  currentLanguage: 'ES',
-  languages: siteLanguages,
-  logoHref: '/es/',
-  navigation: [
-    { label: 'Sobre nosotros', href: '/es/' },
-    { label: 'Productos', href: '/es/comprar-aquafaba/' },
-    { label: 'Recetas', href: '/es/recetas-de-aquafaba/' },
-    { label: 'Contacto', href: '/es/comprar-aquafaba/#contact' },
-  ],
-  footer: footerContentEs,
-  seo: {
-    ...homeEn.seo,
-    title: '¿Qué es la aquafaba? | VERY AQUAFABA – Alternativa vegetal al huevo',
-    description: 'Descubre VERY AQUAFABA, una alternativa vegetal a la clara de huevo para chefs, pastelerías, coctelería y fabricantes. Disponible en formato líquido y en polvo.',
+  ...{
+  "seo": {
+    "title": "¿Qué es la aquafaba? VERY AQUAFABA sustituye al huevo",
+    "description": "Aquafaba: el agua de garbanzo que sustituye la clara. VERY AQUAFABA, sustituto del huevo clean-label y sin alérgenos para cocineros, panaderos y fabricantes.",
+    "image": "/wp-content/uploads/2025/09/VERYAQUAFABA_RESOURCES_COVER.webp"
   },
-  hero: {
-    ...homeEn.hero,
-    title: '¡Adiós a las claras de huevo!',
-    primaryAction: { label: 'descubre la aquafaba', href: '/es/comprar-aquafaba/' },
-    secondaryAction: { label: 'solicita muestras gratis', href: '/es/comprar-aquafaba/#contact' },
+  "hero": {
+    "logo": "/wp-content/uploads/2025/09/VERYAQUAFABA_LOGO-3.svg",
+    "title": "¡Adiós a las claras!",
+    "primaryAction": {
+      "label": "descubra la aquafaba",
+      "href": "/buy-aquafaba/"
+    },
+    "secondaryAction": {
+      "label": "pida muestras gratis",
+      "href": "/buy-aquafaba/#contact"
+    }
   },
-  about: {
-    ...homeEn.about,
-    title: '¿Qué es la aquafaba?',
-    leftImage: homeEn.about.leftImage,
-    rightImage: homeEn.about.rightImage,
-    paragraphs: [
-      'La aquafaba es el líquido de cocción de los garbanzos, pero en las manos adecuadas se convierte en un potente sustituto de la clara de huevo en una gran variedad de recetas. También puede reemplazar al huevo entero en determinadas aplicaciones gracias a sus propiedades naturales para emulsionar y ligar.',
-      'Nuestra solución, VERY AQUAFABA, es una alternativa vegetal al huevo desarrollada para cocinas profesionales y producción industrial. Ofrece el rendimiento de la clara de huevo sin alérgenos, sin los riesgos de suministro y con una conservación mucho más sencilla.',
-      'A diferencia del agua de garbanzos casera, se procesa cuidadosamente para eliminar olores no deseados, mantener una concentración constante y garantizar resultados previsibles lote tras lote. Está disponible en formato líquido y en polvo, monta espumas estables para merengues, postres y cócteles, y liga de forma fiable en productos horneados y salsas como la mayonesa.',
-      'Montar, ligar y emulsionar: VERY AQUAFABA es una alternativa clean-label al huevo que ofrece un rendimiento constante para chefs, pastelerías, bartenders y fabricantes de Europa, Norteamérica y Australia.',
+  "about": {
+    "title": "¿Qué es la aquafaba?",
+    "leftImage": "/wp-content/uploads/2025/09/AQUAFABA_MACARON_CHICKPEAS_EN.svg",
+    "rightImage": "/wp-content/uploads/2025/09/AQUAFABA_MACARON_FLOWER_EN.svg",
+    "leftAlt": "Garbanzos",
+    "rightAlt": "100% vegetal, sin gluten",
+    "paragraphs": [
+      "La aquafaba es el agua de cocción de los garbanzos, pero en buenas manos se convierte en un potente sustituto de la clara en una gran variedad de recetas. También puede sustituir al huevo entero en algunas aplicaciones donde intervienen sus propiedades naturales para emulsionar y ligar.",
+      "Nuestra solución, VERY AQUAFABA, es una alternativa vegetal al huevo creada para cocinas profesionales y producción industrial, que rinde como la clara sin los alérgenos, los riesgos de suministro ni los problemas de almacenamiento.",
+      "A diferencia del agua de garbanzo casera, se procesa con cuidado para eliminar los olores no deseados, asegurar una concentración regular y dar resultados previsibles lote tras lote. Disponible en líquido y en polvo, se monta en espumas estables para merengues, postres y cócteles, y liga de forma fiable en la repostería y en salsas como la mayonesa.",
+      "Montar, ligar, emulsionar: VERY AQUAFABA es el sustituto del huevo clean-label que ofrece un resultado regular a cocineros, panaderos, bartenders y fabricantes de Europa, Norteamérica y Australia."
     ],
-    action: { label: 'saber más', href: '/es/comprar-aquafaba/' },
+    "action": {
+      "label": "saber más",
+      "href": "/buy-aquafaba/"
+    }
   },
-  products: {
-    ...homeEn.products,
-    title: 'POLVO O LÍQUIDO, TÚ ELIGES',
-    subtitle: 'Dos versiones, infinitas posibilidades',
-    items: [
+  "products": {
+    "title": "POLVO O LÍQUIDO, USTED ELIGE",
+    "subtitle": "Dos versiones, infinitas posibilidades",
+    "items": [
       {
-        ...homeEn.products.items[0],
-        titleImage: homeEn.products.items[0].titleImage,
-        text: 'Fácil de almacenar y dosificar, ideal para fábricas, pastelerías y cocinas profesionales.',
+        "key": "powder",
+        "titleImage": "/wp-content/uploads/2025/09/AQUAFABA_TITLE_POWDER-1.svg",
+        "packImage": "/wp-content/uploads/2025/09/VERYAQUAFABA_PACKS_POWDER.webp",
+        "packSrcSet": "/wp-content/uploads/2025/09/VERYAQUAFABA_PACKS_POWDER.webp 717w, /wp-content/uploads/2025/09/VERYAQUAFABA_PACKS_POWDER-280x300.webp 280w",
+        "packAlt": "Proveedor de aquafaba en polvo: envases para uso individual y a granel para cocinas profesionales",
+        "text": "Fácil de almacenar y de dosificar, muy práctica para fábricas, panaderías y cocinas profesionales."
       },
       {
-        ...homeEn.products.items[1],
-        titleImage: homeEn.products.items[1].titleImage,
-        text: 'Listo para servir y usar, perfecto para pastelerías, bares y cocinas.',
+        "key": "liquid",
+        "titleImage": "/wp-content/uploads/2025/09/AQUAFABA_TITLE_LIQUID-1.svg",
+        "packImage": "/wp-content/uploads/2025/09/VERYAQUAFABA_PACKS-LIQUIDE.webp",
+        "packSrcSet": "/wp-content/uploads/2025/09/VERYAQUAFABA_PACKS-LIQUIDE.webp 717w, /wp-content/uploads/2025/09/VERYAQUAFABA_PACKS-LIQUIDE-280x300.webp 280w",
+        "packAlt": "Proveedor de aquafaba líquida: envases para uso individual y a granel para cocinas profesionales",
+        "text": "Lista para verter y usar, pensada para panaderías, bares y cocinas."
+      }
+    ],
+    "action": {
+      "label": "ver los productos",
+      "href": "/buy-aquafaba/"
+    }
+  },
+  "benefits": {
+    "title": "¿por qué los profesionales eligen very aquafaba?",
+    "items": [
+      {
+        "image": "/wp-content/uploads/2025/09/VERYAQUAFABA_RTB_EN_PERFORMANCE.svg",
+        "alt": "Aquafaba, rendimiento fiable",
+        "text": "Espumas firmes y emulsiones duraderas"
       },
-    ],
-    action: { label: 'ver productos', href: '/es/comprar-aquafaba/' },
+      {
+        "image": "/wp-content/uploads/2025/09/VERYAQUAFABA_RTB_EN_SHELF-LIFE.svg",
+        "alt": "Aquafaba, vida útil",
+        "text": "Mejora la estabilidad del producto"
+      },
+      {
+        "image": "/wp-content/uploads/2025/09/VERYAQUAFABA_RTB_EN_ALLERGEN-FREE.svg",
+        "alt": "Aquafaba SIN ALÉRGENOS",
+        "text": "Sin huevo, lácteos, gluten ni soja"
+      },
+      {
+        "image": "/wp-content/uploads/2025/09/VERYAQUAFABA_RTB_EN_EMISSIONS.svg",
+        "alt": "Aquafaba, menos emisiones",
+        "text": "Menos CO₂ y menos alimentos tirados"
+      },
+      {
+        "image": "/wp-content/uploads/2025/09/VERYAQUAFABA_RTB_EN_PRICE.svg",
+        "alt": "Aquafaba, rentable",
+        "text": "Ahorra almacenamiento y se tira menos"
+      }
+    ]
   },
-  benefits: {
-    ...homeEn.benefits,
-    title: '¿por qué los profesionales eligen VERY AQUAFABA?',
-    items: [
-      { ...homeEn.benefits.items[0], text: 'Espumas firmes y emulsiones duraderas' },
-      { ...homeEn.benefits.items[1], text: 'Mejora la estabilidad del producto' },
-      { ...homeEn.benefits.items[2], text: 'Sin huevo, lácteos, gluten ni soja' },
-      { ...homeEn.benefits.items[3], text: 'Reduce CO₂ y desperdicio alimentario' },
-      { ...homeEn.benefits.items[4], text: 'Ahorra almacenamiento y reduce mermas' },
-    ],
+  "recipes": {
+    "title": "de los macarons a la mayonesa",
+    "subtitle": "La aquafaba no es solo un sustituto, es una herramienta versátil para las cocinas modernas",
+    "items": [
+      {
+        "title": "merengues",
+        "image": "/wp-content/uploads/2025/09/AQUAFABA_RECIPES_MINI_LEMON-PIE.webp",
+        "alt": "Foto de merengues horneados con aquafaba",
+        "text": "Crujientes por fuera, tiernos por dentro"
+      },
+      {
+        "title": "macarons",
+        "image": "/wp-content/uploads/2025/09/AQUAFABA_RECIPES_MINI_MACARON.webp",
+        "alt": "Foto de macarons horneados con aquafaba",
+        "text": "Una estructura impecable sin huevo"
+      },
+      {
+        "title": "mayonesa",
+        "image": "/wp-content/uploads/2025/09/AQUAFABA_RECIPES_MINI_MAYONNAISE.webp",
+        "alt": "Foto de mayonesa hecha con aquafaba",
+        "text": "Emulsiones cremosas y estables"
+      },
+      {
+        "title": "cócteles",
+        "image": "/wp-content/uploads/2025/09/VERYAQUAFABA_RECIPES_MINI_PISCOSOUR.webp",
+        "alt": "Foto de un cóctel sour hecho con aquafaba",
+        "text": "Sours y fizzes con espuma"
+      },
+      {
+        "title": "bizcochos",
+        "image": "/wp-content/uploads/2025/09/AQUAFABA_RECIPES_MINI_CHOCOLATE.webp",
+        "alt": "Foto de mousse de chocolate hecha con aquafaba",
+        "text": "Un subido ligero y estable"
+      },
+      {
+        "title": "Pavlova",
+        "image": "/wp-content/uploads/2025/09/VERYAQUAFABA_RECIPES_MINI_PAVLOVA.webp",
+        "alt": "Foto de pavlova hecha con aquafaba",
+        "text": "Corteza crujiente y centro tierno"
+      }
+    ]
   },
-  recipes: {
-    ...homeEn.recipes,
-    title: 'de macarons a mayonesa',
-    subtitle: 'La aquafaba no es solo un sustituto: es una herramienta versátil para la cocina moderna',
-    items: [
-      { ...homeEn.recipes.items[0], title: 'merengues', text: 'Crujientes por fuera, suaves por dentro' },
-      { ...homeEn.recipes.items[1], title: 'macarons', text: 'Estructura perfecta sin huevo' },
-      { ...homeEn.recipes.items[2], title: 'mayonesa', text: 'Emulsiones cremosas y estables' },
-      { ...homeEn.recipes.items[3], title: 'cócteles', text: 'Sours y fizzes con espuma estable' },
-      { ...homeEn.recipes.items[4], title: 'bizcochos', text: 'Volumen ligero y estable' },
-      { ...homeEn.recipes.items[5], title: 'pavlova', text: 'Exterior crujiente e interior suave' },
-    ],
+  "industry": {
+    "title": "CONFIANZA EN TODA LA INDUSTRIA ALIMENTARIA",
+    "subtitle": "Cocineros, distribuidores y fabricantes confían en nosotros",
+    "partners": [
+      {
+        "label": "Amazon",
+        "href": "/es/comprar-aquafaba/#contact",
+        "image": "/wp-content/uploads/2025/09/Logo_amazon.webp"
+      },
+      {
+        "label": "Ankorstore",
+        "href": "/es/comprar-aquafaba/#contact",
+        "image": "/wp-content/uploads/2025/09/Logo_Ankorstore.webp"
+      },
+      {
+        "label": "Instantchef",
+        "href": "/es/comprar-aquafaba/#contact",
+        "image": "/wp-content/uploads/2025/09/Logo_Instant-Chef.webp"
+      },
+      {
+        "label": "Maison-Medelys",
+        "href": "/es/comprar-aquafaba/#contact",
+        "image": "/wp-content/uploads/2025/09/Logo_Maison-Medelys_2.webp"
+      },
+      {
+        "label": "The-cocktailist",
+        "href": "/es/comprar-aquafaba/#contact",
+        "image": "/wp-content/uploads/2025/09/Logo_The-cocktailist-.webp"
+      },
+      {
+        "label": "JMillet",
+        "href": "/es/comprar-aquafaba/#contact",
+        "image": "/wp-content/uploads/2025/09/Logo_JMillet_2.webp"
+      },
+      {
+        "label": "Qualifirst",
+        "href": "/es/comprar-aquafaba/#contact",
+        "image": "/wp-content/uploads/2025/09/Logo_Qualityfirst_2.webp"
+      },
+      {
+        "label": "Horeca-Totaal",
+        "href": "/es/comprar-aquafaba/#contact",
+        "image": "/wp-content/uploads/2025/09/Logo_Horeca-Totaal.webp"
+      },
+      {
+        "label": "Baba-Gourmet",
+        "href": "/es/comprar-aquafaba/#contact",
+        "image": "/wp-content/uploads/2025/09/Logo_Baba-gourmet.webp"
+      },
+      {
+        "label": "Chokladhuset",
+        "href": "/es/comprar-aquafaba/#contact",
+        "image": "/wp-content/uploads/2025/09/Logo_Chokladhuset.webp"
+      },
+      {
+        "label": "Vitodistribution",
+        "href": "/es/comprar-aquafaba/#contact",
+        "image": "/wp-content/uploads/2025/09/Logo_Maison-Vito.webp"
+      },
+      {
+        "label": "Botanica",
+        "href": "/es/comprar-aquafaba/#contact",
+        "image": "/wp-content/uploads/2025/09/Logo_Botanica.webp"
+      },
+      {
+        "label": "Provencale",
+        "href": "/es/comprar-aquafaba/#contact",
+        "image": "/wp-content/uploads/2025/09/Aquafaba_Logo_Provencale.webp"
+      },
+      {
+        "label": "Apromo",
+        "href": "/es/comprar-aquafaba/#contact",
+        "image": "/wp-content/uploads/2025/09/Aquafaba_logo_Apromo.webp"
+      }
+    ]
   },
-  industry: {
-    ...homeEn.industry,
-    title: 'CON LA CONFIANZA DE LA INDUSTRIA ALIMENTARIA',
-    subtitle: 'Chefs, distribuidores y fabricantes confían en nosotros',
-  },
-  cta: {
-    ...homeEn.cta,
-    title: '¿Listo para cocinar de forma más inteligente?',
-    subtitle: 'Lleva VERY AQUAFABA a tu cocina o línea de producción',
-    primaryAction: { label: 'ver productos', href: '/es/comprar-aquafaba/' },
-    secondaryAction: { label: 'solicita muestras gratis', href: '/es/comprar-aquafaba/#contact' },
-  },
+  "cta": {
+    "title": "¿Listo para cocinar de forma más inteligente?",
+    "subtitle": "Lleve hoy VERY AQUAFABA a su cocina o a su línea de producción",
+    "primaryAction": {
+      "label": "ver los productos",
+      "href": "/buy-aquafaba/"
+    },
+    "secondaryAction": {
+      "label": "pida muestras gratis",
+      "href": "/buy-aquafaba/#contact"
+    }
+  }
+},
+  currentLanguage: 'ES', languages, logoHref: '/es/', navigation, footer,
 };

@@ -9,7 +9,7 @@ import { FEST_PHOTOS } from './fest-routes.js';
 import JAN_TEXT from './texts/jan.json';
 import { JAN_PHOTOS } from './jan-routes.js';
 import ES_TEXT from './texts/es.json';
-import { ES_HUB, ES_PIECES, ES_BRANCHES } from './es-routes.js';
+import { ES_I18N, ES_PIECES } from './es-routes.js';
 import CALC_EN from './texts/novcalc.en.json';
 import TEXT_DE from './texts/novexp.de.json';
 import TEXT_FR from './texts/novexp.fr.json';
@@ -17,9 +17,11 @@ import TEXT_NL from './texts/novexp.nl.json';
 import CALC_DE from './texts/novcalc.de.json';
 import CALC_FR from './texts/novcalc.fr.json';
 import CALC_NL from './texts/novcalc.nl.json';
+import TEXT_ES from './texts/novexp.es.json';
+import CALC_ES from './texts/novcalc.es.json';
 import { NOVEXP, NOVEXP_I18N } from './novexp-routes.js';
 import { BAKERY_ROUTES, bakeryRoute } from './bakeries-routes.js';
-import { derived, fillStrict, findRoute, fmtValue, whereToBuy, ctaDialog, gramStyle, DEFAULT_IMAGE } from '../applications/index';
+import { derived, fillStrict, findRoute, fmtValue, whereToBuy, gramStyle } from '../applications/index';
 import { UI, LOCALE_TAGS, APP_NAMES, PACK_LABELS } from '../applications/ui';
 import { RES_UI } from './ui';
 import { COUNTRY_SHOPS } from '../applications/country-shops';
@@ -98,6 +100,7 @@ const consumerCopyTokens = {
   liquid_cut: facts.shared.formulation.reduce_other_liquids_pct,
   liquid_pack: gramStyle(PACK_LABELS.en.liquid_1l),
   powder_pack: gramStyle(PACK_LABELS.en.powder_200g),
+  pack_whites_liquid: packs.liquid_1l.egg_whites, pack_whites_powder: packs.powder_200g.egg_whites,
   mayo_g: mayonnaise.dose_g,
   big_bake_g: bigBake, menu_total: bigBake + mousse.dose_g, dessert_total: bigBake + macarons.dose_g,
   pavlova_g: pavlova.aquafaba_g, pavlova_cm: pavlova.diameter_cm,
@@ -267,21 +270,21 @@ const AMAZON_DE_NAMES = { 'Amazon Germany': COUNTRY_SHOPS.DE.href, 'Amazon in Ge
 const AMAZON_DE_PAGE = /\/(germany|austria|allemagne|autriche|deutschland|oesterreich|duitsland|oostenrijk)\/$/;
 const esRoute = (id) => NOVEXP_I18N.es[id][0];
 const WORD_NAMES = {
-  // Spanish (pilot, 15 December): our Spanish pages first; a pack, a recipe or a cocktail with no Spanish page links to
-  // its English page. No countries and no shops: the Spanish pages order through their forms (es-routes.js).
+  // Spanish (15 December, full language since 16 December): every name to its Spanish page. No countries and no shops:
+  // the Spanish pages order through their forms (es-routes.js).
   es: {
-    cocktails: 'en', shops: false,
+    shops: false,
     recipes: {
-      'pisco sour': esRoute('ES-07'), 'roscón de Reyes': esRoute('ES-08'), 'rosca de Reyes': esRoute('ES-08'), 'roscón': esRoute('ES-08'), roscones: esRoute('ES-08'),
-      'San Valentín': esRoute('J-201'), 'aquafaba en polvo': esRoute('P4-069'), 'claras de huevo veganas': esRoute('D-204'),
+      'roscón de Reyes': esRoute('ES-08'), 'rosca de Reyes': esRoute('ES-08'), 'roscón': esRoute('ES-08'), roscones: esRoute('ES-08'),
+      'San Valentín': esRoute('J-201'), 'aquafaba en polvo': bakeryRoute('es', 'powder'), 'claras de huevo veganas': esRoute('D-204'),
       'sustituto del huevo': esRoute('D-214'), 'sustituto de huevo vegetal': esRoute('D-214'), 'carta de cócteles': esRoute('P4-006'),
-      'whiskey sour': '/aquafaba-recipes/whiskey-sour/', merengues: '/aquafaba-recipes/meringues/', 'mousse de chocolate': '/aquafaba-recipes/chocolate-mousse/',
-      macarons: '/aquafaba-recipes/macarons/', mayonesa: '/aquafaba-recipes/mayonnaise/', pavlova: '/aquafaba-recipes/pavlova/',
+      'whiskey sour': '/es/recetas-de-aquafaba/whiskey-sour/', merengues: '/es/recetas-de-aquafaba/merengues/', 'mousse de chocolate': '/es/recetas-de-aquafaba/mousse-de-chocolate/',
+      macarons: '/es/recetas-de-aquafaba/macarons/', mayonesa: '/es/recetas-de-aquafaba/mayonesa/', pavlova: '/es/recetas-de-aquafaba/pavlova/',
     },
     packs: {
-      'Tetrapak de 1 L': '/resources/liquid-aquafaba/1l-tetrapak/', 'Tetrapak líquido de 1 L': '/resources/liquid-aquafaba/1l-tetrapak/',
-      'bag-in-box de 10 L': '/resources/liquid-aquafaba/10l-bag-in-box/', 'IBC de 1 T': '/resources/liquid-aquafaba/1t-ibc/',
-      ...Object.fromEntries([['30 g', '30g'], ['200 g', '200g'], ['3 kg', '3kg']].flatMap(([w, g]) => [`bolsa de ${w}`, `bolsas de ${w}`, `bolsa de polvo de ${w}`].map((n) => [n, `/resources/aquafaba-powder/${g}-pouch/`]))),
+      'Tetrapak de 1 L': bakeryRoute('es', 'tetrapak'), 'Tetrapak líquido de 1 L': bakeryRoute('es', 'tetrapak'),
+      'bag-in-box de 10 L': bakeryRoute('es', 'bib'), 'IBC de 1 T': bakeryRoute('es', 'ibc'),
+      ...Object.fromEntries([['30 g', 'small_pouch'], ['200 g', 'pouch'], ['3 kg', 'large_pouch']].flatMap(([w, k]) => [`bolsa de ${w}`, `bolsas de ${w}`, `bolsa de polvo de ${w}`].map((n) => [n, bakeryRoute('es', k)]))),
     },
     countries: {},
     countryRoot: '',
@@ -314,7 +317,12 @@ const WORD_NAMES = {
 };
 // The dishes a page names on their own ("Mousse", "Cake with 3 eggs", "brownies"): each to its recipe, guide or page.
 const MORE_WORDS = {
-  es: { merengue: '/aquafaba-recipes/meringues/', mousse: '/aquafaba-recipes/chocolate-mousse/', brioche: '/resources/egg-substitutes/egg-free-brioche/' },
+  es: {
+    merengue: '/es/recetas-de-aquafaba/merengues/', mousse: '/es/recetas-de-aquafaba/mousse-de-chocolate/', brioche: esRoute('D-125'),
+    brownies: esRoute('D-211'), muffins: esRoute('D-219'), tortitas: esRoute('D-217'), 'galletas de merengue': esRoute('D-113'),
+    'tarta de limón': esRoute('D-128'), 'crema montada': esRoute('D-127'),
+    dacquoise: bakeryRoute('es', 'dacquoise'), malvaviscos: bakeryRoute('es', 'marshmallows'),
+  },
   en: {
     mousse: '/aquafaba-recipes/chocolate-mousse/', meringue: '/aquafaba-recipes/meringues/', mayo: '/aquafaba-recipes/mayonnaise/',
     cake: '/resources/applications/baking/', cakes: '/resources/applications/baking/',
@@ -457,8 +465,10 @@ const TEXTS = {
   de: { ...TEXT_DE, ...FEST_DE, ...JAN_TEXT.de },
   fr: { ...TEXT_FR, ...FEST_FR, ...JAN_TEXT.fr },
   nl: { ...TEXT_NL, ...FEST_NL, ...JAN_TEXT.nl },
+  // Spanish, full language (16 December 2026): seo/es-tr/import.mjs writes the November and December pages here.
+  es: TEXT_ES,
 };
-const CALC = { de: CALC_DE, fr: CALC_FR, nl: CALC_NL };
+const CALC = { de: CALC_DE, fr: CALC_FR, nl: CALC_NL, es: CALC_ES };
 const noTags = (s) => String(s || '').replace(/<[^>]+>/g, '');
 // Keep links to registered pages.
 const LIVE = new Set(ROUTES);
@@ -503,11 +513,11 @@ function buildTranslated(id, gen, locale) {
   const parents = branchOf(route, locale);
   const seen = new Set([route]);
   const own = (d.end.anchors || []).filter((a) => a.url && LIVE.has(a.url.split('#')[0]))
-    .map((a) => ({ href: consumer ? localizedHref(a.url, locale) : a.url, label: noTags(copy(a.text)) }));
+    .map((a) => ({ href: consumer || locale === 'es' ? localizedHref(a.url, locale) : a.url, label: noTags(copy(a.text)) }));
   const related = [...own, ...parents.map((p) => ({ href: p.href, label: p.name })), { href: RESOURCES_ROOTS[locale], label: l.resourcesLink || l.resourcesName }, { href: buy, label: l.productsLink }]
     .filter((x) => x.href && !seen.has(x.href) && seen.add(x.href));
   const html = [d.intro.texto, ...d.content.secciones.map((s) => s.texto)].map((value) => (
-    consumer
+    consumer || locale === 'es'
       ? liveLinks(blocks(copy(value)).replace(/href="([^"]*)"/g, (_, href) => `href="${localizedHref(href, locale)}"`))
       : liveLinks(value)
   ));
@@ -548,9 +558,9 @@ const translated = Object.entries(TEXTS).flatMap(([locale, texts]) => Object.ent
 // gave the facts), so it is laid out like the English pages: paragraphs, each anchor on its own words, leftovers to the
 // links list. The words that name our pages link as in the other languages (WORD_NAMES.es); no shop: the purchase block and the button
 // under the lead open the dialog on the contact form and the B2B form. The breadcrumb parent is the Spanish hub.
-const ES_PHOTOS = { 'ES-01': PHOTOS['P4-087'], 'ES-07': `${C}PISCO-SOUR.webp`, 'ES-08': '/wp-content/uploads/2026/11/christmas-brioche-cinnamon-rolls.webp' };
+const ES_PHOTOS = { 'ES-01': PHOTOS['P4-087'], 'ES-08': '/wp-content/uploads/2026/11/christmas-brioche-cinnamon-rolls.webp' };
 const esPhoto = (id) => PHOTOS[id] || ES_PHOTOS[id];
-const esBranch = (route) => route.slice(ES_HUB.length).split('/')[0];
+const esBranch = (route) => route.slice(RESOURCES_ROOTS.es.length).split('/')[0];
 
 function buildSpanish(id) {
   const [route, title] = NOVEXP_I18N.es[id];
@@ -563,52 +573,41 @@ function buildSpanish(id) {
   const left = placeLinks(htmls, d.end.anchors || [], route);
   const linked = wordLinks(htmls, 'es', route);
   sections.forEach((s, i) => { s.html = linked[i + 1]; });
-  // Go further: the anchors the text did not take, the other pages of the same branch, the hub.
-  const siblings = Object.values(NOVEXP_I18N.es).filter(([href]) => esBranch(href) === esBranch(route)).map(([href, label]) => ({ href, label }));
+  // Go further: the anchors the text did not take, the other pilot pages of the same branch (the ordering page: every page
+  // under it), the branch and the hub.
+  const pool = id === 'ES-01' ? NOVEXP_I18N.es : ES_I18N;
+  const siblings = Object.values(pool).filter(([href]) => esBranch(href) === esBranch(route)).map(([href, label]) => ({ href, label }));
+  const parents = branchOf(route, 'es').filter((p) => p.href !== route);
   const seen = new Set([route]);
-  const related = [...left, ...siblings, { href: ES_HUB, label: l.resourcesLink }].filter((x) => !seen.has(x.href) && seen.add(x.href));
+  const related = [...left, ...siblings, ...parents.map((p) => ({ href: p.href, label: p.name })), { href: RESOURCES_ROOTS.es, label: l.resourcesLink }].filter((x) => !seen.has(x.href) && seen.add(x.href));
   const content = {
     locale: 'es', route, type: 'editorial', section: 'novexp', key: id,
     source: { event: gen.id, lote: gen.lote, piece: ES_PIECES[id] },
     ...dated('es'),
     seo: { title: d.intro.title, description: d.intro.description, image: esPhoto(id) },
     heroImage: esPhoto(id),
-    hero: { eyebrow: ES_BRANCHES[esBranch(route)], title, text: '', html: linked[0] },
+    hero: { eyebrow: parents.at(-1)?.name || RES_UI.es.sections['where-to-buy'], title, text: '', html: linked[0] },
     sections,
     faq: { title: l.faqTitle, items: d.end.faq.map((f) => ({ q: plain(f.question), a: plain(f.answer) })) },
     // The last section already says how to order: the block under it is the button alone.
     whereToBuy: { ...whereToBuy('es', null, '#contact', route, title), title: null },
     related: { title: l.relatedTitle, items: related },
-    breadcrumbs: [{ name: l.resourcesName, href: ES_HUB }, { name: title, href: route }],
+    breadcrumbs: [
+      { name: l.home, href: localeChrome('es').logoHref },
+      { name: l.resourcesName, href: RESOURCES_ROOTS.es },
+      ...parents,
+      { name: title, href: route },
+    ],
   };
   content.jsonLd = applicationJsonLd(content);
   return content;
 }
 
-// The Spanish hub: one card per page (its H1, its description, its photo), the seasonal roscón first. H1, title and
-// description are the approved plan's. "Contacto" in the menu opens the dialog the hub carries.
-function buildSpanishHub() {
-  const order = ['ES-08', ...Object.keys(NOVEXP_I18N.es).filter((id) => id !== 'ES-08')];
-  const description = 'Guías en español para usar VERY AQUAFABA: cuánta aquafaba por clara y por huevo, cócteles sin clara, el polvo y cómo pedirla desde su país.';
-  return {
-    locale: 'es', route: ES_HUB, type: 'resources',
-    seo: { title: 'Recursos sobre aquafaba en español | VERY AQUAFABA', description, image: DEFAULT_IMAGE },
-    hero: { eyebrow: UI.es.resourcesName, title: 'Aquafaba para su cocina, su obrador o su barra', text: description },
-    sections: [
-      { type: 'cards', id: 'pages', items: order.map((id) => {
-        const [href, title] = NOVEXP_I18N.es[id];
-        return { href, title, text: ES_TEXT[ES_PIECES[id]].data.intro.description, image: esPhoto(id), label: UI.es.cardCta };
-      }) },
-      { type: 'dialog', id: 'contact', cta: ctaDialog('es', { label: UI.es.resourcesName, route: ES_HUB }) },
-    ],
-  };
-}
-export const spanishHub = { [ES_HUB]: buildSpanishHub() };
 
 // Only the topics whose copy has come back are built; the routes of the others wait.
 export const novexpPages = Object.fromEntries([
   ...Object.entries(GENERATED).filter(([id]) => NOVEXP[id]).map(([id, gen]) => [NOVEXP[id][0], build(id, gen)]),
   ...translated,
-  ...Object.keys(NOVEXP_I18N.es).map((id) => [NOVEXP_I18N.es[id][0], buildSpanish(id)]),
+  ...Object.keys(ES_I18N).map((id) => [ES_I18N[id][0], buildSpanish(id)]),
 ]);
 export const novexpBuilt = new Set(Object.keys(novexpPages));

@@ -83,7 +83,7 @@ export default function CtaDialog({ content }) {
   const shops = [
     shop && { ...shop, hint: host(shop.href) },
     ...(country === 'FR' && content.whisky ? content.whisky.links.map((l) => ({ ...l, name: 'whisky.fr', hint: l.label })) : []),
-    path === 'pro' && country === 'FR' && { ...content.medelys, name: 'pro.medelys.fr', hint: content.medelys.label },
+    path === 'pro' && country === 'FR' && content.medelys && { ...content.medelys, name: 'pro.medelys.fr', hint: content.medelys.label },
   ].filter(Boolean);
 
   return (

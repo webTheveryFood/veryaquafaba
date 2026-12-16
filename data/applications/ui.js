@@ -4,6 +4,7 @@
 // Rule: no em dash / en dash anywhere in this file (client, 2026-09-21: no dashes at all;
 // the CTA labels use a colon instead of the dash of the original mockup).
 import { COUNTRY_SHOPS } from './country-shops.js';
+import UI_ES from './ui.es.json';
 
 export const LOCALE_TAGS = { en: 'en-GB', de: 'de-DE', fr: 'fr-FR', nl: 'nl-NL', es: 'es-ES' };
 
@@ -255,8 +256,8 @@ export const UI = {
     home: 'Home', resourcesName: 'Bronnen', resourcesSeoTitle: 'Bronnen over aquafaba voor professionals', resourcesTitle: 'Bronnen over aquafaba voor professionals', resourcesText: 'Gidsen, tools en antwoorden voor professionals die eiwit vervangen door aquafaba: hoeveel u gebruikt, welk formaat u kiest en waar u het koopt.', resourcesLink: 'Alle professionele gidsen', guidesLink: 'Vloeibaar of poeder? Bekijk onze professionele gidsen', cardCta: 'Lees de gids',
     recipeToApp: 'Vloeibaar of poeder voor deze toepassing? Lees de professionele gids',
   },
-  // Spanish pilot (/es/recursos/): only the strings its pages show. No shop button (buyCta null) and no recipe or guide
-  // links: the Spanish recipes are the hidden originals.
+  // Spanish: the pilot's strings (/es/recursos/, 10 December 2026), completed from ui.es.json below since Spanish became a
+  // full language (16 December). No shop button (buyCta null): Spanish pages end on the forms.
   es: {
     updatedLabel: 'Actualizado', faqTitle: 'Preguntas frecuentes', buyTitle: 'Cómo pedir VERY AQUAFABA',
     buyCta: null, sheetCta: 'Pedir la ficha técnica',
@@ -294,3 +295,9 @@ export const RECIPE_TO_APPLICATION = {
   'recipe:whiskey-sour': 'cocktails',
   'recipe:how-to-use-aquafaba-in-baking': 'baking',
 };
+
+// Spanish, full language (16 December 2026): the tables the pilot did not need and the rest of UI, translated from the
+// English entries (seo/es-tr/import.mjs writes ui.es.json).
+const ES_TABLES = { TITLES, APP_PHRASE, APP_NAMES, ANSWER, YIELD_UNITS, UNIT_WORDS, STORAGE_LABELS, ROW_LABELS, FORMAT_LABELS, PACK_LABELS, RECONSTITUTION_LABELS };
+for (const [name, value] of Object.entries(UI_ES.tables)) ES_TABLES[name].es = value;
+Object.assign(UI.es, UI_ES.UI);

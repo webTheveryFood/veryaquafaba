@@ -6,13 +6,15 @@ import COCKTAILS_EN from './texts/cocktails.en.js';
 import COCKTAILS_DE from './texts/cocktails.de.js';
 import COCKTAILS_FR from './texts/cocktails.fr.js';
 import COCKTAILS_NL from './texts/cocktails.nl.js';
+import COCKTAILS_ES from './texts/cocktails.es.js';
 import { COCKTAIL_PHOTOS } from './cocktail-photos.js';
 import FOAM_EN from './texts/foam.en.js';
 import FOAM_DE from './texts/foam.de.js';
 import FOAM_FR from './texts/foam.fr.js';
 import FOAM_NL from './texts/foam.nl.js';
+import FOAM_ES from './texts/foam.es.js';
 
-const FOAM_TEXTS = { en: FOAM_EN, de: FOAM_DE, fr: FOAM_FR, nl: FOAM_NL };
+const FOAM_TEXTS = { en: FOAM_EN, de: FOAM_DE, fr: FOAM_FR, nl: FOAM_NL, es: FOAM_ES };
 
 // Every foam page of a language, the foamer hub first. The cocktails
 // guide and the bars page link to all of them, so none is more than one click from either.
@@ -22,7 +24,7 @@ export function foamLinks(locale) {
   return Object.keys(FOAM_SLUGS).filter((k) => FOAM_SLUGS[k][locale] && T.pages[k]).map((k) => ({ href: foamRoute(locale, k), label: T.pages[k].h1 }));
 }
 
-const COCKTAIL_TEXTS = { en: COCKTAILS_EN, de: COCKTAILS_DE, fr: COCKTAILS_FR, nl: COCKTAILS_NL };
+const COCKTAIL_TEXTS = { en: COCKTAILS_EN, de: COCKTAILS_DE, fr: COCKTAILS_FR, nl: COCKTAILS_NL, es: COCKTAILS_ES };
 
 // The cocktail expansion pages (data/resources/cocktails.js) of a language, linked from the
 // cocktails guide and its children. Built from the routes and the texts only, so this module
@@ -60,7 +62,7 @@ export function cocktailCards(locale, except) {
 export const uniqueLinks = (links) => links.filter((l, i, all) => l && all.findIndex((o) => o?.href === l.href) === i);
 
 // The Compare alternatives section of the egg substitutes hub; every comparison page links back to it.
-const COMPARE_LABEL = { en: 'Compare alternatives, for pastry and for bars', de: 'Alternativen vergleichen, für Konditorei und Bar', fr: 'Comparer les alternatives, en pâtisserie et au bar', nl: 'Alternatieven vergelijken, voor banketbakkerij en bar' };
+const COMPARE_LABEL = { en: 'Compare alternatives, for pastry and for bars', de: 'Alternativen vergleichen, für Konditorei und Bar', fr: 'Comparer les alternatives, en pâtisserie et au bar', nl: 'Alternatieven vergelijken, voor banketbakkerij en bar', es: 'Comparar alternativas, en pastelería y en la barra' };
 export const compareLink = (locale) => ({ href: `${SECTION_ROOTS['egg-substitutes'][locale]}#compare`, label: COMPARE_LABEL[locale] });
 
 // Links from the application guides and their children to the set-2 sections: the
@@ -72,7 +74,7 @@ export function sectionLinks(locale, key) {
   const aud = APPLICATION_AUDIENCE[key];
   return [
     ...(key === 'cocktails' ? [...foamLinks(locale), ...cocktailTopicLinks(locale)] : []),
-    ...(key === 'macarons' ? [{ href: bakeryRoute(locale, 'raspberry'), label: { en: 'Raspberry macarons with reduced aquafaba', fr: 'Macarons à la framboise avec aquafaba réduit', de: 'Himbeer-Macarons mit reduziertem Aquafaba', nl: 'Frambozenmacarons met ingekookte aquafaba' }[locale] }] : []),
+    ...(key === 'macarons' ? [{ href: bakeryRoute(locale, 'raspberry'), label: { en: 'Raspberry macarons with reduced aquafaba', fr: 'Macarons à la framboise avec aquafaba réduit', de: 'Himbeer-Macarons mit reduziertem Aquafaba', nl: 'Frambozenmacarons met ingekookte aquafaba', es: 'Macarons de frambuesa con aquafaba reducida' }[locale] }] : []),
     aud && pro[aud] ? { href: topicRoute(locale, 'professional', aud), label: pro[aud].crumb } : null,
     ref.reconstitution ? { href: topicRoute(locale, 'reference', 'reconstitution'), label: ref.reconstitution.crumb } : null,
   ].filter(Boolean);
