@@ -1,6 +1,5 @@
 // Second intro paragraph, per locale, keyed by the section title (same mechanism
 // the German branch already used). Bold spans mirror the original WordPress page.
-// Falls back to English if the title doesn't match a known locale.
 const SECOND_PARAGRAPH_HTML = {
   'more than chickpea water':
     '<b>VERY AQUAFABA</b> takes this natural base and transforms it into a <b>professional ingredient</b>: filtered, refined, and standardized for reliable performance in every batch. <b>Clean-label and easy to handle</b>, it’s designed to bring stable whipping, binding, and emulsifying power to chefs, bakers, and manufacturers at scale.',
@@ -10,12 +9,15 @@ const SECOND_PARAGRAPH_HTML = {
     '<b>VERY AQUAFABA</b> prend cette base naturelle et la transforme en <b>ingrédient professionnel</b> : filtré, affiné et standardisé pour une performance fiable à chaque lot. <b>Clean label et facile à utiliser</b>, il apporte aux chefs, pâtissiers et industriels une puissance de foisonnement, de liaison et d’émulsion stable, adaptée aux besoins à grande échelle.',
   'Meer dan kikkererwtenwater':
     '<b>VERY AQUAFABA</b> neemt deze natuurlijke basis en transformeert het tot een <b>professioneel ingrediënt</b>: gefilterd, verfijnd en gestandaardiseerd voor betrouwbare prestaties in elke batch. <b>Clean-label en eenvoudig in gebruik</b>, biedt het chefs, bakkers en producenten een stabiele klop-, bind- en emulgeerkracht, perfect geschikt voor grootschalige toepassingen.',
-  'Más que agua de garbanzos':
-    '<b>VERY AQUAFABA</b> transforma esta base natural en un <b>ingrediente profesional</b>: filtrado, refinado y estandarizado para ofrecer un rendimiento fiable en cada lote. <b>Clean label y fácil de usar</b>, aporta una capacidad estable para montar, ligar y emulsionar en cocinas, pastelerías y procesos industriales a gran escala.',
+  'más que agua de garbanzo':
+    '<b>VERY AQUAFABA</b> toma esta base natural y la convierte en un <b>ingrediente profesional</b>: filtrada, refinada y estandarizada para un resultado fiable en cada lote. <b>Clean-label y fácil de manejar</b>, está pensada para dar a cocineros, panaderos y fabricantes una capacidad estable de montar, ligar y emulsionar, a escala.',
 };
 
+// A title with no entry here shows the page's own paragraph, never the English one
+// (the Spanish page fell back to English until 16 December 2026).
 function IntroSecondParagraph({ content }) {
-  const html = SECOND_PARAGRAPH_HTML[content.title] || SECOND_PARAGRAPH_HTML['more than chickpea water'];
+  const html = SECOND_PARAGRAPH_HTML[content.title];
+  if (!html) return <p className="p1">{content.paragraphs[1]}</p>;
   return <p className="p1" dangerouslySetInnerHTML={{ __html: html }} />;
 }
 
