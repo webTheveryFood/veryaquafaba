@@ -460,3 +460,12 @@ body {
     --padding-bottom: 70vw;
   }
 }
+
+/* Spanish Products page: it loads the English Elementor sheet (post-85), whose 35px fits
+   "FEATURE" but lets the egg icon cover "CARACTERÍSTICA". Same sizes as the French sheet. */
+@media (max-width: 1024px) {
+  html[lang^="es"] .elementor-85 .elementor-element.elementor-element-edd7774 { font-size: 28px; }
+}
+@media (max-width: 767px) {
+  html[lang^="es"] .elementor-85 .elementor-element.elementor-element-edd7774 { font-size: 18px; }
+}
