@@ -4,6 +4,7 @@ import en from './texts/bakeries.en.js';
 import fr from './texts/bakeries.fr.js';
 import de from './texts/bakeries.de.js';
 import nl from './texts/bakeries.nl.js';
+import es from './texts/bakeries.es.js';
 import { localizedBakeryTokens, localizedBakeryTool, bakeryExtraLabels, localizedPackFinder, localizedBakerySource } from './bakeries-localization.js';
 import { BAKERY_LOCALE_ROUTES, BAKERY_CHILD_KEYS } from './bakeries-routes.js';
 import { siteTokens } from './topics';
@@ -134,6 +135,8 @@ Object.assign(t, {
   freeze_portion_min: number(fz.portion_g[0]), freeze_portion_max: number(fz.portion_g[1]),
   whites_1_liquid: number(facts.shared.ratio.egg_white_liquid_g),
   eggs_2_liquid: number(2 * facts.shared.ratio.egg_liquid_g), eggs_3_liquid: number(3 * facts.shared.ratio.egg_liquid_g),
+  eggs_4_liquid: number(4 * facts.shared.ratio.egg_liquid_g),
+  whites_2_liquid: number(2 * facts.shared.ratio.egg_white_liquid_g), whites_3_liquid: number(3 * facts.shared.ratio.egg_white_liquid_g), whites_4_liquid: number(4 * facts.shared.ratio.egg_white_liquid_g),
   baking_chill: fmtValue('en', facts.applications.baking.process.find((p) => p.key === 'chill').value),
   // Mayonnaise at production scale: batches and kilos from the large packs.
   mayonnaise_kg_per_batch: number(facts.applications.mayonnaise.yield.count / 1000),
@@ -384,7 +387,7 @@ function build(key, text) {
 return Object.fromEntries(Object.entries(texts).map(([key, text]) => [BAKERY_ROUTES[key], build(key, text)]));
 }
 
-export const bakeryPages = Object.assign({}, ...Object.entries({ en, fr, de, nl }).map(([locale, texts]) => buildLocale(locale, texts)));
+export const bakeryPages = Object.assign({}, ...Object.entries({ en, fr, de, nl, es }).map(([locale, texts]) => buildLocale(locale, texts)));
 // Tools of the expansion recipes, written like the six application tools ("Pavlova: quantity calculator"), then the pack finder.
 export const bakeryToolCards = (locale) => {
   const T = RES_UI[locale].toolsPage;

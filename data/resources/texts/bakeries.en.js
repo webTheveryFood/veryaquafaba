@@ -1005,18 +1005,22 @@ ${grid(['What you replace', 'VERY AQUAFABA'], [
 <p>Mayonnaise is not whipped. It uses aquafaba to build an emulsion with oil.</p>`,
       },
       {
-        id: 'wrong', title: 'What should you check when the foam goes wrong?',
-        html: `${grid(['What you see', 'Why', 'Fix'], [
+        id: 'wrong', title: 'Why won\'t your aquafaba whip?',
+        html: `<p>Aquafaba whips because the cooking water of chickpeas carries soluble proteins and polysaccharides. The whisk drives air into the liquid and they trap it, which is why aquafaba behaves like egg white in the bowl. When the foam stays flat, something kept them from holding the air: fat, warmth, a liquid that is too thin, or powder used dry.</p>
+${grid(['What you see', 'Why', 'Fix'], [
   ['Foam never reaches full volume', 'Grease on the bowl or whisk', 'Use clean, grease-free equipment'],
   ['Foam builds slowly and stays weak', 'Aquafaba is too warm', 'Chill it before whipping'],
   ['Syrup beads on meringues', 'Sugar went in faster than it could dissolve', 'Add it gradually at medium speed'],
   ['Volume drops before piping or folding', 'The finished foam was left standing', 'Prepare the next step before you whip'],
   ['Powder does not foam', 'It was used dry', 'Make it up with water before whipping'],
+  ['Foam stays loose and watery', 'Liquid drained from a tin is too thin', 'Reduce it gently, then weigh it again'],
 ])}`,
       },
     ],
     faq: [
       { q: 'How long does it take me to whip aquafaba?', a: 'For the meringue method, {meringue_dose}g chilled to {meringue_chill} °C reaches soft peaks in about {meringue_whip} minutes on high speed.' },
+      { q: 'Why won\'t my aquafaba whip?', a: 'Look for grease on the bowl or whisk first, then the temperature: chill the aquafaba to {meringue_chill} °C before it goes in. Liquid drained from a tin can also be too thin, so reduce it gently before you weigh it.' },
+      { q: 'Why does aquafaba whip?', a: 'It carries soluble proteins and polysaccharides from cooking the chickpeas, and those trap the air the whisk drives in.' },
       { q: 'Do I need cream of tartar?', a: 'It is optional. The meringue method uses 2g of cream of tartar or 1g of citric acid as an optional stabiliser.' },
       { q: 'Can I whip aquafaba powder?', a: 'Yes. Make it up with water first, chill it, then whip it.' },
       { q: 'How do I know when I have soft peaks?', a: 'Lift the whisk. The peak forms and bends over.' },
@@ -1032,7 +1036,14 @@ ${grid(['What you replace', 'VERY AQUAFABA'], [
     description: 'Replace a whole egg with {egg_liquid}g of aquafaba in cakes, cookies, muffins and brioche: how it goes in, the liquid adjustment, and what to watch in the bake.',
     lead: 'A whole egg in a cake is there to bind the batter and carry moisture, and {egg_liquid}g of VERY AQUAFABA does that job in its place. No whipping is needed for that: the aquafaba goes in with the wet ingredients. The one adjustment is the water. Aquafaba is about {water_aquafaba_pct} percent water against {water_egg_pct} percent for an egg, so the other liquids come down by {reduce_liquids} percent and the bake runs until the centre is set.',
     sections: [
-      { id: 'dose', title: 'How much aquafaba replaces one whole egg?', html: `<p>Use {egg_liquid}g of liquid aquafaba per whole egg, weighed. With powder, make it up first at {white_powder}g per {white_water} ml of water and count the same {egg_liquid}g of made-up aquafaba. A recipe with three eggs takes {eggs_3_liquid}g. The egg-white rule is different: {white_liquid}g per white, whipped when the white was whipped.</p>
+      { id: 'dose', title: 'How much aquafaba replaces one whole egg?', html: `<p>Use {egg_liquid}g of liquid aquafaba per whole egg, weighed. With powder, make it up first at {white_powder}g per {white_water} ml of water and count the same {egg_liquid}g of made-up aquafaba. The egg-white rule is different: {white_liquid}g per white, whipped when the white was whipped.</p>
+<p>Weigh it for the eggs in your recipe, whole or whites only:</p>
+${grid(['Eggs in the recipe', 'Whole eggs', 'Whites only'], [
+        ['1', '{egg_liquid}g', '{white_liquid}g'],
+        ['2', '{eggs_2_liquid}g', '{whites_2_liquid}g'],
+        ['3', '{eggs_3_liquid}g', '{whites_3_liquid}g'],
+        ['4', '{eggs_4_liquid}g', '{whites_4_liquid}g'],
+      ])}
 <p>So the first question is which job the egg was doing. If the recipe separated the eggs and whipped the whites, treat the whites as whites. If the eggs went in whole, as in most cakes, cookies and muffins, use the whole-egg rule below.</p>` },
       { id: 'bakes', title: 'How does the aquafaba go into each bake?', html: `${grid(['What you bake', 'How the aquafaba goes in', 'What it brings'], [
         ['Cakes, cookies and muffins', 'Mixed with the sugar before it meets the fat', 'A more stable emulsion'],
@@ -1054,6 +1065,7 @@ ${grid(['What you replace', 'VERY AQUAFABA'], [
     ],
     faq: [
       { q: 'How much aquafaba equals one egg?', a: '{egg_liquid}g of liquid aquafaba for a whole egg and {white_liquid}g for an egg white. Two whole eggs are {eggs_2_liquid}g.' },
+      { q: 'How much aquafaba do I need for 3 eggs?', a: '{eggs_3_liquid}g of liquid aquafaba for three whole eggs, or {whites_3_liquid}g if the recipe only uses the whites. With whole eggs, bring the other liquids down by {reduce_liquids} percent.' },
       { q: 'Do I need to whip aquafaba when it replaces whole eggs?', a: 'No. Where the egg binds and brings moisture, as in cookies, muffins and brioche, the aquafaba goes in unwhipped. Whip it only where the recipe whipped the eggs for air.' },
       { q: 'Why is my batter wetter with aquafaba?', a: 'Aquafaba is about {water_aquafaba_pct} percent water against {water_egg_pct} percent for an egg. Reduce the other liquids by {reduce_liquids} percent.' },
       { q: 'Can I use aquafaba powder to replace whole eggs?', a: 'Yes. Make it up with water at {white_powder}g per {white_water} ml, then count {egg_liquid}g of made-up aquafaba per whole egg.' },

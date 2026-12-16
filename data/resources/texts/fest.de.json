@@ -2566,6 +2566,10 @@
             "texto": "Prüfen Sie vor dem Kauf auf der Kichererbsendose, ob Salz oder Aromen zugesetzt sind. Und prüfen Sie, ob Ihr Rezept das abgegossene Wasser aus der Dose zulässt."
           },
           {
+            "h2": "In welchem Regal finden Sie Aquafaba?",
+            "texto": "Gebrauchsfertiges VERY AQUAFABA steht weder im Supermarktregal noch in der Drogerie: Sie bestellen es online, in Deutschland und Österreich bei Amazon, in der Schweiz bei Siradis. Das {liquid_pack} enthält die Flüssigkeit für {pack_whites_liquid} Eiweiße, der {powder_pack} ergibt angerührt {pack_whites_powder}. Aus anderen Ländern <a href=\"/buy-aquafaba/#contact\">schicken Sie uns eine Anfrage</a>, und wir sagen Ihnen, wie Sie bestellen.\n\nIm Supermarkt steckt das Aquafaba, das Sie heute mitnehmen können, in einer Dose Kichererbsen, im Regal mit den Hülsenfrüchten. Das Wasser, das Sie davon abgießen, ist ebenfalls Aquafaba. Nehmen Sie eine Dose ohne zugesetztes Salz und ohne Aromen."
+          },
+          {
             "h2": "Können Sie stattdessen das Wasser aus der Dose nehmen?",
             "texto": "Gießen Sie die Kichererbsen durch ein Sieb über einer Schüssel ab. Planen Sie mit der <a href=\"/resources/reference/aquafaba-per-can/\">üblichen Menge aus einer Dose</a> und sehen Sie dann auf der Küchenwaage nach, wie viel Sie tatsächlich haben.\n\nWenn das Rezept mehr braucht, als Sie abgießen, oder ein bestimmtes Fertigprodukt verlangt, lesen Sie das Rezept genau, bevor Sie etwas ersetzen."
           },
@@ -2592,6 +2596,14 @@
           {
             "question": "Gibt es VERY AQUAFABA im Supermarkt?",
             "answer": "VERY AQUAFABA wird online über die Händler verkauft, die für jedes Land aufgeführt sind. Wenn Sie heute eine Lösung aus dem Supermarkt brauchen, prüfen Sie, ob Ihr Rezept das abgegossene Wasser aus einer Kichererbsendose zulässt."
+          },
+          {
+            "question": "Wo finde ich Aquafaba im Supermarkt?",
+            "answer": "Fertiges VERY AQUAFABA bestellen Sie online, im Regal steht es nicht. Für ein Rezept noch heute greifen Sie zu Kichererbsen in der Dose bei den Hülsenfrüchten und fangen das Wasser beim Abgießen auf."
+          },
+          {
+            "question": "Gibt es Aquafaba in der Drogerie?",
+            "answer": "VERY AQUAFABA bestellen Sie online statt in der Drogerie: in Deutschland und Österreich bei Amazon, in der Schweiz bei Siradis."
           },
           {
             "question": "Was kaufe ich im Supermarkt, wenn ich heute Aquafaba brauche?",

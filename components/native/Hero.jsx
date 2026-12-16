@@ -22,7 +22,7 @@ export default function Hero({ hero, titleAs: TitleTag = 'h1', titleClass, bread
           ) : null}
           {hero.eyebrow ? <p className="va-eyebrow">{hero.eyebrow}</p> : null}
           <TitleTag className={titleClass}>{hero.title}</TitleTag>
-          {hero.text ? <p className="va-hero-text">{hero.text}</p> : null}
+          {hero.textHtml ? <p className="va-hero-text" dangerouslySetInnerHTML={{ __html: hero.textHtml }} /> : hero.text ? <p className="va-hero-text">{hero.text}</p> : null}
           {hero.href ? <a className="va-button" href={hero.href}>{hero.label || 'Discover'}</a> : null}
           {hero.links?.length ? (
             <nav className="va-hero-links">

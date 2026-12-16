@@ -13,10 +13,12 @@ import TEXTS_EN from './texts/cocktails.en.js';
 import TEXTS_DE from './texts/cocktails.de.js';
 import TEXTS_FR from './texts/cocktails.fr.js';
 import TEXTS_NL from './texts/cocktails.nl.js';
+import TEXTS_ES from './texts/cocktails.es.js';
 import FOAM_EN from './texts/foam.en.js';
 import FOAM_DE from './texts/foam.de.js';
 import FOAM_FR from './texts/foam.fr.js';
 import FOAM_NL from './texts/foam.nl.js';
+import FOAM_ES from './texts/foam.es.js';
 import { COCKTAIL_PHOTOS } from './cocktail-photos.js';
 import { cocktailTopicLinks, cocktailCards, compareLink, uniqueLinks } from './section-links.js';
 import { comparisonTable } from './comparison.js';
@@ -28,7 +30,7 @@ import { comparisonTable } from './comparison.js';
 // texts/cocktails.<locale>.js never carries a number of its own. A page exists only where
 // its slug (routes.js) and its text exist.
 
-const TEXTS = { en: TEXTS_EN, de: TEXTS_DE, fr: TEXTS_FR, nl: TEXTS_NL };
+const TEXTS = { en: TEXTS_EN, de: TEXTS_DE, fr: TEXTS_FR, nl: TEXTS_NL, es: TEXTS_ES };
 const C = facts.cocktail_recipes;
 const { ratio } = facts.shared;
 const rec = facts.shared.powder_reconstitution;
@@ -289,7 +291,7 @@ function buildChild(locale, key, child) {
 // hub and its three sets, under the cocktails guide. Competitor labels come from facts.foamers
 // with their sources (each language file carries the translated label text, table headings and
 // doses); the cocktail dose and the packs from the same tokens as the cocktail pages.
-const FOAM = { en: FOAM_EN, de: FOAM_DE, fr: FOAM_FR, nl: FOAM_NL };
+const FOAM = { en: FOAM_EN, de: FOAM_DE, fr: FOAM_FR, nl: FOAM_NL, es: FOAM_ES };
 const F = facts.foamers;
 const FOAM_KEYS = Object.keys(FOAM_SLUGS);
 const FOAM_HUB = 'cocktail-foamer';
@@ -313,8 +315,8 @@ const FOAM_COMPARISONS = ['vegg-white-alternative', 'fee-foam-alternative', 'ms-
 function labelsTable(locale, rowKeys) {
   const L = FOAM[locale].labels.table || {};
   const heads = L.heads || ['Foamer', 'What the label lists', 'Alcohol', 'Declared allergens', 'Source'];
-  // FR and DE set a space before the percent sign; the Imbibe source carries its date in the page language.
-  const pct = (v) => (locale === 'fr' || locale === 'de' ? v.replace(/(\d)%/g, '$1 %') : v);
+  // FR, DE and ES set a space before the percent sign; the Imbibe source carries its date in the page language.
+  const pct = (v) => (['fr', 'de', 'es'].includes(locale) ? v.replace(/(\d)%/g, '$1 %') : v);
   const tr = (v) => pct(L.values?.[v] ?? v.replace(F.imbibe.date, FOAM[locale].labels.imbibeDate ?? F.imbibe.date));
   const rows = [['very', F.very], ...rowKeys.map((k) => [k, F.rows[k]])]
     .map(([k, r]) => [r.name, L.ingredients?.[k] ?? r.label, tr(r.alcohol), tr(r.allergens), tr(r.source_text)]);
@@ -331,7 +333,7 @@ ${rows.map((r) => `<tr>${r.map((c, i) => `<td data-label="${heads[i]}">${c}</td>
 function foamerComparison(locale, rowKeys, doseVars) {
   const FL = FOAM[locale].labels;
   const L = FL.table || {};
-  const pct = (v) => (locale === 'fr' || locale === 'de' ? v.replace(/(\d)%/g, '$1 %') : v);
+  const pct = (v) => (['fr', 'de', 'es'].includes(locale) ? v.replace(/(\d)%/g, '$1 %') : v);
   const tr = (v) => pct(L.values?.[v] ?? v);
   const brands = rowKeys.map((k) => {
     const r = F.rows[k];

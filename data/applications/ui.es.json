@@ -1,0 +1,149 @@
+{
+  "tables": {
+    "TITLES": {
+      "meringue": {
+        "title": "Merengue de aquafaba: {dose} g y el mismo peso de azúcar",
+        "h1": "Merengue de aquafaba: ¿líquida o en polvo?",
+        "keyword": "merengue de aquafaba",
+        "description": "Merengue de aquafaba con dos ingredientes, {dose} g de aquafaba y el mismo peso de azúcar: método, soluciones y formato adecuado."
+      },
+      "chocolate-mousse": {
+        "title": "Mousse de chocolate con aquafaba: ¿líquida o en polvo?",
+        "h1": "Mousse de chocolate con aquafaba: ¿líquida o en polvo?",
+        "keyword": "mousse de chocolate con aquafaba"
+      },
+      "mayonnaise": {
+        "title": "Mayonesa vegana con aquafaba: ¿líquida o en polvo?",
+        "h1": "Mayonesa vegana con aquafaba: ¿líquida o en polvo?",
+        "keyword": "mayonesa vegana"
+      },
+      "baking": {
+        "title": "Aquafaba para hornear: {egg_liquid} g por huevo",
+        "h1": "Aquafaba para hornear: ¿líquida o en polvo?",
+        "keyword": "aquafaba para hornear",
+        "description": "Aquafaba para hornear: {egg_liquid} g por cada huevo entero, de la genovesa al brioche. Qué ajustar en su receta y qué formato usar."
+      },
+      "cocktails": {
+        "title": "Aquafaba en cócteles: {dose} ml por bebida, dos shakes",
+        "h1": "Aquafaba en cócteles: ¿líquida o en polvo para su bar?",
+        "keyword": "aquafaba en cócteles",
+        "description": "Aquafaba en cócteles: {dose} ml por bebida en lugar de clara de huevo, dry shake y hielo. Un litro rinde {batches_1l} sours, el polvo sirve para bares lentos."
+      },
+      "macarons": {
+        "title": "Macarons de aquafaba: ¿líquida o en polvo?",
+        "h1": "Macarons de aquafaba: ¿líquida o en polvo?",
+        "keyword": "macarons de aquafaba"
+      }
+    },
+    "APP_PHRASE": {
+      "meringue": "Para merengue",
+      "chocolate-mousse": "Para mousse de chocolate",
+      "mayonnaise": "Para mayonesa",
+      "cocktails": "Para cócteles",
+      "macarons": "Para macarons"
+    },
+    "APP_NAMES": {
+      "meringue": "Merengue",
+      "chocolate-mousse": "Mousse de chocolate",
+      "mayonnaise": "Mayonesa",
+      "baking": "Horneado",
+      "cocktails": "Cócteles",
+      "macarons": "Macarons"
+    },
+    "ANSWER": {
+      "withDose": "{phrase}, la VERY AQUAFABA líquida se dosifica a razón de {dose} g por tanda ({yield}), el equivalente a {eggs} claras de huevo o {powder} g de polvo.",
+      "withDoseNoEggs": "{phrase}, la VERY AQUAFABA líquida se dosifica a razón de {dose} g por tanda ({yield}), el equivalente a {powder} g de polvo.",
+      "equivalence": "En repostería, {egg} g de VERY AQUAFABA líquida sustituyen un huevo entero y {white} g sustituyen una clara de huevo, lo que corresponde a {powderWhite} g de polvo por clara."
+    },
+    "YIELD_UNITS": {
+      "meringues": "merengues pequeños",
+      "portions": "porciones",
+      "g": "g",
+      "cocktails": "cóctel",
+      "macarons": "macarons rellenos",
+      "approx": "aproximadamente"
+    },
+    "UNIT_WORDS": {
+      "days": "días",
+      "months": "meses"
+    },
+    "STORAGE_LABELS": {
+      "title": "Conservación y vida útil",
+      "unopened": "Antes de abrir, a temperatura ambiente",
+      "powderOpened": "Polvo después de abrir",
+      "unopenedValue": "al menos {months} meses a temperatura ambiente",
+      "liquidOpenedValue": "{temp} °C, {days}",
+      "frozenValue": "{temp} °C, hasta {months} meses, porciones de {a} a {b} g, no volver a congelar",
+      "powderKeeps": "manténgala seca y cerrada, se conserva hasta la fecha de consumo preferente indicada en la bolsa"
+    },
+    "ROW_LABELS": {
+      "powder_dose": "Dosis de polvo por tanda",
+      "reconstitution": "Reconstitución",
+      "water_batch": "Agua para esta tanda",
+      "per_white": "Por clara de huevo",
+      "frozen": "Congelada, en porciones",
+      "unopened": "Antes de abrir",
+      "opened": "Después de abrir",
+      "liquid_dose": "Dosis de líquido por tanda",
+      "egg_whites": "Claras de huevo sustituidas",
+      "powder_equiv": "Equivalente en polvo",
+      "batches_1l": "Tandas por Tetrapak de 1 L",
+      "batches_200g": "Tandas por 200 g de polvo",
+      "egg_liquid": "Líquido por huevo entero",
+      "white_liquid": "Líquido por clara de huevo",
+      "white_powder": "Polvo por clara de huevo",
+      "eggs_1l": "Huevos enteros por Tetrapak de 1 L",
+      "whites_1l": "Claras de huevo por Tetrapak de 1 L",
+      "whites_200g": "Claras de huevo por 200 g de polvo",
+      "sugar": "Azúcar por tanda",
+      "chocolate": "Chocolate negro por tanda",
+      "oil": "Aceite por tanda",
+      "oil_ratio": "Proporción de aceite y aquafaba, en peso",
+      "chill": "Temperatura de la aquafaba antes de usar",
+      "whip": "Tiempo de montado",
+      "bake": "Temperatura de horneado",
+      "bake_time": "Tiempo de horneado",
+      "rest": "Reposo antes de hornear",
+      "mature": "Maduración, refrigerada",
+      "fold_temp": "Temperatura del chocolate al incorporar",
+      "set_time": "Tiempo de reposo, refrigerado",
+      "keep": "Vida útil, refrigerada",
+      "dry_shake": "Dry shake",
+      "wet_shake": "Shake con hielo"
+    },
+    "FORMAT_LABELS": {
+      "liquid": "Líquida",
+      "powder": "En polvo",
+      "process": "Parámetros del proceso"
+    },
+    "PACK_LABELS": {
+      "liquid_1l": "Tetrapak de 1 L",
+      "bib_10l": "bag-in-box de 10 L",
+      "ibc_1t": "IBC de 1 T",
+      "powder_30g": "bolsa de 30 g",
+      "powder_200g": "bolsa de 200 g",
+      "powder_3kg": "bolsa de 3 kg",
+      "eggWhites": "= {n} claras de huevo",
+      "onRequest": "bajo consulta"
+    },
+    "RECONSTITUTION_LABELS": {
+      "note": "{powder} g de polvo + {water} ml de agua = {total} g de aquafaba, equivalente a la misma cantidad de aquafaba líquida. {powder} g de polvo sustituyen 1 clara de huevo.",
+      "water": "{water} ml"
+    }
+  },
+  "UI": {
+    "eyebrow": "Guía de aplicación profesional",
+    "figuresTitle": "Cifras clave",
+    "sourceLabel": "Fuente",
+    "packsTitle": "Formatos disponibles",
+    "recipeLink": "Ver la receta completa",
+    "hubLink": "Todas las recetas y guías sobre aquafaba",
+    "productsLink": "Productos y formatos",
+    "resourcesSeoTitle": "Recursos sobre aquafaba para profesionales",
+    "resourcesTitle": "Recursos sobre aquafaba para profesionales",
+    "resourcesText": "Guías, herramientas y respuestas para profesionales que sustituyen claras de huevo por aquafaba: cuánto usar, qué formato elegir y dónde comprarla.",
+    "resourcesLink": "Todos los recursos",
+    "guidesLink": "¿Líquida o en polvo? Consulte nuestras guías profesionales",
+    "recipeToApp": "¿Aquafaba líquida o en polvo para esta aplicación? Lea la guía profesional"
+  }
+}

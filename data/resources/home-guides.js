@@ -19,13 +19,17 @@ const COPY = {
     products: `${a(r.pack_finder, 'Finden Sie die passende Packung')} für Ihren Wochenverbrauch, oder ${a(r.powder, 'rühren Sie Pulver an')}, wenn Sie es brauchen.`,
     recipes: `${a(r.pavlova, 'Pavlova')}, ${a(r.dacquoise, 'Dacquoise')} und ${a(r.marshmallows, 'Marshmallows')} gelingen auch mit Aquafaba, mit den Mengen für jeden Ansatz.`,
   }),
+  es: (r) => ({
+    products: `${a(r.pack_finder, 'Encuentre su formato')} según lo que usa cada semana, o ${a(r.powder, 'reconstituya el polvo')} solo cuando lo necesite.`,
+    recipes: `La ${a(r.pavlova, 'pavlova')}, la ${a(r.dacquoise, 'dacquoise')} y los ${a(r.marshmallows, 'malvaviscos')} también se hacen con aquafaba, con las cantidades de cada tanda.`,
+  }),
   nl: (r) => ({
     products: `${a(r.pack_finder, 'Kies uw verpakking')} op basis van wat u per week gebruikt, of ${a(r.powder, 'maak het poeder aan')} wanneer u het nodig hebt.`,
     recipes: `${a(r.pavlova, 'Pavlova')}, ${a(r.dacquoise, 'dacquoise')} en ${a(r.marshmallows, 'marshmallows')} lukken ook met aquafaba, met de hoeveelheden per bereiding.`,
   }),
 };
 
-// { products, recipes } in HTML, or null for a home without them (Spanish).
+// { products, recipes } in HTML, or null for a home without them.
 export function homeGuides(locale) {
   const make = COPY[locale];
   if (!make) return null;

@@ -27,7 +27,7 @@ export default function TopicTemplate({ page, nativeContent: content, translatio
   // No product band on the Spanish pilot: it would link the Products page, and Spanish has no public one.
   const cta = locale === 'es' ? null : home ? homeRecipeProductCta(locale) : recipeProductCta(locale);
   const modal = (content.whereToBuy || content.stockists)?.cta?.modal;
-  const openLabel = modal && (home ? cta.action.label : modal.open);
+  const openLabel = cta && modal && (home ? cta.action.label : modal.open);
   const heroImage = content.heroImage === false ? null : content.heroImage || content.seo.image;
   // The professional section also shows the award under its first button and its enquiry form (the purchase block shows
   // it on every page).
@@ -76,7 +76,7 @@ export default function TopicTemplate({ page, nativeContent: content, translatio
             </div>
           ) : (
             <p className="va-recipe-lead">
-              {content.hero.text}{' '}
+              {content.hero.textHtml ? <span dangerouslySetInnerHTML={{ __html: content.hero.textHtml }} /> : content.hero.text}{' '}
               <UpdatedDate locale={locale} />
             </p>
           )}

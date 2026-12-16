@@ -2566,6 +2566,10 @@
             "texto": "Avant d’acheter, regardez sur la boîte de pois chiches s’il y a du sel ou des arômes ajoutés. Vérifiez aussi que votre recette accepte le liquide égoutté d’une boîte."
           },
           {
+            "h2": "Dans quel rayon trouver l’aquafaba ?",
+            "texto": "Le VERY AQUAFABA prêt à l’emploi n’est pas en rayon : il se commande en ligne, chez InstantChef en France, chez Siradis en Suisse et chez Qualifirst au Canada. Le {liquid_pack} contient le liquide de {pack_whites_liquid} blancs d’œufs, et le {powder_pack} en donne {pack_whites_powder} une fois reconstitué avec de l’eau. Ailleurs, <a href=\"/buy-aquafaba/#contact\">envoyez-nous une demande</a> et nous vous indiquons comment commander.\n\nEn grande surface, l’aquafaba que vous pouvez rapporter aujourd’hui est dans une boîte de pois chiches, au rayon des conserves de légumes secs. Le liquide que vous égouttez est lui aussi de l’aquafaba. Choisissez une boîte sans sel ni arômes ajoutés."
+          },
+          {
             "h2": "Peut-on utiliser le liquide d’une boîte à la place ?",
             "texto": "Égouttez les pois chiches dans une passoire posée sur un bol. Basez-vous sur <a href=\"/resources/reference/aquafaba-per-can/\">la quantité que donne habituellement une boîte</a>, puis pesez le liquide pour savoir ce que vous avez réellement.\n\nSi la recette demande plus que ce que vous avez égoutté, ou un produit préparé bien précis, relisez-la avant de remplacer quoi que ce soit."
           },
@@ -2592,6 +2596,10 @@
           {
             "question": "Puis-je acheter du VERY AQUAFABA au supermarché ?",
             "answer": "Le VERY AQUAFABA est vendu en ligne, chez les revendeurs indiqués pour chaque pays. S’il vous faut une solution au supermarché aujourd’hui, vérifiez si votre recette accepte le liquide égoutté d’une boîte de pois chiches."
+          },
+          {
+            "question": "Dans quel rayon trouver l’aquafaba ?",
+            "answer": "Le VERY AQUAFABA se commande en ligne, vous ne le trouverez donc pas en rayon. Pour une recette du jour, prenez des pois chiches en boîte au rayon des légumes secs et gardez le liquide en les égouttant."
           },
           {
             "question": "Que prendre au supermarché si j’ai besoin d’aquafaba aujourd’hui ?",

@@ -51,7 +51,7 @@ export default function ApplicationTemplate({ page, nativeContent: content, tran
           <p className="va-guide-eyebrow">{content.hero.eyebrow}</p>
           <h1 className="va-recipe-title">{content.hero.title}</h1>
           <p className="va-recipe-lead">
-            {content.hero.text}{' '}
+            {content.hero.textHtml ? <span dangerouslySetInnerHTML={{ __html: content.hero.textHtml }} /> : content.hero.text}{' '}
             <UpdatedDate locale={locale} />
           </p>
           <CtaContact cta={content.whereToBuy.cta} />

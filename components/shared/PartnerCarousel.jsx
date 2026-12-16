@@ -5,7 +5,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { purchaseGoal, purchaseHref } from '../../data/applications/tracking';
 import { COUNTRY_SHOPS } from '../../data/applications/country-shops';
 
-const CONTACT = { en: '/buy-aquafaba/#contact', de: '/de/aquafaba-kaufen/#contact', fr: '/fr/acheter-aquafaba/#contact', nl: '/nl/aquafaba-kopen/#contact' };
+const CONTACT = { en: '/buy-aquafaba/#contact', de: '/de/aquafaba-kaufen/#contact', fr: '/fr/acheter-aquafaba/#contact', nl: '/nl/aquafaba-kopen/#contact', es: '/es/comprar-aquafaba/#contact' };
 
 // The Amazon logo routes by country like the CTA dialog (Arnaud, 15 October 2026): the shop of the
 // visitor's country, or the contact form of the Products page where there is none. Until the

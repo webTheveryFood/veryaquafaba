@@ -9,10 +9,12 @@ import processEn from './process.en.js';
 import processDe from './process.de.js';
 import processFr from './process.fr.js';
 import processNl from './process.nl.js';
+import calculatorEs from './calculator.es.js';
+import processEs from './process.es.js';
 
 export const CHILD_TEXTS = {
-  calculator: { en: calculatorEn, de: calculatorDe, fr: calculatorFr, nl: calculatorNl },
-  process: { en: processEn, de: processDe, fr: processFr, nl: processNl },
+  calculator: { en: calculatorEn, de: calculatorDe, fr: calculatorFr, nl: calculatorNl, es: calculatorEs },
+  process: { en: processEn, de: processDe, fr: processFr, nl: processNl, es: processEs },
 };
 
 export const hasChild = (locale, key, child) => Boolean(CHILD_TEXTS[child]?.[locale]?.[key]);

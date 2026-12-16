@@ -106,4 +106,31 @@ export default {
       { q: 'Wat als mijn bereiding niet in de lijst staat?', a: 'Gebruik de bakgids voor de algemene vervangingsregels en beschrijf uw bereiding daarna via het aanvraagformulier voor professionals onderaan elke gids. Nieuwe gidsen komen erbij zodra hun gegevens gedocumenteerd zijn.' },
     ],
   },
+  // Spanish (16 December 2026), written from the English for the full Spanish language.
+  es: {
+    title: 'Guías de aquafaba por preparación | VERY AQUAFABA',
+    h1: 'Guías de aplicación: la dosis y el formato para cada preparación',
+    description: 'Seis guías profesionales: merengue, mousse, mayonesa, repostería, cócteles y macarons. Cada una da la dosis, el formato, una calculadora y una ficha.',
+    lead: 'Cada guía responde a una pregunta para una preparación: qué formato y cuánta aquafaba. La dosis sale de la receta de este sitio, la equivalencia es la misma en todas ({white_liquid} g de líquida o {white_powder} g de polvo por clara de huevo), y cada guía termina con cómo pedirla y cómo solicitar la ficha técnica.',
+    sections: [
+      {
+        id: 'how',
+        title: 'Cómo están hechas las guías',
+        html: `<p>Las seis guías comparten la misma estructura, así que un pastelero, un bartender o un comprador encuentra lo mismo en el mismo sitio. La primera frase da la dosis por tanda y su equivalencia en claras. Una tabla corta muestra lo que rinden un Tetrapak de 1 L y una bolsa de 200 g en esa preparación. Después, la guía recorre el método, elige el formato según cómo trabaja de verdad la cocina y cierra con lo que hay que revisar cuando una tanda sale mal.</p>
+<p>Debajo de cada guía hay dos herramientas. La calculadora de cantidades ajusta la receta a su número de tandas o de piezas, en líquida y en polvo con su agua. La ficha de proceso enumera cada paso con su valor de referencia y una columna en blanco para su propia tanda, lista para imprimir o para enviar con una pregunta técnica.</p>`,
+      },
+      {
+        id: 'rule',
+        title: 'La regla detrás de cada cifra',
+        html: `<p>{white_liquid} g de VERY AQUAFABA líquida sustituyen una clara de huevo. En polvo, {white_powder} g + {white_water} ml de agua = {white_total} g de aquafaba, la misma masa que la líquida, así que {white_powder} g de polvo sustituyen una clara. Cada dosis, cada rendimiento por envase y cada resultado de las calculadoras de estas guías sale de esa regla y de la receta a la que se aplica.</p>
+<p>Sin abrir, los dos formatos se conservan al menos {unopened_months} meses a temperatura ambiente. Una vez abierta, la líquida va a la nevera y se usa en {opened_days} días; el polvo solo necesita estar seco y cerrado. Esa diferencia es la que decide el formato en cada guía.</p>`,
+      },
+    ],
+    faq: [
+      { q: '¿Por qué guía empiezo?', a: 'Por la de la preparación que más hace. Si trabaja varias, la guía del merengue es la prueba de espuma más sencilla y la de cócteles el caso de barra más claro; la guía de repostería cubre la sustitución en bizcochos y masas.' },
+      { q: '¿Las dosis son las mismas en todos los idiomas?', a: 'Sí. Todas las versiones de una guía comparten las mismas cifras de la misma receta. Solo cambian la redacción y la forma de pedir según el país.' },
+      { q: '¿De dónde salen las cifras?', a: 'De la receta enlazada en cada guía y de la página de Productos: {white_liquid} g de líquida o {white_powder} g de polvo por clara, y los tamaños de los envases. Cada tabla de cifras indica su fuente y su fecha.' },
+      { q: '¿Y si mi preparación no está en la lista?', a: 'Use la guía de repostería para las reglas generales de sustitución y luego describa su preparación en el formulario de consulta profesional que cierra cada guía. Añadimos guías nuevas a medida que documentamos sus datos.' },
+    ],
+  },
 };

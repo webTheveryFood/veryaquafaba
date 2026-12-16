@@ -77,9 +77,19 @@ const BAKERY_SLUGS = {
     pouch: 'aquafabapoeder/zakje-200g', small_pouch: 'aquafabapoeder/zakje-30g', large_pouch: 'aquafabapoeder/zakje-3kg',
     pavlova: 'toepassingen/pavlova', dacquoise: 'toepassingen/dacquoise', marshmallows: 'toepassingen/marshmallows', raspberry: 'toepassingen/macarons/frambozenmacarons', pack_finder: 'hulpmiddelen/verpakking-kiezen',
   },
+  // Spanish, full language (16 December 2026).
+  es: {
+    powder: 'aquafaba-en-polvo', liquid: 'aquafaba-liquida', tetrapak: 'aquafaba-liquida/tetrapak-1l', bib: 'aquafaba-liquida/bag-in-box-10l', ibc: 'aquafaba-liquida/ibc-1t',
+    reference: 'referencia', choose: 'referencia/que-aquafaba-comprar', composition: 'referencia/composicion-very-aquafaba', before: 'referencia/antes-de-usar-aquafaba', whip: 'referencia/como-montar-aquafaba',
+    whole_egg: 'sustituto-huevo/huevo-entero', yolk: 'sustituto-huevo/yema-de-huevo', versus: 'sustituto-huevo/aquafaba-o-clara-de-huevo', vegan: 'sustituto-huevo/es-vegana-la-aquafaba', yumgo: 'sustituto-huevo/alternativa-yumgo', ruf: 'sustituto-huevo/alternativa-ruf', oggs: 'sustituto-huevo/alternativa-oggs',
+    wholesale: 'profesionales/aquafaba-al-por-mayor', sauces: 'profesionales/salsas-y-aderezos', catering: 'profesionales/catering-y-eventos', supply: 'profesionales/suministro-de-claras',
+    p_meringue: 'aquafaba-en-polvo/merengue', p_mousse: 'aquafaba-en-polvo/mousse-de-chocolate', p_mayonnaise: 'aquafaba-en-polvo/mayonesa', p_macarons: 'aquafaba-en-polvo/macarons', p_baking: 'aquafaba-en-polvo/reposteria', p_pavlova: 'aquafaba-en-polvo/pavlova',
+    pouch: 'aquafaba-en-polvo/bolsa-200g', small_pouch: 'aquafaba-en-polvo/bolsa-30g', large_pouch: 'aquafaba-en-polvo/bolsa-3kg',
+    pavlova: 'aplicaciones/pavlova', dacquoise: 'aplicaciones/dacquoise', marshmallows: 'aplicaciones/malvaviscos', raspberry: 'aplicaciones/macarons/macarons-de-frambuesa', pack_finder: 'herramientas/elegir-formato',
+  },
 };
-const ROOTS = { fr: '/fr/ressources/', de: '/de/ressourcen/', nl: '/nl/bronnen/' };
-const CHILDREN = { fr: ['calculateur-quantites', 'procede-et-controles'], de: ['mengenrechner', 'prozess-und-kontrolle'], nl: ['hoeveelheden-berekenen', 'proces-en-controles'] };
+const ROOTS = { fr: '/fr/ressources/', de: '/de/ressourcen/', nl: '/nl/bronnen/', es: '/es/recursos/' };
+const CHILDREN = { fr: ['calculateur-quantites', 'procede-et-controles'], de: ['mengenrechner', 'prozess-und-kontrolle'], nl: ['hoeveelheden-berekenen', 'proces-en-controles'], es: ['calculadora-cantidades', 'proceso-y-controles'] };
 export const BAKERY_LOCALE_ROUTES = { en: BAKERY_ROUTES };
 for (const [locale, slugs] of Object.entries(BAKERY_SLUGS)) {
   const localized = Object.fromEntries(Object.entries(slugs).map(([key, slug]) => [key, `${ROOTS[locale]}${slug}/`]));

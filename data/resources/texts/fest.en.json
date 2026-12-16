@@ -2593,6 +2593,10 @@
       "texto": "Check the chickpea tin for added salt or flavourings before you buy. Check that your recipe allows drained liquid."
      },
      {
+      "h2": "Which aisle is aquafaba in?",
+      "texto": "Ready-made VERY AQUAFABA is not in an aisle: you order it online. The {liquid_pack} holds the liquid for {pack_whites_liquid} egg whites, and the {powder_pack} gives you {pack_whites_powder} once made up with water. In the United States it is on Amazon and in Canada at Qualifirst; anywhere else, <a href=\"/buy-aquafaba/#contact\">send us an enquiry</a> and we tell you how to order.\n\nAt the supermarket, the aquafaba you can take home today is in a tin of chickpeas, on the shelf with the other tinned pulses. The liquid you drain from it is aquafaba too. Pick a tin with no added salt or flavourings."
+     },
+     {
       "h2": "Can you use the liquid from a tin instead?",
       "texto": "Drain the chickpeas through a sieve over a bowl. Plan with the <a href=\"/resources/reference/aquafaba-per-can/\">usual yield of a tin</a>, then use your scale to see what you have.\n\nIf the recipe needs more than you drain or calls for a specific prepared product, check the recipe before substituting."
      },
@@ -2619,6 +2623,10 @@
      {
       "question": "Can I buy VERY AQUAFABA at my supermarket?",
       "answer": "VERY AQUAFABA is sold online through the retailers listed for each country. If you need a supermarket option today, check whether your recipe can use the drained liquid from canned chickpeas."
+     },
+     {
+      "question": "Which aisle do I find aquafaba in?",
+      "answer": "VERY AQUAFABA is ordered online, so it is not in an aisle. For a recipe today, look for chickpeas with the tinned pulses and keep the liquid from a tin with no added salt or flavourings."
      },
      {
       "question": "What is a supermarket alternative if I need aquafaba today?",

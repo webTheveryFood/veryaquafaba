@@ -1,6 +1,7 @@
 import facts from '../applications/facts.json';
 import { bakeryRoute } from '../resources/bakeries-routes.js';
 import { childRoute } from '../applications/routes.js';
+import { contentPagesEs } from './content-pages.es.js';
 
 const { ratio, powder_reconstitution: recon } = facts.shared;
 
@@ -2186,5 +2187,7 @@ export const contentPages = {
    "href": "/nl/wat-is-aquafaba/",
    "label": "Terug naar home"
   }
- }
+ },
+  // Spanish recipes, legal and utility pages (16 December 2026), translated from the English ones.
+  ...contentPagesEs,
 };
