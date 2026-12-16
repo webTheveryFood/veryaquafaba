@@ -57,7 +57,7 @@ const CHROME = {
     logoHref: '/es/',
     footer: footerContentEs,
     navigation: [
-      { label: 'Sobre nosotros', href: '/es/' },
+      { label: 'Nosotros', href: '/es/' },
       { label: 'Productos', href: '/es/comprar-aquafaba/' },
       { label: 'Recetas', href: '/es/recetas-de-aquafaba/' },
       { label: 'Recursos', href: '/es/recursos/' },
