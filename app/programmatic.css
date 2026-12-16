@@ -1452,3 +1452,16 @@ html:has(.va-cta-dialog[open]) { overflow: hidden; }
 @media (max-width: 767px) {
   .va-recipe-section table:not([class]) { display: block; max-width: 100%; overflow-x: auto; }
 }
+
+/* Five WordPress covers carry the AQUAFABA lettering across a wide banner. Below desktop the
+   tall hero crops them into giant letters (45 pages, every language, 16 December 2026), so
+   phones and tablets get the clean photo of the same dish the original recipe pages use.
+   ponytail: matched on the inline style, which all four hero templates set; a per-page
+   mobile image field if more covers like these come in. */
+@media (max-width: 1024px) {
+  .va-recipe-hero[style*="VERYAQUAFABA_MERINGUES_COVER"] { background-image: url("/wp-content/uploads/2025/09/AQUAFABA_RECIPES_HD_LEMON-PIE.webp") !important; }
+  .va-recipe-hero[style*="VERYAQUAFABA_MACARONS_COVER"] { background-image: url("/wp-content/uploads/2025/09/AQUAFABA_RECIPES_HD_MACARON.webp") !important; }
+  .va-recipe-hero[style*="VERYAQUAFABA_MAYONNAISE_COVER"] { background-image: url("/wp-content/uploads/2025/09/AQUAFABA_RECIPES_HD_MAYONNAISE.webp") !important; }
+  .va-recipe-hero[style*="VERYAQUAFABA_CHOCOLATE-MOUSSE_COVER"] { background-image: url("/wp-content/uploads/2025/09/AQUAFABA_RECIPES_HD_CHOCOLATE.webp") !important; }
+  .va-recipe-hero[style*="VERYAQUAFABA_RECIPES_COVER"] { background-image: url("/wp-content/uploads/2025/09/RESOURCES_AND_RECIPES_HEROIMAGE_PAVLOVA.webp") !important; }
+}
