@@ -1444,3 +1444,11 @@ html:has(.va-cta-dialog[open]) { overflow: hidden; }
 @media (max-width: 767px) {
   .va-guide .va-guide-calc .va-guide-calc-form { padding: 22px 18px 24px; }
 }
+
+/* Plain tables in the page texts (novexp, fest, es): on a phone the wide ones ran past the card
+   and body{overflow-x:hidden} cut their last columns (57 pages, 16 December 2026). They now
+   scroll sideways inside the card; desktop is unchanged.
+   ponytail: scroll, not the stacked cards of .va-guide-grid, which need a data-label per cell. */
+@media (max-width: 767px) {
+  .va-recipe-section table:not([class]) { display: block; max-width: 100%; overflow-x: auto; }
+}
