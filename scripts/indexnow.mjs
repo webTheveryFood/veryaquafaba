@@ -18,7 +18,7 @@ if (args[0] === '--diff') {
   const sha = args[1];
   if (!/^[0-9a-f]{7,40}$/.test(sha || '')) throw new Error('--diff needs a commit sha');
   const diff = execSync(`git diff ${sha}~1 ${sha} -- data/routes.json`, { encoding: 'utf8' });
-  routes = [...diff.matchAll(/^\+\s*"(\/[^"]*)"/gm)].map((m) => m[1]).filter((r) => !r.startsWith('/es/'));
+  routes = [...diff.matchAll(/^\+\s*"(\/[^"]*)"/gm)].map((m) => m[1]);
   if (!routes.length) { console.log('no new pages in this deploy'); process.exit(0); }
 } else {
   routes = args;
